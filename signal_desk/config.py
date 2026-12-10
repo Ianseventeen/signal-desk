@@ -10,10 +10,10 @@ from dotenv import load_dotenv
 load_dotenv()
 logger = logging.getLogger(__name__)
 
-DEFAULT_MODEL = "gemini-3.7-flash"
+DEFAULT_MODEL = "gemini-3.5-flash"
 # Fallback chain (each model has its own free-tier quota). Override with GEMINI_MODELS="a,b,c".
 DEFAULT_MODELS = (
-    "gemini-3.7-flash,gemini-3.5-flash,gemini-3.8-flash,gemini-3.5-flash-lite,gemini-3.1-flash-lite,gemini-4-hydrogen"
+    "gemini-3.5-flash,gemini-3.5-flash-lite,gemini-3.7-flash,gemini-3.8-flash,gemini-3.1-flash-lite,gemini-4-hydrogen"
 )
 
 

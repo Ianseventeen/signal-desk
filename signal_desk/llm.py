@@ -25,6 +25,8 @@ class LLMError(RuntimeError):
 
 
 _client = None
+REQUEST_TIMEOUT_MS = 20_000  # one slow model must not stall a live demo
+RETRY_BACKOFF_S = 1.0
 _exhausted: set[str] = set()
 _lock = threading.Lock()
 last_model_used: str | None = None
@@ -37,14 +39,21 @@ def _get_client() -> genai.Client:
         if not key:
             raise LLMError("GEMINI_API_KEY is not set (add it to .env locally or to Streamlit secrets).")
         from google import genai
+        from google.genai import types
 
-        _client = genai.Client(api_key=key)
+        _client = genai.Client(api_key=key, http_options=types.HttpOptions(timeout=REQUEST_TIMEOUT_MS))
     return _client
 
 
 def _is_quota_error(exc: Exception) -> bool:
     text = str(exc)
     return "RESOURCE_EXHAUSTED" in text or " 429" in text or text.startswith("429")
+
+
+def _is_unavailable(exc: Exception) -> bool:
+    """Overloaded, missing or slow models: move to the next model at once instead of waiting (judges are live)."""
+    text = str(exc).upper()
+    return any(s in text for s in ("503", "UNAVAILABLE", "404", "NOT_FOUND", "DEADLINE", "TIMEOUT", "TIMED OUT"))
 
 
 def generate_json(prompt: str, schema: type[T], system: str, temperature: float = 0.2, retries: int = 2) -> T:
@@ -78,5 +87,7 @@ def generate_json(prompt: str, schema: type[T], system: str, temperature: float 
                     errors.append(f"{model}: quota exhausted")
                     break  # next model
                 errors.append(f"{model}: {str(exc)[:120]}")
-                time.sleep(1.5 * (attempt + 1))
+                if _is_unavailable(exc):
+                    break  # next model, no waiting
+                time.sleep(RETRY_BACKOFF_S * (attempt + 1))
     raise LLMError("All Gemini models failed — " + "; ".join(errors[-4:]))

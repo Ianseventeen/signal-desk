@@ -128,3 +128,23 @@ def test_anchor_uses_the_backtest_winner():
     a = anchor_probability(ITC.ticker, _series(3), _series(4))
     assert 0.05 <= a["p"] <= 0.95 and a["model"] in {"naive", "base_rate", "logistic"}
     assert 0 < apply_logistic({"features": ["x"], "mean": [0], "scale": [1], "coef": [0], "intercept": 0}, {"x": 1}) < 1
+
+
+def test_overloaded_model_is_skipped_without_waiting(monkeypatch):
+    import time as _time
+
+    calls = []
+
+    class Models:
+        def generate_content(self, model, contents, config):
+            calls.append(model)
+            if model == "busy":
+                raise RuntimeError("503 UNAVAILABLE. This model is currently experiencing high demand")
+            return SimpleNamespace(parsed=AgentTurn(arguments=[]), text="{}")
+
+    monkeypatch.setattr(llm, "_get_client", lambda: SimpleNamespace(models=Models()))
+    monkeypatch.setattr(llm, "gemini_models", lambda: ["busy", "ok"])
+    monkeypatch.setattr(llm, "_exhausted", set())
+    start = _time.monotonic()
+    llm.generate_json("x", AgentTurn, "sys")
+    assert calls == ["busy", "ok"] and _time.monotonic() - start < 0.5

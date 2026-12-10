@@ -36,3 +36,7 @@ Thumbs.db
 .vscode/
 .idea/
 wake-ian.ps1
+
+# Local artefacts (screenshots for the submission, Playwright logs)
+screenshots/
+.playwright-mcp/
