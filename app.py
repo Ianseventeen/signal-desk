@@ -6,17 +6,16 @@ import streamlit as st
 
 st.set_page_config(page_title="Signal Desk", page_icon="📡", layout="wide")
 
-from signal_desk.ui.selftest_view import render_selftest  # noqa: E402
-
 from signal_desk.i18n import LANGS, t  # noqa: E402
 from signal_desk.ui.accessibility import L, set_page_lang  # noqa: E402
 from signal_desk.ui.portfolio_view import render_portfolio  # noqa: E402
 from signal_desk.ui.research_view import render_research_page  # noqa: E402
+from signal_desk.ui.selftest_view import render_selftest  # noqa: E402
 from signal_desk.universe import UNIVERSE  # noqa: E402
 
 with st.sidebar:
     st.title("📡 Signal Desk")
-    st.radio("🌐 Language / भाषा / Idioma", list(LANGS), format_func=LANGS.get, key="lang", horizontal=True)
+    st.radio("🌐 Language / भाषा / மொழி / Idioma", list(LANGS), format_func=LANGS.get, key="lang", horizontal=True)
     st.caption(t("tagline", L()))
     labels = {s.ticker: f"{s.name} ({s.ticker.removesuffix('.NS')})" for s in UNIVERSE}
     ticker = st.selectbox(t("choose_stock", L()), list(labels), format_func=labels.get)

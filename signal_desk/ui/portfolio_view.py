@@ -39,6 +39,7 @@ def portfolio_view() -> dict | None:
                                 INDEX_NAME: (1 + index.pct_change().dropna()).cumprod()}).dropna(),
         "stress": {**P.stress_scenarios(w, P.betas(prices, index), sectors),
                    "Worst 20 trading days in the last year": P.worst_window(ours)},
+        "var": P.var_cvar(ours, 0.95),
         "start": str(prices.index[0].date()), "end": str(prices.index[-1].date()),
     }
 
@@ -75,5 +76,10 @@ def render_portfolio() -> None:
     cols = st.columns(len(v["stress"]))
     for col, (name, loss) in zip(cols, v["stress"].items(), strict=True):
         col.metric(name, f"{loss:+.1%}", help=f"≈ ₹{format_inr(loss * 1_000_000)} on ₹10,00,000")
+    var, cvar = v["var"]
+    c1, c2 = st.columns(2)
+    c1.metric("1-day VaR (95%)", f"−{var:.2%}", help=f"On 19 days out of 20 the daily loss was smaller than this "
+              f"(≈ ₹{format_inr(var * 1_000_000)} on ₹10,00,000)")
+    c2.metric("1-day CVaR (95%)", f"−{cvar:.2%}", help="Average loss on the worst 5% of days (expected shortfall)")
     st.caption("Market scenarios use each stock's beta to the NIFTY 50 over the last year; the RBI shock assumes "
                "−6% for financial stocks and −3% for others.")

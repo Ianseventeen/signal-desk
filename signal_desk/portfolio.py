@@ -127,3 +127,13 @@ def paper_positions(weights: dict[str, float], last_prices: dict[str, float], ca
         shares = int(w * capital // price)
         rows.append({"ticker": t, "weight": w, "price": price, "shares": shares, "value": shares * price})
     return rows
+
+
+def var_cvar(daily: pd.Series, level: float = 0.95) -> tuple[float, float]:
+    """Historical 1-day Value-at-Risk and Conditional VaR (expected loss on the worst days), as positive losses."""
+    r = daily.dropna()
+    if r.empty:
+        return 0.0, 0.0
+    cutoff = float(r.quantile(1 - level))
+    tail = r[r <= cutoff]
+    return -cutoff, -float(tail.mean()) if len(tail) else -cutoff

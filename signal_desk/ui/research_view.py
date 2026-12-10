@@ -11,12 +11,13 @@ from signal_desk.evidence import Claim
 from signal_desk.explain import plain_summary
 from signal_desk.forecast.anchor import load_backtest
 from signal_desk.i18n import GLOSSARY, format_inr, t
+from signal_desk.ledger import ledger_rows, to_csv
 from signal_desk.live_update import FeedItem, LiveUpdate, apply_feed
 from signal_desk.research import ResearchResult, run_research
 from signal_desk.shield import screen
 from signal_desk.ui.accessibility import L, speak_button
 from signal_desk.ui.formatting import chips, citation_chip, md_escape, short_date
-from signal_desk.universe import BY_TICKER, INDEX_NAME
+from signal_desk.universe import BY_TICKER, INDEX_NAME, UNIVERSE
 
 DISCLAIMER = (
     "**Educational research, not investment advice.** Signal Desk explains what public data says; it does not "
@@ -152,6 +153,11 @@ def render_forecast(r: ResearchResult) -> None:
                      "Skill vs 50%": f"{m['brier_skill_vs_naive']:+.2%}"} for k, m in bt["models"].items()]
             st.dataframe(rows, hide_index=True, use_container_width=True)
             st.caption("The AI's news-based adjustment cannot be backtested without look-ahead bias, so it is capped and shrunk.")
+    saved = [x for u in UNIVERSE if (x := snapshot.load(u.ticker)) is not None]
+    st.download_button("⬇️ Download the forecast ledger (CSV) — score us later", to_csv(ledger_rows(saved)),
+                       file_name="signal_desk_forecast_ledger.csv", mime="text/csv",
+                       help="Every published forecast with price and index at the time and its resolution date, "
+                            "so anyone can compute our Brier score once the 4 weeks have passed.")
 
 def render_debate(r: ResearchResult) -> None:
     d = r.debate

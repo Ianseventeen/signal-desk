@@ -77,3 +77,13 @@ def test_stress_scenarios_and_worst_window():
     assert s["RBI rate hike shock"] == pytest.approx(-(0.3 * 0.06 + 0.6 * 0.03))
     r = backtest(prices, w, risk_free=0.0, drawdown_rule=False)
     assert worst_window(r, 20) <= 0
+
+
+def test_var_and_cvar_on_known_returns():
+    from signal_desk.portfolio import var_cvar
+
+    r = pd.Series([-0.05, -0.04, -0.03, -0.02, -0.01, -0.008] + [0.001] * 94)
+    var, cvar = var_cvar(r, 0.95)
+    assert var == pytest.approx(-r.quantile(0.05))
+    assert cvar >= var > 0
+    assert var_cvar(pd.Series(dtype=float)) == (0.0, 0.0)
