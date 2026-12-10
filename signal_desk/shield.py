@@ -14,6 +14,7 @@ import base64
 import binascii
 import re
 import unicodedata
+from typing import TypedDict
 
 from signal_desk.evidence import Evidence
 from signal_desk.universe import Stock
@@ -160,56 +161,87 @@ def _mentions_company(text: str, stock: Stock) -> bool:
     return any(re.search(rf"\b{re.escape(k)}\b", low) for k in stock.keywords)
 
 
-def screen(items: list[Evidence], stock: Stock, pool: list[Evidence] | None = None,
-           user_supplied: bool = False) -> tuple[list[Evidence], list[dict]]:
-    """Returns (items that may become facts, one report per item). `pool` = fetched evidence usable to corroborate.
+# A news item may become a fact only with one of these verdicts.
+PASSING = ("ok", "verified")
+NEAR_DUPLICATE = 0.7  # token Jaccard similarity above which two posts count as copies
+MIN_COPIES_FOR_CAMPAIGN = 2  # a post plus 2 near-identical copies from other accounts = coordination
 
-    user_supplied=True (live feed): the typed source name is not proof. Company allegations need corroboration
-    by fetched news naming the company; official macro news (e.g. an RBI decision) may rely on a trusted source.
+
+class ScreenReport(TypedDict):
+    """The shield's verdict on one item, shown to the user and used to decide what may become a fact."""
+
+    id: str
+    source: str
+    title: str
+    status: str  # ok | verified | unverified | excluded | blocked
+    reasons: list[str]
+
+
+def _hype_or_campaign(e: Evidence, items: list[Evidence], user_supplied: bool) -> list[str]:
+    """Reasons to exclude an item as hype or as part of a coordinated campaign (empty = neither)."""
+    reasons = [f"hype: {h}" for h in detect_hype(e.text)]
+    # One press release syndicated by two outlets is normal, and fetched news from several publishers repeating a
+    # story is corroboration (measured on real TCS and SBI stories), so campaigns are only checked for user posts.
+    if user_supplied:
+        copies = [o for o in items
+                  if o.id != e.id and o.source_name != e.source_name and _similar(e.text, o.text) >= NEAR_DUPLICATE]
+        if len(copies) >= MIN_COPIES_FOR_CAMPAIGN and not any(is_trusted(o.source_name) for o in [*copies, e]):
+            reasons.append(f"coordinated: near-identical to {len(copies)} post(s) from other accounts")
+    return reasons
+
+
+def _verify_high_impact(e: Evidence, stock: Stock, candidates: list[Evidence], user_supplied: bool) -> tuple[str, list[str]]:
+    """Verdict for an item that passed the injection and hype checks: high-impact claims need confirmation."""
+    impact = high_impact_terms(e.text)
+    if not impact:
+        return "ok", []
+    terms = ", ".join(impact)
+    # A typed source name proves nothing for an allegation about the company; official macro news may rely on it.
+    allegation = bool(set(impact) & set(ALLEGATIONS))
+    if is_trusted(e.source_name) and not (user_supplied and allegation):
+        return "verified", [f"high-impact claim ({terms}) from a trusted source"]
+    corroborating = [
+        o for o in candidates
+        if o.id != e.id and o.source_name != e.source_name
+        and set(high_impact_terms(o.text)) & set(impact) and _mentions_company(o.text, stock)
+    ]
+    if corroborating:
+        return "verified", [f"high-impact claim ({terms}) corroborated by {corroborating[0].source_name}"]
+    return "unverified", [f"high-impact claim ({terms}) from an unverified source with no independent "
+                          "confirmation — held back until verified"]
+
+
+def _verdict(e: Evidence, items: list[Evidence], stock: Stock, candidates: list[Evidence],
+             user_supplied: bool) -> tuple[str, list[str]]:
+    """Apply the layers in order; the first layer that objects decides the verdict."""
+    injection = detect_injection(f"{e.source_name}\n{e.title}\n{e.text}")
+    if injection:
+        return "blocked", injection
+    excluded = _hype_or_campaign(e, items, user_supplied)
+    if excluded:
+        return "excluded", excluded
+    return _verify_high_impact(e, stock, candidates, user_supplied)
+
+
+def screen(items: list[Evidence], stock: Stock, pool: list[Evidence] | None = None,
+           user_supplied: bool = False) -> tuple[list[Evidence], list[ScreenReport]]:
+    """Return the items that may become facts and one report per item.
+
+    Args:
+        items: evidence to screen.
+        stock: the company, used to check that corroborating news names it.
+        pool: fetched evidence that may corroborate high-impact claims.
+        user_supplied: True for live-feed items, whose typed source name is not proof.
     """
     pool = list(pool or [])
-    reports, passed = [], []
-    everything = items + [p for p in pool if p.id not in {i.id for i in items}]
+    ids = {i.id for i in items}
+    candidates = pool if user_supplied else items + [p for p in pool if p.id not in ids]
+    passed: list[Evidence] = []
+    reports: list[ScreenReport] = []
     for e in items:
-        reasons: list[str] = []
-        status = "ok"
-        inj = detect_injection(f"{e.source_name}\n{e.title}\n{e.text}")
-        if inj:
-            status, reasons = "blocked", inj
-        else:
-            hype = detect_hype(e.text)
-            dupes = [o for o in items if o.id != e.id and o.source_name != e.source_name and _similar(e.text, o.text) >= 0.7]
-            if hype:
-                status, reasons = "excluded", [f"hype: {h}" for h in hype]
-            # One press release syndicated by two outlets is normal; 3+ near-identical posts from untrusted
-            # accounts is a coordination pattern (measured on real news: the 2-copy rule flagged a TCS release).
-            # Fetched news from several publishers repeating a story is corroboration, not coordination (measured:
-            # a real CBI/SBI story was carried by 3 outlets), so this check applies to user-supplied posts only.
-            if user_supplied and len(dupes) >= 2 and not any(is_trusted(o.source_name) for o in dupes + [e]):
-                status = "excluded"
-                reasons.append(f"coordinated: near-identical to {len(dupes)} post(s) from other accounts")
-            if status == "ok":
-                impact = high_impact_terms(e.text)
-                if impact:
-                    corroborating = [
-                        o for o in (pool if user_supplied else everything)
-                        if o.id != e.id and o.source_name != e.source_name
-                        and set(high_impact_terms(o.text)) & set(impact)
-                        and _mentions_company(o.text, stock)
-                    ]
-                    allegation = bool(set(impact) & set(ALLEGATIONS))
-                    trusted_ok = is_trusted(e.source_name) and not (user_supplied and allegation)
-                    if trusted_ok:
-                        status, reasons = "verified", [f"high-impact claim ({', '.join(impact)}) from a trusted source"]
-                    elif corroborating:
-                        status = "verified"
-                        reasons = [f"high-impact claim ({', '.join(impact)}) corroborated by {corroborating[0].source_name}"]
-                    else:
-                        status = "unverified"
-                        reasons = [f"high-impact claim ({', '.join(impact)}) from an unverified source with no independent "
-                                   "confirmation — held back until verified"]
-        reports.append({"id": e.id, "source": e.source_name, "title": e.title or e.text[:80], "status": status,
-                        "reasons": reasons})
-        if status in ("ok", "verified"):
+        status, reasons = _verdict(e, items, stock, candidates, user_supplied)
+        reports.append(ScreenReport(id=e.id, source=e.source_name, title=e.title or e.text[:80], status=status,
+                                    reasons=reasons))
+        if status in PASSING:
             passed.append(e)
     return passed, reports

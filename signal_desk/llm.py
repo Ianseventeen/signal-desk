@@ -27,12 +27,20 @@ class LLMError(RuntimeError):
 _client = None
 REQUEST_TIMEOUT_MS = 20_000  # one slow model must not stall a live demo
 RETRY_BACKOFF_S = 1.0
+HTTP_TOO_MANY_REQUESTS = 429
+SKIP_MODEL_STATUSES = {404, 500, 502, 503, 504}  # missing or overloaded model: try the next one
 _exhausted: set[str] = set()
 _lock = threading.Lock()
 last_model_used: str | None = None
 
 
 def _get_client() -> genai.Client:
+    global _client
+    with _lock:  # Streamlit and the debate run calls from several threads; build the client once
+        return _client if _client is not None else _build_client()
+
+
+def _build_client() -> genai.Client:
     global _client
     if _client is None:
         key = gemini_api_key()
@@ -45,15 +53,25 @@ def _get_client() -> genai.Client:
     return _client
 
 
+def _status(exc: Exception) -> int | None:
+    """HTTP status of a google-genai APIError (``exc.code``), when available."""
+    code = getattr(exc, "code", None)
+    return code if isinstance(code, int) else None
+
+
 def _is_quota_error(exc: Exception) -> bool:
+    if _status(exc) is not None:
+        return _status(exc) == HTTP_TOO_MANY_REQUESTS
     text = str(exc)
-    return "RESOURCE_EXHAUSTED" in text or " 429" in text or text.startswith("429")
+    return "RESOURCE_EXHAUSTED" in text or text.startswith("429")
 
 
 def _is_unavailable(exc: Exception) -> bool:
     """Overloaded, missing or slow models: move to the next model at once instead of waiting (judges are live)."""
+    if _status(exc) is not None:
+        return _status(exc) in SKIP_MODEL_STATUSES
     text = str(exc).upper()
-    return any(s in text for s in ("503", "UNAVAILABLE", "404", "NOT_FOUND", "DEADLINE", "TIMEOUT", "TIMED OUT"))
+    return any(s in text for s in ("503 UNAVAILABLE", "UNAVAILABLE", "NOT_FOUND", "DEADLINE", "TIMEOUT", "TIMED OUT"))
 
 
 def generate_json(prompt: str, schema: type[T], system: str, temperature: float = 0.2, retries: int = 2) -> T:
@@ -76,7 +94,8 @@ def generate_json(prompt: str, schema: type[T], system: str, temperature: float 
             try:
                 resp = _get_client().models.generate_content(model=model, contents=prompt, config=config)
                 parsed = resp.parsed if isinstance(resp.parsed, schema) else schema.model_validate_json(resp.text or "")
-                last_model_used = model
+                with _lock:
+                    last_model_used = model
                 return parsed
             except LLMError:
                 raise

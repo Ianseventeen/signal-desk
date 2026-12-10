@@ -13,17 +13,20 @@ from signal_desk.explain import plain_summary
 from signal_desk.forecast.anchor import load_backtest
 from signal_desk.i18n import GLOSSARY, format_inr, t
 from signal_desk.ledger import ledger_rows, to_csv
-from signal_desk.live_update import FeedItem, LiveUpdate, apply_feed
+from signal_desk.live_update import MAX_FEED_CHARS, MAX_TITLE_CHARS, FeedItem, LiveUpdate, apply_feed
 from signal_desk.research import ResearchResult, run_research
-from signal_desk.shield import screen
+from signal_desk.shield import ScreenReport, screen
 from signal_desk.ui.accessibility import L, speak_button
 from signal_desk.ui.formatting import chips, citation_chip, md_escape, short_date
 from signal_desk.universe import BY_TICKER, INDEX_NAME, UNIVERSE
 
+FEED_COOLDOWN_S = 20  # seconds between live-feed items per session
+UNKNOWN_SOURCE = "unknown source"
 DISCLAIMER = (
     "**Educational research, not investment advice.** Signal Desk explains what public data says; it does not "
     "tell you to buy, sell or hold. Paper trading only, no returns are promised, and markets carry risk."
 )
+DISCLAIMER_PLAIN = DISCLAIMER.replace("**", "")  # same text without markdown, for the page footer
 
 STANCE = {"positive": ("🟢", "Positive"), "negative": ("🔴", "Risk / negative"), "neutral": ("⚪", "Context")}
 
@@ -197,7 +200,7 @@ def render_debate(r: ResearchResult) -> None:
                 if j["what_would_change"]:
                     st.caption("What would change this view: " + "; ".join(md_escape(w) for w in j["what_would_change"]))
 
-def shield_reports(r: ResearchResult) -> list[dict]:
+def shield_reports(r: ResearchResult) -> list[ScreenReport]:
     """Shield verdicts for the analysis (recomputed for older saved analyses)."""
     if r.shield_reports:
         return r.shield_reports
@@ -216,49 +219,72 @@ def render_shield(r: ResearchResult) -> None:
                  "Why": "; ".join(x["reasons"]) or "—"} for x in reports]
         st.dataframe(rows, hide_index=True, use_container_width=True)
 
-def render_live_feed(r: ResearchResult) -> None:
-    """Render the live feed form, Market Shock presets and update history."""
-    st.subheader("🧪 Live feed — add an item and re-run the analysis")
-    st.caption("Judges can add any news, social post or document. It goes through the manipulation shield, then the "
-               "desk updates its view and explains what changed. Or try one of the Market Shock simulations:")
-    cols = st.columns(3)
+def _apply_preset(r: ResearchResult) -> None:
+    """One-click Market Shock simulations: prefill the feed form."""
+    cols = st.columns(len(PRESETS))
     for col, (key, (label, source, kind, title, text)) in zip(cols, PRESETS.items(), strict=True):
         if col.button(label, use_container_width=True, key=f"preset_{key}"):
             st.session_state.feed_source, st.session_state.feed_kind = source, kind
             st.session_state.feed_title = title.format(name=r.stock.name)
             st.session_state.feed_text = text.format(name=r.stock.name)
+
+
+def _feed_form() -> bool:
+    """Render the feed form; returns True when it was submitted."""
     with st.form("feed_form", clear_on_submit=False):
         c1, c2 = st.columns([2, 1])
         c1.text_input("Source", key="feed_source", placeholder="e.g. Reuters, an X/Twitter account, a PDF")
         c2.selectbox("Type", ["news", "social", "document", "official"], key="feed_kind")
-        st.text_input("Headline", key="feed_title", max_chars=300)
-        st.text_area("Text", key="feed_text", height=110, max_chars=2000)
-        submitted = st.form_submit_button("Add to feed and re-run analysis", type="primary")
-    updates = st.session_state.setdefault("updates", {}).setdefault(r.stock.ticker, [])
-    wait = 20 - (time.time() - st.session_state.get("last_feed_at", 0))
-    if submitted and len(updates) >= MAX_FEED_UPDATES:
-        st.warning(f"Demo limit reached ({MAX_FEED_UPDATES} feed items per stock) to protect the shared AI quota.")
-        submitted = False
-    elif submitted and wait > 0:
-        st.warning(f"Please wait {wait:.0f} s between feed items (protects the shared AI quota).")
-        submitted = False
+        st.text_input("Headline", key="feed_title", max_chars=MAX_TITLE_CHARS)
+        st.text_area("Text", key="feed_text", height=110, max_chars=MAX_FEED_CHARS)
+        return st.form_submit_button("Add to feed and re-run analysis", type="primary")
+
+
+def _rate_limit_message(updates: list[LiveUpdate]) -> str | None:
+    """Why a new feed item cannot run right now (protects the shared AI quota), or None if it can."""
+    if len(updates) >= MAX_FEED_UPDATES:
+        return f"Demo limit reached ({MAX_FEED_UPDATES} feed items per stock) to protect the shared AI quota."
+    wait = FEED_COOLDOWN_S - (time.time() - st.session_state.get("last_feed_at", 0))
+    if wait > 0:
+        return f"Please wait {wait:.0f} s between feed items (protects the shared AI quota)."
+    return None
+
+
+def _submit_feed_item(r: ResearchResult, updates: list[LiveUpdate]) -> None:
+    """Build the feed item from the form and run the incremental update."""
+    title, text = st.session_state.get("feed_title", ""), st.session_state.get("feed_text", "")
+    if not (title or text).strip():
+        st.warning("Write a headline or some text first.")
+        return
+    st.session_state.last_feed_at = time.time()
+    item = FeedItem(title=title, text=text, source=st.session_state.get("feed_source") or UNKNOWN_SOURCE,
+                    kind=st.session_state.get("feed_kind", "news"))
+    with st.spinner("Screening the item, then updating the analysis…"):
+        updates.append(apply_feed(r, [item], start_id=len(updates) + 1))
+
+
+def render_live_feed(r: ResearchResult) -> None:
+    """Render the live feed form, Market Shock presets and update history."""
+    st.subheader("🧪 Live feed — add an item and re-run the analysis")
+    st.caption("Judges can add any news, social post or document. It goes through the manipulation shield, then the "
+               "desk updates its view and explains what changed. Or try one of the Market Shock simulations:")
+    _apply_preset(r)
+    submitted = _feed_form()
+    updates: list[LiveUpdate] = st.session_state.setdefault("updates", {}).setdefault(r.stock.ticker, [])
     if submitted:
-        st.session_state.last_feed_at = time.time()
-        title, text = st.session_state.get("feed_title", ""), st.session_state.get("feed_text", "")
-        if not (title or text).strip():
-            st.warning("Write a headline or some text first.")
+        blocked = _rate_limit_message(updates)
+        if blocked:
+            st.warning(blocked)
         else:
-            item = FeedItem(title=title, text=text, source=st.session_state.get("feed_source") or "unknown",
-                            kind=st.session_state.get("feed_kind", "news"))
-            with st.spinner("Screening the item, then updating the analysis…"):
-                updates.append(apply_feed(r, [item], start_id=len(updates) + 1))
+            _submit_feed_item(r, updates)
     for up in reversed(updates):
         render_update(up)
+
 
 def render_update(up: LiveUpdate) -> None:
     """Render one live update: verdict, before/after forecast and explanation."""
     with st.container(border=True):
-        rep = up.reports[0] if up.reports else {}
+        rep: dict = dict(up.reports[0]) if up.reports else {}
         st.markdown(f"**{STATUS_BADGE.get(str(rep.get('status', '')), '')}** · {md_escape(rep.get('title', ''))} "
                     f"<small>({md_escape(rep.get('source', ''))})</small>", unsafe_allow_html=True)
         if rep.get("reasons"):
@@ -285,6 +311,24 @@ def render_trust_bar(r: ResearchResult) -> None:
     cols[2].metric("Sources", len(sources), help="Distinct news outlets read")
     held = [x for x in shield_reports(r) if x["status"] not in ("ok", "verified")]
     cols[3].metric("Held back", len(held), help="News blocked, excluded or unverified by the manipulation shield")
+
+def render_rejected(result: ResearchResult) -> None:
+    """Show rejected claims and reader facts with their reasons, for transparency."""
+    with st.expander(f"Rejected claims ({len(result.rejected_claims)}) — shown for transparency"):
+        if not result.rejected_claims and not result.rejected_facts:
+            st.write("Nothing was rejected in this run.")
+        for c in result.rejected_claims:
+            st.markdown(f"- ~~{md_escape(c.text)}~~ — reason: `{c.rejection_reason}`")
+        for raw, why in result.rejected_facts:
+            st.markdown(f"- Reader fact from {md_escape(str(raw.get('evidence_id')))} — reason: `{why}`")
+
+
+def render_evidence(result: ResearchResult) -> None:
+    """List every evidence item used, with its citation chip."""
+    with st.expander(f"All evidence used ({len(result.evidence)} items)"):
+        for ev in result.evidence:
+            st.markdown(f"**{citation_chip(ev)}** — {md_escape(ev.text)}")
+
 
 def render_research_page() -> None:
     """Research tab: the selected stock's saved or live analysis."""
@@ -318,17 +362,8 @@ def render_research_page() -> None:
     for claim in result.claims:
         render_claim(claim)
 
-    with st.expander(f"Rejected claims ({len(result.rejected_claims)}) — shown for transparency"):
-        if not result.rejected_claims and not result.rejected_facts:
-            st.write("Nothing was rejected in this run.")
-        for c in result.rejected_claims:
-            st.markdown(f"- ~~{md_escape(c.text)}~~ — reason: `{c.rejection_reason}`")
-        for raw, why in result.rejected_facts:
-            st.markdown(f"- Reader fact from {md_escape(str(raw.get('evidence_id')))} — reason: `{why}`")
-
-    with st.expander(f"All evidence used ({len(result.evidence)} items)"):
-        for ev in result.evidence:
-            st.markdown(f"**{citation_chip(ev)}** — {md_escape(ev.text)}")
+    render_rejected(result)
+    render_evidence(result)
 
     st.divider()
-    st.caption(DISCLAIMER.replace("**", ""))
+    st.caption(DISCLAIMER_PLAIN)

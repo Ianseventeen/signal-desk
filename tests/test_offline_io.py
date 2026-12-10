@@ -179,3 +179,16 @@ def test_live_update_item_without_any_verifiable_fact(monkeypatch):
     item = FeedItem(title="", text="ITC said nothing new today.", source="Mint")
     up = apply_feed(_bank_base(), [item])
     assert "no verifiable fact" in up.explanation and up.llm_calls == 1
+
+
+def test_api_errors_are_classified_by_http_status_not_by_message_text():
+    class APIError(Exception):
+        def __init__(self, code, msg):
+            super().__init__(msg)
+            self.code = code
+
+    assert llm._is_quota_error(APIError(429, "quota"))
+    assert not llm._is_quota_error(APIError(503, "mentions 429 in passing"))
+    assert llm._is_unavailable(APIError(503, "busy")) and llm._is_unavailable(APIError(404, "no model"))
+    assert not llm._is_unavailable(APIError(400, "bad request with 404 in the text"))
+    assert llm._is_quota_error(RuntimeError("429 RESOURCE_EXHAUSTED"))  # fallback when there is no status code

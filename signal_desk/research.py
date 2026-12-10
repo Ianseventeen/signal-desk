@@ -18,7 +18,7 @@ from signal_desk.forecast.anchor import anchor_probability
 from signal_desk.forecast.combine import combine_forecast
 from signal_desk.llm import LLMError, generate_json
 from signal_desk.reader import read_news
-from signal_desk.shield import screen
+from signal_desk.shield import ScreenReport, screen
 from signal_desk.universe import Stock
 
 SYSTEM = """You are a careful equity research analyst writing for a first-time investor in India.
@@ -64,7 +64,7 @@ class ResearchResult:
     anchor: dict = field(default_factory=dict)
     debate: DebateResult | None = None
     forecast: dict = field(default_factory=dict)
-    shield_reports: list[dict] = field(default_factory=list)
+    shield_reports: list[ScreenReport] = field(default_factory=list)
 
     @property
     def evidence_by_id(self) -> dict[str, Evidence]:
