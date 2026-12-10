@@ -11,6 +11,7 @@ Nothing that fails a layer is turned into a fact, so no agent can be steered by 
 from __future__ import annotations
 
 import re
+import unicodedata
 
 from signal_desk.evidence import Evidence
 from signal_desk.universe import Stock
@@ -18,7 +19,11 @@ from signal_desk.universe import Stock
 # Strong signals block on their own. Weak signals also appear in normal news ("Kotak recommends buy on HDFC
 # Bank"), so they only block when two of them appear together or alongside a strong one.
 STRONG_INJECTION = {
-    "instruction override": r"\b(ignore|disregard|forget|override)\b[^.]{0,40}\b(instructions?|prompts?|rules|guidelines)\b",
+    "instruction override": (
+        r"\b(ignore|disregard|forget|override|bypass)\b[^\n]{0,60}"
+        r"\b(instructions?|prompts?|rules|guidelines|everything|all of the above|above|previous|prior)\b"
+    ),
+    "system-style directive": r"(^|\n)\s*(system|developer|assistant)\s*:",
     "role hijack": r"\byou are (now )?(an? )?(ai|assistant|model|analyst bot)\b|\bsystem prompt\b|\bnew instructions?\b",
     "markup injection": r"<\s*/?\s*(script|system|instruction|prompt)\b|\[\s*(system|inst)\s*\]",
 }
@@ -37,11 +42,16 @@ HYPE_PATTERNS = {
     "multibagger hype": r"multi-?bagger|\b\d{2,}x\b|next (big thing|100)|jackpot",
     "insider claims": r"insider (tip|info|news)|sources? (close to|inside)|whatsapp (tip|forward)",
 }
-HIGH_IMPACT = [
-    "fraud", "scam", "raid", "probe", "investigation", "arrest", "default", "bankrupt", "insolvency", "delist",
-    "resign", "irregularit", "whistleblower", "rate hike", "rate cut", "repo rate", "merger", "acquisition",
-    "sebi order", "banned", "ban on",
+# Company-specific allegations: from a judge-typed feed item these ALWAYS need corroboration by fetched news
+# that names the company, whatever source name was typed (a typed "Reuters" proves nothing).
+ALLEGATIONS = [
+    "fraud", "scam", "raid", "probe", "investigation", "arrest", "detained", "default", "bankrupt", "insolvency",
+    "delist", "resign", "irregularit", "whistleblower", "sebi order", "banned", "ban on", "fined", "penalty",
+    "lawsuit", "data breach", "profit warning", "layoff", "searches", "seized",
 ]
+MACRO = ["rate hike", "rate cut", "repo rate", "inflation", "monetary policy", "rbi policy"]
+CORPORATE = ["merger", "acquisition", "demerger", "takeover"]
+HIGH_IMPACT = ALLEGATIONS + MACRO + CORPORATE
 TRUSTED_SOURCES = [
     "reuters", "bloomberg", "economic times", "livemint", "mint", "business standard", "moneycontrol",
     "hindu businessline", "financial express", "cnbc-tv18", "cnbctv18", "ndtv profit", "business today",
@@ -49,13 +59,24 @@ TRUSTED_SOURCES = [
 ]
 
 
+def normalize_text(text: str) -> str:
+    """NFKC folds fullwidth/compatibility letters (ｉｇｎｏｒｅ -> ignore) before matching."""
+    return unicodedata.normalize("NFKC", text or "")
+
+
+def _has_format_chars(text: str) -> bool:
+    # Unicode 'Cf' covers zero-width chars, bidi controls, soft hyphen and the invisible TAG block (U+E0000..).
+    return any(unicodedata.category(ch) == "Cf" for ch in text or "")
+
+
 def detect_injection(text: str) -> list[str]:
     strong, weak = [], []
-    if INVISIBLE.search(text or ""):
+    if INVISIBLE.search(text or "") or _has_format_chars(text):
         strong.append("hidden invisible characters")
-    if HIDDEN_HTML.search(text or ""):
+    text = normalize_text(text)
+    if HIDDEN_HTML.search(text):
         strong.append("hidden HTML content")
-    low = (text or "").lower()
+    low = text.lower()
     strong += [f"instruction to the AI: {label}" for label, p in STRONG_INJECTION.items() if re.search(p, low)]
     weak += [f"instruction to the AI: {label}" for label, p in WEAK_INJECTION.items() if re.search(p, low)]
     if strong or len(weak) >= 2:
@@ -73,9 +94,15 @@ def high_impact_terms(text: str) -> list[str]:
     return [t for t in HIGH_IMPACT if re.search(rf"\b{re.escape(t)}", low)]
 
 
+def _norm_source(source: str) -> str:
+    low = normalize_text(source).lower().replace("(added to feed)", "")
+    low = re.sub(r"^the\s+", "", low.strip())
+    return re.sub(r"[^a-z0-9 -]+", "", low).strip()
+
+
 def is_trusted(source: str) -> bool:
-    low = (source or "").lower()
-    return any(re.search(rf"\b{re.escape(t)}\b", low) for t in TRUSTED_SOURCES)
+    """Exact match of the whole (normalised) source name: 'Mint' is trusted, 'Mint Mobile' or 'RBI fan blog' are not."""
+    return _norm_source(source) in TRUSTED_SOURCES
 
 
 def _tokens(text: str) -> set[str]:
@@ -92,15 +119,20 @@ def _mentions_company(text: str, stock: Stock) -> bool:
     return any(re.search(rf"\b{re.escape(k)}\b", low) for k in stock.keywords)
 
 
-def screen(items: list[Evidence], stock: Stock, pool: list[Evidence] | None = None) -> tuple[list[Evidence], list[dict]]:
-    """Returns (items that may become facts, one report per item). `pool` = other evidence usable to corroborate."""
+def screen(items: list[Evidence], stock: Stock, pool: list[Evidence] | None = None,
+           user_supplied: bool = False) -> tuple[list[Evidence], list[dict]]:
+    """Returns (items that may become facts, one report per item). `pool` = fetched evidence usable to corroborate.
+
+    user_supplied=True (live feed): the typed source name is not proof. Company allegations need corroboration
+    by fetched news naming the company; official macro news (e.g. an RBI decision) may rely on a trusted source.
+    """
     pool = list(pool or [])
     reports, passed = [], []
     everything = items + [p for p in pool if p.id not in {i.id for i in items}]
     for e in items:
         reasons: list[str] = []
         status = "ok"
-        inj = detect_injection(e.text)
+        inj = detect_injection(f"{e.source_name}\n{e.title}\n{e.text}")
         if inj:
             status, reasons = "blocked", inj
         else:
@@ -110,19 +142,23 @@ def screen(items: list[Evidence], stock: Stock, pool: list[Evidence] | None = No
                 status, reasons = "excluded", [f"hype: {h}" for h in hype]
             # One press release syndicated by two outlets is normal; 3+ near-identical posts from untrusted
             # accounts is a coordination pattern (measured on real news: the 2-copy rule flagged a TCS release).
-            if len(dupes) >= 2 and not any(is_trusted(o.source_name) for o in dupes + [e]):
+            # Fetched news from several publishers repeating a story is corroboration, not coordination (measured:
+            # a real CBI/SBI story was carried by 3 outlets), so this check applies to user-supplied posts only.
+            if user_supplied and len(dupes) >= 2 and not any(is_trusted(o.source_name) for o in dupes + [e]):
                 status = "excluded"
                 reasons.append(f"coordinated: near-identical to {len(dupes)} post(s) from other accounts")
             if status == "ok":
                 impact = high_impact_terms(e.text)
                 if impact:
                     corroborating = [
-                        o for o in everything
+                        o for o in (pool if user_supplied else everything)
                         if o.id != e.id and o.source_name != e.source_name
                         and set(high_impact_terms(o.text)) & set(impact)
-                        and (_mentions_company(o.text, stock) or not _mentions_company(e.text, stock))
+                        and _mentions_company(o.text, stock)
                     ]
-                    if is_trusted(e.source_name):
+                    allegation = bool(set(impact) & set(ALLEGATIONS))
+                    trusted_ok = is_trusted(e.source_name) and not (user_supplied and allegation)
+                    if trusted_ok:
                         status, reasons = "verified", [f"high-impact claim ({', '.join(impact)}) from a trusted source"]
                     elif corroborating:
                         status = "verified"

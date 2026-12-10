@@ -6,6 +6,8 @@ then checked by code. The researcher that writes the analysis never receives raw
 
 from __future__ import annotations
 
+import re
+
 from pydantic import BaseModel, Field
 
 from signal_desk.evidence import Evidence
@@ -42,14 +44,22 @@ class ReaderOutput(BaseModel):
     suspicious_ids: list[str] = Field(default_factory=list)
 
 
+_TAG = re.compile(r"<\s*(/?)\s*document", re.I)
+
+
 def _fence(text: str) -> str:
-    # A document must not be able to close its own tag and "escape" into the instruction channel.
-    return text.replace("<document", "&lt;document").replace("</document", "&lt;/document")
+    # A document must not be able to close its own tag (any case/spacing) and "escape" into the instruction channel.
+    return _TAG.sub(lambda m: f"&lt;{m.group(1)}document", text or "")
+
+
+def _attr(text: str) -> str:
+    """Attribute values: one line, no quotes or angle brackets."""
+    return re.sub(r"[\"<>\r\n]+", " ", text or "")[:80]
 
 
 def build_prompt(stock: Stock, news: list[Evidence]) -> str:
     docs = "\n".join(
-        f'<document id="{e.id}" source="{_fence(e.source_name)}" date="{e.published_at or "unknown"}">\n'
+        f'<document id="{e.id}" source="{_attr(e.source_name)}" date="{_attr(e.published_at or "unknown")}">\n'
         f"{_fence(e.text)}\n</document>"
         for e in news
     )

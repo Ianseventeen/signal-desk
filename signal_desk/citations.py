@@ -46,6 +46,18 @@ def _supported(x: float, pool: list[float]) -> bool:
     return False
 
 
+MAX_STATEMENT_CHARS = 300
+
+
+def _statement_is_safe(statement: str, source_text: str) -> bool:
+    from signal_desk.shield import detect_injection
+
+    if not statement.strip() or len(statement) > MAX_STATEMENT_CHARS or detect_injection(statement):
+        return False
+    pool = numbers_in(source_text)  # numbers may come from the same document, never from nowhere
+    return all(_supported(x, pool) for x in numbers_in(statement))
+
+
 def validate_facts(raw_facts: list[dict], evidence: dict[str, Evidence]) -> tuple[list[Fact], list[tuple[dict, str]]]:
     facts: list[Fact] = []
     rejected: list[tuple[dict, str]] = []
@@ -56,6 +68,9 @@ def validate_facts(raw_facts: list[dict], evidence: dict[str, Evidence]) -> tupl
             rejected.append((raw, "unknown_evidence"))
         elif len(quote.strip()) < MIN_QUOTE_CHARS or normalize(quote) not in normalize(ev.text):
             rejected.append((raw, "quote_not_in_source"))
+        elif not _statement_is_safe(str(raw.get("statement", "")), ev.text):
+            # The reader saw untrusted text; its paraphrase reaches other agents, so it gets the same gates.
+            rejected.append((raw, "unsafe_statement"))
         else:
             facts.append(
                 Fact(

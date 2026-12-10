@@ -6,7 +6,8 @@ quota is scarce, so the saved analysis is reused instead of re-running all eight
 
 from __future__ import annotations
 
-from dataclasses import dataclass, field
+import re
+from dataclasses import dataclass, field, replace
 from datetime import UTC, datetime
 
 from pydantic import BaseModel, Field
@@ -62,11 +63,21 @@ UPDATER_SYSTEM = (
 )
 
 
+MAX_FEED_CHARS = 2000
+
+
+def _safe_source(source: str) -> str:
+    """Source names reach LLM prompts: one short line of plain characters only (no newlines, quotes or markup)."""
+    cleaned = re.sub(r"[^A-Za-z0-9 .&'()-]+", " ", source or "")
+    return re.sub(r"\s+", " ", cleaned).strip()[:40] or "unknown source"
+
+
 def _feed_evidence(items: list[FeedItem], start: int) -> list[Evidence]:
     now = datetime.now(UTC).isoformat(timespec="seconds").replace("+00:00", "Z")
     return [
-        Evidence(id=f"U{start + i}", kind="news", source_name=f"{it.source} (added to feed)",
-                 text=f"{it.title.strip()}. {it.text.strip()}".strip(". "), title=it.title.strip(), published_at=now)
+        Evidence(id=f"U{start + i}", kind="news", source_name=f"{(it.source or '').strip()[:200]} (added to feed)",
+                 text=f"{it.title.strip()}. {it.text.strip()}".strip(". ")[:MAX_FEED_CHARS],
+                 title=it.title.strip()[:300], published_at=now)
         for i, it in enumerate(items)
     ]
 
@@ -75,7 +86,11 @@ def apply_feed(base: ResearchResult, items: list[FeedItem], start_id: int = 1) -
     stock = base.stock
     new_ev = _feed_evidence(items, start_id)
     existing_news = [e for e in base.evidence if e.kind == "news"]
-    passed, reports = screen(new_ev, stock, pool=existing_news)
+    # Screen with the raw typed source (so injection hidden in it is caught), then sanitise before any prompt.
+    passed, reports = screen(new_ev, stock, pool=existing_news, user_supplied=True)
+    passed = [replace(e, source_name=f"{_safe_source(e.source_name.replace(' (added to feed)', ''))} (added to feed)")
+              for e in passed]
+    new_ev = [next((p for p in passed if p.id == e.id), e) for e in new_ev]
     before = dict(base.forecast)
     up = LiveUpdate(items=new_ev, reports=reports, before=before, after=dict(before))
 

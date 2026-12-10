@@ -48,3 +48,12 @@ Botões de **simulação** que pré-preenchem o feed com os 3 Market Shocks — 
 - [ ] Os 3 Market Shocks se comportam como na tabela, ao vivo, em < 60 s
 - [ ] Nada sinalizado entra nos fatos usados pelos agentes; cada bloqueio mostra o motivo
 - [ ] Testes cobrindo cada camada; revisão de segurança registrada
+
+## Registro da revisão de segurança (ecc:security-reviewer, 10/12 ~03h20)
+Sem achados críticos; segredos limpos. Corrigido (com testes de regressão em `tests/test_shield.py`):
+- ALTO: nome de fonte digitado no feed não verifica mais alegações sobre a empresa (exige notícia buscada que cite a empresa); fontes confiáveis por correspondência exata.
+- ALTO: injeção — normalização NFKC, bloqueio de caracteres invisíveis `Cf`/bloco TAG, "disregard everything above", "SYSTEM:".
+- ALTO: enunciado do leitor validado (sem injeção, ≤300 chars, números só do documento).
+- ALTO: nome da fonte triado pelo escudo e higienizado antes de qualquer prompt; `_fence` sem distinção de maiúsculas; atributos sem aspas.
+- MÉDIO: texto externo escapado em toda a UI; URLs só http(s) e codificadas; feed com limite de 2000 chars, 6 itens por ação e 20 s entre envios.
+- Medido nas 120 notícias reais: 115 passam; os 5 retidos foram revisados (incl. ajuste para não tratar 3 veículos noticiando o mesmo fato como "coordenado").
