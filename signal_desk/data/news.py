@@ -115,7 +115,9 @@ def fetch_google_news(query: str, days: int = 14, timeout: int = 15, retries: in
     import urllib.error
 
     url = GOOGLE_NEWS.format(q=urllib.parse.quote(f"{query} when:{days}d"))
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    if not url.startswith("https://news.google.com/"):  # fixed host and scheme; never a user-supplied URL
+        raise ValueError("unexpected news URL")
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})  # noqa: S310 - https only, checked above
     for attempt in range(retries):
         try:
             with urllib.request.urlopen(req, timeout=timeout) as resp:  # noqa: S310 - fixed https host

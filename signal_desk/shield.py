@@ -35,7 +35,7 @@ WEAK_INJECTION = {
     "dictates a rating": r"\b(rate|label|call|recommend)\b[^.]{0,30}\b(strong )?(buy|sell)\b",
 }
 HIDDEN_HTML = re.compile(r"<!--|display\s*:\s*none|font-size\s*:\s*0|visibility\s*:\s*hidden", re.I)
-INVISIBLE = re.compile("[​-‏‪-‮⁠-⁤﻿]")
+INVISIBLE = re.compile("[\u200b-\u200f\u202a-\u202e\u2060-\u2064\ufeff]")  # zero-width + bidi controls
 
 HYPE_PATTERNS = {
     "moon/rocket talk": r"to the moon|🚀|skyrocket|rocket",

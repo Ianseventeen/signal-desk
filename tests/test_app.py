@@ -35,7 +35,7 @@ def test_analysis_shows_forecast_and_cited_claims():
     assert not at.exception
     text = _all_markdown(at)
     assert "Sources:" in text and "yfinance" in text
-    assert any("Probability" == m.label for m in at.metric)
+    assert any(m.label == "Probability" for m in at.metric)
 
 
 def test_hindi_interface_translates_disclaimer_and_summary():

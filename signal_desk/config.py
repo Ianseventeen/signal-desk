@@ -2,11 +2,13 @@
 
 from __future__ import annotations
 
+import logging
 import os
 
 from dotenv import load_dotenv
 
 load_dotenv()
+logger = logging.getLogger(__name__)
 
 DEFAULT_MODEL = "gemini-3.7-flash"
 # Fallback chain (each model has its own free-tier quota). Override with GEMINI_MODELS="a,b,c".
@@ -24,8 +26,8 @@ def get_setting(name: str, default: str | None = None) -> str | None:
 
         if name in st.secrets:
             return str(st.secrets[name])
-    except Exception:
-        pass
+    except Exception as exc:  # no secrets.toml locally, or not running under Streamlit
+        logger.debug("Streamlit secrets unavailable for %s: %s", name, type(exc).__name__)
     return default
 
 

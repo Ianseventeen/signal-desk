@@ -22,4 +22,4 @@ jobs:
       - name: Lint
         run: uv run ruff check .
       - name: Tests (offline, no API key needed)
-        run: uv run pytest -q
+        run: uv run pytest -q --cov=signal_desk --cov-report=term --cov-fail-under=85

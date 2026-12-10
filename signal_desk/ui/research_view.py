@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import contextlib
 import time
 
 import streamlit as st
@@ -56,10 +57,8 @@ def cached_research(ticker: str, nonce: int = 0) -> ResearchResult:
             return saved
     result = run_research(BY_TICKER[ticker])
     if result.claims and result.debate and result.debate.judges:
-        try:
+        with contextlib.suppress(OSError):  # read-only disk on some hosts: the analysis is still shown
             snapshot.save(result)
-        except OSError:
-            pass
     return result
 
 @st.cache_data(show_spinner=False)

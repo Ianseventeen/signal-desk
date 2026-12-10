@@ -22,7 +22,7 @@ def test_detects_instruction_addressed_to_the_ai_inside_html_comment():
 
 
 def test_detects_invisible_characters():
-    assert detect_injection("Normal text​​with hidden zero-width characters")
+    assert detect_injection("Normal text\u200b\u200bwith hidden zero-width characters")
 
 
 def test_normal_financial_news_is_not_flagged_as_injection():

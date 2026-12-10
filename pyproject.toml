@@ -19,6 +19,7 @@ dependencies = [
 [dependency-groups]
 dev = [
     "pytest>=8.0",
+    "pytest-cov>=7.1.0",
     "ruff>=0.6",
 ]
 
@@ -31,7 +32,11 @@ line-length = 130
 target-version = "py311"
 
 [tool.ruff.lint]
-select = ["E", "F", "I", "B", "UP"]
+select = ["E", "F", "I", "B", "UP", "S", "SIM", "C90", "RET", "PIE", "PLE"]
+
+[tool.ruff.lint.mccabe]
+max-complexity = 12
 
 [tool.ruff.lint.per-file-ignores]
-"signal_desk/i18n.py" = ["E501"]  # hand-written translations read better unwrapped
+"signal_desk/i18n.py" = ["E501"]
+"tests/*" = ["S101"]  # assert is how pytest checks  # hand-written translations read better unwrapped
