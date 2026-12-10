@@ -8,6 +8,25 @@ Built for **promptwaves 2026** (jsmyn.labs) — problem statement *"Signal in th
 
 > ⚠️ **Educational project. Not investment advice.** All trades are simulated (paper trading only). No returns are promised. Markets carry risk; do your own research or consult a registered adviser.
 
+## Chosen vertical
+
+**Signal in the noise** — an autonomous AI research desk for **first-time retail investors in India** who decide from tips, social-media hype and headlines. The persona: someone who sees a stock "trending" and wants to know, in plain language and in their own language, whether there is real evidence behind it.
+
+## Approach and logic (in one minute)
+
+1. **Never let the AI invent facts.** Prices and metrics are computed by code; every claim must cite a fact, every fact must quote its source verbatim, and every number in a claim must exist in the cited passage. Anything else is rejected and counted.
+2. **Never let content steer the AI.** A deterministic manipulation shield runs *before* any model reads external text (hidden instructions → blocked; hype and coordinated posts → excluded; high-impact claims → need a trusted or independent second source). Only an isolated reader ever sees raw text (Dual-LLM pattern).
+3. **Decide with evidence, not vibes.** Bull, bear and skeptic agents argue independently from verified facts; independent judges rule; the forecast is anchored on a 10-year backtest and the AI may only nudge it (median, capped ±10 points, halved).
+4. **Be useful to a beginner.** A code-built plain-language summary, a glossary, read-aloud voice, Hindi and Portuguese, and a risk-managed paper portfolio with stress tests.
+
+## Assumptions
+
+- Market data comes from free public sources (yfinance prices, Google News RSS); a short, sector-diverse list of 8 NSE large caps keeps the demo fast and reliable.
+- The forecast question is fixed — *will the stock beat the NIFTY 50 over the next 20 trading days?* — so it can be backtested and scored.
+- News text available at analysis time is treated as untrusted; publisher names on a short allow-list are treated as trusted only for fetched news, never because a user typed them.
+- The Gemini free tier is limited, so full analyses are saved as JSON snapshots and live re-runs are incremental (0–2 model calls per feed item).
+- Paper trading only, with a 6.5% risk-free rate for Sharpe and idle cash; nothing here is investment advice.
+
 ## What it does
 
 A multi-agent system that, for a chosen NSE stock:
