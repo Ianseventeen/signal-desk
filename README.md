@@ -4,6 +4,8 @@
 
 Built for **promptwaves 2026** (jsmyn.labs) — problem statement *"Signal in the noise"*.
 
+🔗 **Live app: https://signal-desk.streamlit.app/**
+
 > ⚠️ **Educational project. Not investment advice.** All trades are simulated (paper trading only). No returns are promised. Markets carry risk; do your own research or consult a registered adviser.
 
 ## What it does
