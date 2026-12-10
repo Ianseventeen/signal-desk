@@ -29,8 +29,8 @@ Judges can **add an item to the feed and re-run the analysis live**.
 |---|---|
 | 1. Cited research | ✅ Done |
 | 2. Debate & probabilistic forecast | ✅ Done |
-| 3. Manipulation shield & live feed | 🚧 Next |
-| 4. Risk-managed paper portfolio | ⏳ |
+| 3. Manipulation shield & live feed | ✅ Done |
+| 4. Risk-managed paper portfolio | 🚧 Next |
 | 5. Plain-language explainer & delivery | ⏳ |
 
 Product requirements: [`.claude/prds/signal-desk.prd.md`](.claude/prds/signal-desk.prd.md) · Research behind the design: [`docs/research-notes.md`](docs/research-notes.md)

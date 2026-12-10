@@ -1,0 +1,2704 @@
+{
+ "version": 1,
+ "saved_at": "2026-12-10T04:53:17+00:00",
+ "ticker": "TCS.NS",
+ "metrics": {
+  "last_close": 2669.89990234375,
+  "ret_1w": 6.79599609374999,
+  "ret_4w": 8.00128622926839,
+  "ret_12w": 21.77729048643835,
+  "index_ret_4w": 2.4656423150505313,
+  "excess_4w": 5.535643914217858,
+  "high_52w": 3187.337646484375,
+  "low_52w": 1961.362060546875,
+  "pct_from_high": -16.234167870835947,
+  "vol_annual": 33.38429677939575,
+  "as_of": "2026-12-10"
+ },
+ "history": [
+  [
+   "2025-11-21",
+   3020.24951171875
+  ],
+  [
+   "2025-11-24",
+   3011.23828125
+  ],
+  [
+   "2025-11-25",
+   2990.1484375
+  ],
+  [
+   "2025-11-26",
+   3032.040283203125
+  ],
+  [
+   "2025-11-27",
+   3006.828369140625
+  ],
+  [
+   "2025-11-28",
+   3007.691162109375
+  ],
+  [
+   "2025-12-01",
+   3003.760986328125
+  ],
+  [
+   "2025-12-02",
+   3005.9658203125
+  ],
+  [
+   "2025-12-03",
+   3048.432861328125
+  ],
+  [
+   "2025-12-04",
+   3095.596923828125
+  ],
+  [
+   "2025-12-05",
+   3104.224853515625
+  ],
+  [
+   "2025-12-08",
+   3102.59521484375
+  ],
+  [
+   "2025-12-09",
+   3075.56201171875
+  ],
+  [
+   "2025-12-10",
+   3057.252197265625
+  ],
+  [
+   "2025-12-11",
+   3059.84033203125
+  ],
+  [
+   "2025-12-12",
+   3087.257080078125
+  ],
+  [
+   "2025-12-15",
+   3096.5556640625
+  ],
+  [
+   "2025-12-16",
+   3072.494873046875
+  ],
+  [
+   "2025-12-17",
+   3084.669189453125
+  ],
+  [
+   "2025-12-18",
+   3145.0625
+  ],
+  [
+   "2025-12-19",
+   3146.212646484375
+  ],
+  [
+   "2025-12-22",
+   3187.337646484375
+  ],
+  [
+   "2025-12-23",
+   3173.054443359375
+  ],
+  [
+   "2025-12-24",
+   3181.68212890625
+  ],
+  [
+   "2025-12-26",
+   3144.295654296875
+  ],
+  [
+   "2025-12-29",
+   3116.974609375
+  ],
+  [
+   "2025-12-30",
+   3112.46923828125
+  ],
+  [
+   "2025-12-31",
+   3073.548828125
+  ],
+  [
+   "2026-01-01",
+   3093.871826171875
+  ],
+  [
+   "2026-01-02",
+   3116.207763671875
+  ],
+  [
+   "2026-01-05",
+   3083.039306640625
+  ],
+  [
+   "2026-01-06",
+   3121.096923828125
+  ],
+  [
+   "2026-01-07",
+   3159.250244140625
+  ],
+  [
+   "2026-01-08",
+   3071.343994140625
+  ],
+  [
+   "2026-01-09",
+   3075.082763671875
+  ],
+  [
+   "2026-01-12",
+   3105.56689453125
+  ],
+  [
+   "2026-01-13",
+   3132.7919921875
+  ],
+  [
+   "2026-01-14",
+   3060.41552734375
+  ],
+  [
+   "2026-01-15",
+   3060.41552734375
+  ],
+  [
+   "2026-01-16",
+   3129.91064453125
+  ],
+  [
+   "2026-01-19",
+   3087.843017578125
+  ],
+  [
+   "2026-01-20",
+   3028.0107421875
+  ],
+  [
+   "2026-01-21",
+   3047.82470703125
+  ],
+  [
+   "2026-01-22",
+   3074.958740234375
+  ],
+  [
+   "2026-01-23",
+   3086.76904296875
+  ],
+  [
+   "2026-01-27",
+   3082.376953125
+  ],
+  [
+   "2026-01-28",
+   3123.468994140625
+  ],
+  [
+   "2026-01-29",
+   3069.1025390625
+  ],
+  [
+   "2026-01-30",
+   3049.09326171875
+  ],
+  [
+   "2026-02-02",
+   3093.69921875
+  ],
+  [
+   "2026-02-03",
+   3148.065185546875
+  ],
+  [
+   "2026-02-04",
+   2927.2822265625
+  ],
+  [
+   "2026-02-05",
+   2919.864013671875
+  ],
+  [
+   "2026-02-06",
+   2871.158935546875
+  ],
+  [
+   "2026-02-09",
+   2877.600830078125
+  ],
+  [
+   "2026-02-10",
+   2913.12939453125
+  ],
+  [
+   "2026-02-11",
+   2840.12060546875
+  ],
+  [
+   "2026-02-12",
+   2684.24462890625
+  ],
+  [
+   "2026-02-13",
+   2627.73095703125
+  ],
+  [
+   "2026-02-16",
+   2641.786376953125
+  ],
+  [
+   "2026-02-17",
+   2652.32763671875
+  ],
+  [
+   "2026-02-18",
+   2630.366455078125
+  ],
+  [
+   "2026-02-19",
+   2613.7734375
+  ],
+  [
+   "2026-02-20",
+   2621.874755859375
+  ],
+  [
+   "2026-02-23",
+   2612.2119140625
+  ],
+  [
+   "2026-02-24",
+   2512.06884765625
+  ],
+  [
+   "2026-02-25",
+   2566.33740234375
+  ],
+  [
+   "2026-02-26",
+   2584.296630859375
+  ],
+  [
+   "2026-02-27",
+   2574.243408203125
+  ],
+  [
+   "2026-03-02",
+   2550.915771484375
+  ],
+  [
+   "2026-03-04",
+   2525.831298828125
+  ],
+  [
+   "2026-03-05",
+   2517.046630859375
+  ],
+  [
+   "2026-03-06",
+   2496.3544921875
+  ],
+  [
+   "2026-03-09",
+   2466.87744140625
+  ],
+  [
+   "2026-03-10",
+   2452.920166015625
+  ],
+  [
+   "2026-03-11",
+   2405.8740234375
+  ],
+  [
+   "2026-03-12",
+   2383.912841796875
+  ],
+  [
+   "2026-03-13",
+   2352.77685546875
+  ],
+  [
+   "2026-03-16",
+   2351.508056640625
+  ],
+  [
+   "2026-03-17",
+   2334.427001953125
+  ],
+  [
+   "2026-03-18",
+   2382.351318359375
+  ],
+  [
+   "2026-03-19",
+   2299.58203125
+  ],
+  [
+   "2026-03-20",
+   2333.353515625
+  ],
+  [
+   "2026-03-23",
+   2326.71630859375
+  ],
+  [
+   "2026-03-24",
+   2341.357177734375
+  ],
+  [
+   "2026-03-25",
+   2320.469482421875
+  ],
+  [
+   "2026-03-27",
+   2332.572509765625
+  ],
+  [
+   "2026-03-30",
+   2302.412353515625
+  ],
+  [
+   "2026-04-01",
+   2350.531982421875
+  ],
+  [
+   "2026-04-02",
+   2392.01416015625
+  ],
+  [
+   "2026-04-06",
+   2414.65869140625
+  ],
+  [
+   "2026-04-07",
+   2478.980712890625
+  ],
+  [
+   "2026-04-08",
+   2497.916015625
+  ],
+  [
+   "2026-04-09",
+   2527.00244140625
+  ],
+  [
+   "2026-04-10",
+   2463.851806640625
+  ],
+  [
+   "2026-04-13",
+   2413.389892578125
+  ],
+  [
+   "2026-04-15",
+   2493.71875
+  ],
+  [
+   "2026-04-16",
+   2515.192138671875
+  ],
+  [
+   "2026-04-17",
+   2519.68212890625
+  ],
+  [
+   "2026-04-20",
+   2517.82763671875
+  ],
+  [
+   "2026-04-21",
+   2547.98779296875
+  ],
+  [
+   "2026-04-22",
+   2477.711669921875
+  ],
+  [
+   "2026-04-23",
+   2461.41162109375
+  ],
+  [
+   "2026-04-24",
+   2339.50244140625
+  ],
+  [
+   "2026-04-27",
+   2388.988525390625
+  ],
+  [
+   "2026-04-28",
+   2386.15771484375
+  ],
+  [
+   "2026-04-29",
+   2415.439453125
+  ],
+  [
+   "2026-04-30",
+   2414.65869140625
+  ],
+  [
+   "2026-05-04",
+   2373.078857421875
+  ],
+  [
+   "2026-05-05",
+   2369.174560546875
+  ],
+  [
+   "2026-05-06",
+   2377.080322265625
+  ],
+  [
+   "2026-05-07",
+   2343.894775390625
+  ],
+  [
+   "2026-05-08",
+   2337.062255859375
+  ],
+  [
+   "2026-05-11",
+   2335.59814453125
+  ],
+  [
+   "2026-05-12",
+   2245.2158203125
+  ],
+  [
+   "2026-05-13",
+   2218.37451171875
+  ],
+  [
+   "2026-05-14",
+   2192.216064453125
+  ],
+  [
+   "2026-05-15",
+   2209.784912109375
+  ],
+  [
+   "2026-05-18",
+   2228.525146484375
+  ],
+  [
+   "2026-05-19",
+   2271.374267578125
+  ],
+  [
+   "2026-05-20",
+   2271.66650390625
+  ],
+  [
+   "2026-05-21",
+   2271.4716796875
+  ],
+  [
+   "2026-05-22",
+   2261.808837890625
+  ],
+  [
+   "2026-05-25",
+   2283.47412109375
+  ],
+  [
+   "2026-05-26",
+   2251.81689453125
+  ],
+  [
+   "2026-05-27",
+   2259.731201171875
+  ],
+  [
+   "2026-05-29",
+   2234.7021484375
+  ],
+  [
+   "2026-06-01",
+   2272.789794921875
+  ],
+  [
+   "2026-06-02",
+   2420.6884765625
+  ],
+  [
+   "2026-06-03",
+   2217.6865234375
+  ],
+  [
+   "2026-06-04",
+   2216.994140625
+  ],
+  [
+   "2026-06-05",
+   2175.344970703125
+  ],
+  [
+   "2026-06-08",
+   2128.353759765625
+  ],
+  [
+   "2026-06-09",
+   2127.958251953125
+  ],
+  [
+   "2026-06-10",
+   2130.826904296875
+  ],
+  [
+   "2026-06-11",
+   2112.72314453125
+  ],
+  [
+   "2026-06-12",
+   2138.246826171875
+  ],
+  [
+   "2026-06-15",
+   2138.84033203125
+  ],
+  [
+   "2026-06-16",
+   2175.444091796875
+  ],
+  [
+   "2026-06-17",
+   2199.18701171875
+  ],
+  [
+   "2026-06-18",
+   2179.697998046875
+  ],
+  [
+   "2026-06-19",
+   2102.23681640625
+  ],
+  [
+   "2026-06-22",
+   2105.006591796875
+  ],
+  [
+   "2026-06-23",
+   2037.5372314453125
+  ],
+  [
+   "2026-06-24",
+   2086.407958984375
+  ],
+  [
+   "2026-06-25",
+   2072.260986328125
+  ],
+  [
+   "2026-06-29",
+   2075.4267578125
+  ],
+  [
+   "2026-06-30",
+   2009.73828125
+  ],
+  [
+   "2026-07-01",
+   1961.362060546875
+  ],
+  [
+   "2026-07-02",
+   2045.9464111328125
+  ],
+  [
+   "2026-07-03",
+   2071.073974609375
+  ],
+  [
+   "2026-07-06",
+   2035.5587158203125
+  ],
+  [
+   "2026-07-07",
+   2073.646240234375
+  ],
+  [
+   "2026-07-08",
+   2035.459716796875
+  ],
+  [
+   "2026-07-09",
+   2027.54541015625
+  ],
+  [
+   "2026-07-10",
+   2046.83642578125
+  ],
+  [
+   "2026-07-13",
+   2158.131591796875
+  ],
+  [
+   "2026-07-14",
+   2177.02685546875
+  ],
+  [
+   "2026-07-15",
+   2177.62353515625
+  ],
+  [
+   "2026-07-16",
+   2189.361328125
+  ],
+  [
+   "2026-07-17",
+   2257.001708984375
+  ],
+  [
+   "2026-07-20",
+   2239.1962890625
+  ],
+  [
+   "2026-07-21",
+   2209.35498046875
+  ],
+  [
+   "2026-07-22",
+   2196.62255859375
+  ],
+  [
+   "2026-07-23",
+   2231.03955078125
+  ],
+  [
+   "2026-07-24",
+   2242.37939453125
+  ],
+  [
+   "2026-07-27",
+   2283.461181640625
+  ],
+  [
+   "2026-07-28",
+   2385.319580078125
+  ],
+  [
+   "2026-07-29",
+   2433.66259765625
+  ],
+  [
+   "2026-07-30",
+   2418.94091796875
+  ],
+  [
+   "2026-07-31",
+   2353.0908203125
+  ],
+  [
+   "2026-08-03",
+   2460.619140625
+  ],
+  [
+   "2026-08-04",
+   2446.99169921875
+  ],
+  [
+   "2026-08-05",
+   2400.240234375
+  ],
+  [
+   "2026-08-06",
+   2360.45166015625
+  ],
+  [
+   "2026-08-07",
+   2439.730224609375
+  ],
+  [
+   "2026-08-10",
+   2412.873046875
+  ],
+  [
+   "2026-08-11",
+   2432.767333984375
+  ],
+  [
+   "2026-08-12",
+   2337.27490234375
+  ],
+  [
+   "2026-08-13",
+   2362.441162109375
+  ],
+  [
+   "2026-08-14",
+   2348.51513671875
+  ],
+  [
+   "2026-08-17",
+   2300.9677734375
+  ],
+  [
+   "2026-08-18",
+   2267.943603515625
+  ],
+  [
+   "2026-08-19",
+   2276.89599609375
+  ],
+  [
+   "2026-08-20",
+   2285.848388671875
+  ],
+  [
+   "2026-08-21",
+   2289.8271484375
+  ],
+  [
+   "2026-08-24",
+   2272.02197265625
+  ],
+  [
+   "2026-08-25",
+   2284.057861328125
+  ],
+  [
+   "2026-08-26",
+   2257.996337890625
+  ],
+  [
+   "2026-08-27",
+   2236.510498046875
+  ],
+  [
+   "2026-08-28",
+   2329.61572265625
+  ],
+  [
+   "2026-08-31",
+   2386.61279296875
+  ],
+  [
+   "2026-09-01",
+   2356.472900390625
+  ],
+  [
+   "2026-09-02",
+   2335.583984375
+  ],
+  [
+   "2026-09-03",
+   2307.83154296875
+  ],
+  [
+   "2026-09-04",
+   2291.816650390625
+  ],
+  [
+   "2026-09-07",
+   2257.996337890625
+  ],
+  [
+   "2026-09-08",
+   2243.572998046875
+  ],
+  [
+   "2026-09-09",
+   2196.32421875
+  ],
+  [
+   "2026-09-10",
+   2192.44482421875
+  ],
+  [
+   "2026-09-11",
+   2189.162353515625
+  ],
+  [
+   "2026-09-15",
+   2239.096923828125
+  ],
+  [
+   "2026-09-16",
+   2177.225830078125
+  ],
+  [
+   "2026-09-17",
+   2178.41943359375
+  ],
+  [
+   "2026-09-18",
+   2093.868896484375
+  ],
+  [
+   "2026-09-21",
+   2117.443603515625
+  ],
+  [
+   "2026-09-22",
+   2093.868896484375
+  ],
+  [
+   "2026-09-23",
+   2078.55029296875
+  ],
+  [
+   "2026-09-24",
+   2075.964111328125
+  ],
+  [
+   "2026-09-25",
+   2070.990478515625
+  ],
+  [
+   "2026-09-28",
+   2059.750244140625
+  ],
+  [
+   "2026-09-29",
+   2021.65283203125
+  ],
+  [
+   "2026-09-30",
+   2039.756591796875
+  ],
+  [
+   "2026-10-01",
+   2064.027587890625
+  ],
+  [
+   "2026-10-05",
+   2103.218994140625
+  ],
+  [
+   "2026-10-06",
+   2088.895263671875
+  ],
+  [
+   "2026-10-07",
+   2069.299560546875
+  ],
+  [
+   "2026-10-08",
+   2065.022216796875
+  ],
+  [
+   "2026-10-09",
+   2144.59912109375
+  ],
+  [
+   "2026-10-12",
+   2113.76318359375
+  ],
+  [
+   "2026-10-13",
+   2257.300048828125
+  ],
+  [
+   "2026-10-14",
+   2304.89990234375
+  ],
+  [
+   "2026-10-15",
+   2350.0
+  ],
+  [
+   "2026-10-16",
+   2465.0
+  ],
+  [
+   "2026-10-19",
+   2460.89990234375
+  ],
+  [
+   "2026-10-21",
+   2529.0
+  ],
+  [
+   "2026-10-22",
+   2506.89990234375
+  ],
+  [
+   "2026-10-23",
+   2530.0
+  ],
+  [
+   "2026-10-26",
+   2535.0
+  ],
+  [
+   "2026-10-27",
+   2496.89990234375
+  ],
+  [
+   "2026-10-28",
+   2460.0
+  ],
+  [
+   "2026-10-29",
+   2478.0
+  ],
+  [
+   "2026-10-30",
+   2502.60009765625
+  ],
+  [
+   "2026-11-02",
+   2501.699951171875
+  ],
+  [
+   "2026-11-03",
+   2499.10009765625
+  ],
+  [
+   "2026-11-04",
+   2436.0
+  ],
+  [
+   "2026-11-05",
+   2495.699951171875
+  ],
+  [
+   "2026-11-06",
+   2498.5
+  ],
+  [
+   "2026-11-09",
+   2475.39990234375
+  ],
+  [
+   "2026-11-11",
+   2472.10009765625
+  ],
+  [
+   "2026-11-12",
+   2442.39990234375
+  ],
+  [
+   "2026-11-13",
+   2407.5
+  ],
+  [
+   "2026-11-16",
+   2405.0
+  ],
+  [
+   "2026-11-17",
+   2406.60009765625
+  ],
+  [
+   "2026-11-18",
+   2379.5
+  ],
+  [
+   "2026-11-19",
+   2342.699951171875
+  ],
+  [
+   "2026-11-20",
+   2376.199951171875
+  ],
+  [
+   "2026-11-23",
+   2460.0
+  ],
+  [
+   "2026-11-25",
+   2517.300048828125
+  ],
+  [
+   "2026-11-26",
+   2640.300048828125
+  ],
+  [
+   "2026-11-27",
+   2572.5
+  ],
+  [
+   "2026-11-30",
+   2600.199951171875
+  ],
+  [
+   "2026-12-01",
+   2625.10009765625
+  ],
+  [
+   "2026-12-02",
+   2522.300048828125
+  ],
+  [
+   "2026-12-03",
+   2500.0
+  ],
+  [
+   "2026-12-04",
+   2546.0
+  ],
+  [
+   "2026-12-07",
+   2664.60009765625
+  ],
+  [
+   "2026-12-08",
+   2667.10009765625
+  ],
+  [
+   "2026-12-09",
+   2693.0
+  ],
+  [
+   "2026-12-10",
+   2669.89990234375
+  ]
+ ],
+ "index_history": [
+  [
+   "2025-11-20",
+   26192.150390625
+  ],
+  [
+   "2025-11-21",
+   26068.150390625
+  ],
+  [
+   "2025-11-24",
+   25959.5
+  ],
+  [
+   "2025-11-25",
+   25884.80078125
+  ],
+  [
+   "2025-11-26",
+   26205.30078125
+  ],
+  [
+   "2025-11-27",
+   26215.55078125
+  ],
+  [
+   "2025-11-28",
+   26202.94921875
+  ],
+  [
+   "2025-12-01",
+   26175.75
+  ],
+  [
+   "2025-12-02",
+   26032.19921875
+  ],
+  [
+   "2025-12-03",
+   25986.0
+  ],
+  [
+   "2025-12-04",
+   26033.75
+  ],
+  [
+   "2025-12-05",
+   26186.44921875
+  ],
+  [
+   "2025-12-08",
+   25960.55078125
+  ],
+  [
+   "2025-12-09",
+   25839.650390625
+  ],
+  [
+   "2025-12-10",
+   25758.0
+  ],
+  [
+   "2025-12-11",
+   25898.55078125
+  ],
+  [
+   "2025-12-12",
+   26046.94921875
+  ],
+  [
+   "2025-12-15",
+   26027.30078125
+  ],
+  [
+   "2025-12-16",
+   25860.099609375
+  ],
+  [
+   "2025-12-17",
+   25818.55078125
+  ],
+  [
+   "2025-12-18",
+   25815.55078125
+  ],
+  [
+   "2025-12-19",
+   25966.400390625
+  ],
+  [
+   "2025-12-22",
+   26172.400390625
+  ],
+  [
+   "2025-12-23",
+   26177.150390625
+  ],
+  [
+   "2025-12-24",
+   26142.099609375
+  ],
+  [
+   "2025-12-26",
+   26042.30078125
+  ],
+  [
+   "2025-12-29",
+   25942.099609375
+  ],
+  [
+   "2025-12-30",
+   25938.849609375
+  ],
+  [
+   "2025-12-31",
+   26129.599609375
+  ],
+  [
+   "2026-01-01",
+   26146.55078125
+  ],
+  [
+   "2026-01-02",
+   26328.55078125
+  ],
+  [
+   "2026-01-05",
+   26250.30078125
+  ],
+  [
+   "2026-01-06",
+   26178.69921875
+  ],
+  [
+   "2026-01-07",
+   26140.75
+  ],
+  [
+   "2026-01-08",
+   25876.849609375
+  ],
+  [
+   "2026-01-09",
+   25683.30078125
+  ],
+  [
+   "2026-01-12",
+   25790.25
+  ],
+  [
+   "2026-01-13",
+   25732.30078125
+  ],
+  [
+   "2026-01-14",
+   25665.599609375
+  ],
+  [
+   "2026-01-16",
+   25694.349609375
+  ],
+  [
+   "2026-01-19",
+   25585.5
+  ],
+  [
+   "2026-01-20",
+   25232.5
+  ],
+  [
+   "2026-01-21",
+   25157.5
+  ],
+  [
+   "2026-01-22",
+   25289.900390625
+  ],
+  [
+   "2026-01-23",
+   25048.650390625
+  ],
+  [
+   "2026-01-27",
+   25175.400390625
+  ],
+  [
+   "2026-01-28",
+   25342.75
+  ],
+  [
+   "2026-01-29",
+   25418.900390625
+  ],
+  [
+   "2026-01-30",
+   25320.650390625
+  ],
+  [
+   "2026-02-02",
+   25088.400390625
+  ],
+  [
+   "2026-02-03",
+   25727.55078125
+  ],
+  [
+   "2026-02-04",
+   25776.0
+  ],
+  [
+   "2026-02-05",
+   25642.80078125
+  ],
+  [
+   "2026-02-06",
+   25693.69921875
+  ],
+  [
+   "2026-02-09",
+   25867.30078125
+  ],
+  [
+   "2026-02-10",
+   25935.150390625
+  ],
+  [
+   "2026-02-11",
+   25953.849609375
+  ],
+  [
+   "2026-02-12",
+   25807.19921875
+  ],
+  [
+   "2026-02-13",
+   25471.099609375
+  ],
+  [
+   "2026-02-16",
+   25682.75
+  ],
+  [
+   "2026-02-17",
+   25725.400390625
+  ],
+  [
+   "2026-02-18",
+   25819.349609375
+  ],
+  [
+   "2026-02-19",
+   25454.349609375
+  ],
+  [
+   "2026-02-20",
+   25571.25
+  ],
+  [
+   "2026-02-23",
+   25713.0
+  ],
+  [
+   "2026-02-24",
+   25424.650390625
+  ],
+  [
+   "2026-02-25",
+   25482.5
+  ],
+  [
+   "2026-02-26",
+   25496.55078125
+  ],
+  [
+   "2026-02-27",
+   25178.650390625
+  ],
+  [
+   "2026-03-02",
+   24865.69921875
+  ],
+  [
+   "2026-03-04",
+   24480.5
+  ],
+  [
+   "2026-03-05",
+   24765.900390625
+  ],
+  [
+   "2026-03-06",
+   24450.44921875
+  ],
+  [
+   "2026-03-09",
+   24028.05078125
+  ],
+  [
+   "2026-03-10",
+   24261.599609375
+  ],
+  [
+   "2026-03-11",
+   23866.849609375
+  ],
+  [
+   "2026-03-12",
+   23639.150390625
+  ],
+  [
+   "2026-03-13",
+   23151.099609375
+  ],
+  [
+   "2026-03-16",
+   23408.80078125
+  ],
+  [
+   "2026-03-17",
+   23581.150390625
+  ],
+  [
+   "2026-03-18",
+   23777.80078125
+  ],
+  [
+   "2026-03-19",
+   23002.150390625
+  ],
+  [
+   "2026-03-20",
+   23114.5
+  ],
+  [
+   "2026-03-23",
+   22512.650390625
+  ],
+  [
+   "2026-03-24",
+   22912.400390625
+  ],
+  [
+   "2026-03-25",
+   23306.44921875
+  ],
+  [
+   "2026-03-27",
+   22819.599609375
+  ],
+  [
+   "2026-03-30",
+   22331.400390625
+  ],
+  [
+   "2026-04-01",
+   22679.400390625
+  ],
+  [
+   "2026-04-02",
+   22713.099609375
+  ],
+  [
+   "2026-04-06",
+   22968.25
+  ],
+  [
+   "2026-04-07",
+   23123.650390625
+  ],
+  [
+   "2026-04-08",
+   23997.349609375
+  ],
+  [
+   "2026-04-09",
+   23775.099609375
+  ],
+  [
+   "2026-04-10",
+   24050.599609375
+  ],
+  [
+   "2026-04-13",
+   23842.650390625
+  ],
+  [
+   "2026-04-15",
+   24231.30078125
+  ],
+  [
+   "2026-04-16",
+   24196.75
+  ],
+  [
+   "2026-04-17",
+   24353.55078125
+  ],
+  [
+   "2026-04-20",
+   24364.849609375
+  ],
+  [
+   "2026-04-21",
+   24576.599609375
+  ],
+  [
+   "2026-04-22",
+   24378.099609375
+  ],
+  [
+   "2026-04-23",
+   24173.05078125
+  ],
+  [
+   "2026-04-24",
+   23897.94921875
+  ],
+  [
+   "2026-04-27",
+   24092.69921875
+  ],
+  [
+   "2026-04-28",
+   23995.69921875
+  ],
+  [
+   "2026-04-29",
+   24177.650390625
+  ],
+  [
+   "2026-04-30",
+   23997.55078125
+  ],
+  [
+   "2026-05-04",
+   24119.30078125
+  ],
+  [
+   "2026-05-05",
+   24032.80078125
+  ],
+  [
+   "2026-05-06",
+   24330.94921875
+  ],
+  [
+   "2026-05-07",
+   24326.650390625
+  ],
+  [
+   "2026-05-08",
+   24176.150390625
+  ],
+  [
+   "2026-05-11",
+   23815.849609375
+  ],
+  [
+   "2026-05-12",
+   23379.55078125
+  ],
+  [
+   "2026-05-13",
+   23412.599609375
+  ],
+  [
+   "2026-05-14",
+   23689.599609375
+  ],
+  [
+   "2026-05-15",
+   23643.5
+  ],
+  [
+   "2026-05-18",
+   23649.94921875
+  ],
+  [
+   "2026-05-19",
+   23618.0
+  ],
+  [
+   "2026-05-20",
+   23659.0
+  ],
+  [
+   "2026-05-21",
+   23654.69921875
+  ],
+  [
+   "2026-05-22",
+   23719.30078125
+  ],
+  [
+   "2026-05-25",
+   24031.69921875
+  ],
+  [
+   "2026-05-26",
+   23913.69921875
+  ],
+  [
+   "2026-05-27",
+   23907.150390625
+  ],
+  [
+   "2026-05-29",
+   23547.75
+  ],
+  [
+   "2026-06-01",
+   23382.599609375
+  ],
+  [
+   "2026-06-02",
+   23483.55078125
+  ],
+  [
+   "2026-06-03",
+   23405.599609375
+  ],
+  [
+   "2026-06-04",
+   23416.55078125
+  ],
+  [
+   "2026-06-05",
+   23366.69921875
+  ],
+  [
+   "2026-06-08",
+   23123.0
+  ],
+  [
+   "2026-06-09",
+   23242.099609375
+  ],
+  [
+   "2026-06-10",
+   23214.94921875
+  ],
+  [
+   "2026-06-11",
+   23161.599609375
+  ],
+  [
+   "2026-06-12",
+   23622.900390625
+  ],
+  [
+   "2026-06-15",
+   23853.900390625
+  ],
+  [
+   "2026-06-16",
+   23989.150390625
+  ],
+  [
+   "2026-06-17",
+   24085.69921875
+  ],
+  [
+   "2026-06-18",
+   24168.0
+  ],
+  [
+   "2026-06-19",
+   24013.099609375
+  ],
+  [
+   "2026-06-22",
+   24102.900390625
+  ],
+  [
+   "2026-06-23",
+   23824.099609375
+  ],
+  [
+   "2026-06-24",
+   24021.650390625
+  ],
+  [
+   "2026-06-25",
+   24056.0
+  ],
+  [
+   "2026-06-29",
+   23946.25
+  ],
+  [
+   "2026-06-30",
+   23865.75
+  ],
+  [
+   "2026-07-01",
+   24005.849609375
+  ],
+  [
+   "2026-07-02",
+   24175.69921875
+  ],
+  [
+   "2026-07-03",
+   24270.849609375
+  ],
+  [
+   "2026-07-06",
+   24430.349609375
+  ],
+  [
+   "2026-07-07",
+   24398.69921875
+  ],
+  [
+   "2026-07-08",
+   23882.05078125
+  ],
+  [
+   "2026-07-09",
+   23962.80078125
+  ],
+  [
+   "2026-07-10",
+   24206.900390625
+  ],
+  [
+   "2026-07-13",
+   24211.0
+  ],
+  [
+   "2026-07-14",
+   24052.05078125
+  ],
+  [
+   "2026-07-15",
+   24078.5
+  ],
+  [
+   "2026-07-16",
+   24072.75
+  ],
+  [
+   "2026-07-17",
+   24334.30078125
+  ],
+  [
+   "2026-07-20",
+   24238.5
+  ],
+  [
+   "2026-07-21",
+   24187.69921875
+  ],
+  [
+   "2026-07-22",
+   23996.25
+  ],
+  [
+   "2026-07-23",
+   23869.599609375
+  ],
+  [
+   "2026-07-24",
+   23767.44921875
+  ],
+  [
+   "2026-07-27",
+   23995.94921875
+  ],
+  [
+   "2026-07-28",
+   23985.349609375
+  ],
+  [
+   "2026-07-29",
+   24250.19921875
+  ],
+  [
+   "2026-07-30",
+   24317.150390625
+  ],
+  [
+   "2026-07-31",
+   24383.599609375
+  ],
+  [
+   "2026-08-03",
+   24774.30078125
+  ],
+  [
+   "2026-08-04",
+   24614.900390625
+  ],
+  [
+   "2026-08-05",
+   24624.650390625
+  ],
+  [
+   "2026-08-06",
+   24636.0
+  ],
+  [
+   "2026-08-07",
+   24570.650390625
+  ],
+  [
+   "2026-08-10",
+   24583.80078125
+  ],
+  [
+   "2026-08-11",
+   24471.69921875
+  ],
+  [
+   "2026-08-12",
+   24435.94921875
+  ],
+  [
+   "2026-08-13",
+   24395.849609375
+  ],
+  [
+   "2026-08-14",
+   24366.0
+  ],
+  [
+   "2026-08-17",
+   24287.650390625
+  ],
+  [
+   "2026-08-18",
+   24154.900390625
+  ],
+  [
+   "2026-08-19",
+   24078.30078125
+  ],
+  [
+   "2026-08-20",
+   24231.849609375
+  ],
+  [
+   "2026-08-21",
+   24252.0
+  ],
+  [
+   "2026-08-24",
+   24219.05078125
+  ],
+  [
+   "2026-08-25",
+   24334.55078125
+  ],
+  [
+   "2026-08-26",
+   24207.75
+  ],
+  [
+   "2026-08-27",
+   24090.849609375
+  ],
+  [
+   "2026-08-28",
+   24175.650390625
+  ],
+  [
+   "2026-08-31",
+   24080.400390625
+  ],
+  [
+   "2026-09-01",
+   24055.80078125
+  ],
+  [
+   "2026-09-02",
+   23914.44921875
+  ],
+  [
+   "2026-09-03",
+   23873.44921875
+  ],
+  [
+   "2026-09-04",
+   23897.69921875
+  ],
+  [
+   "2026-09-07",
+   23779.150390625
+  ],
+  [
+   "2026-09-08",
+   23635.099609375
+  ],
+  [
+   "2026-09-09",
+   23431.5
+  ],
+  [
+   "2026-09-10",
+   23477.80078125
+  ],
+  [
+   "2026-09-11",
+   23398.099609375
+  ],
+  [
+   "2026-09-15",
+   23118.599609375
+  ],
+  [
+   "2026-09-16",
+   23217.599609375
+  ],
+  [
+   "2026-09-17",
+   23270.599609375
+  ],
+  [
+   "2026-09-18",
+   23346.400390625
+  ],
+  [
+   "2026-09-21",
+   23414.30078125
+  ],
+  [
+   "2026-09-22",
+   23329.0
+  ],
+  [
+   "2026-09-23",
+   23446.80078125
+  ],
+  [
+   "2026-09-24",
+   23063.099609375
+  ],
+  [
+   "2026-09-25",
+   23140.5
+  ],
+  [
+   "2026-09-28",
+   22780.25
+  ],
+  [
+   "2026-09-29",
+   22716.19921875
+  ],
+  [
+   "2026-09-30",
+   22620.44921875
+  ],
+  [
+   "2026-10-01",
+   22421.94921875
+  ],
+  [
+   "2026-10-05",
+   22555.75
+  ],
+  [
+   "2026-10-06",
+   22776.099609375
+  ],
+  [
+   "2026-10-07",
+   22603.05078125
+  ],
+  [
+   "2026-10-08",
+   22231.80078125
+  ],
+  [
+   "2026-10-09",
+   22520.44921875
+  ],
+  [
+   "2026-10-12",
+   22363.349609375
+  ],
+  [
+   "2026-10-13",
+   22721.94921875
+  ],
+  [
+   "2026-10-14",
+   22622.69921875
+  ],
+  [
+   "2026-10-15",
+   22997.349609375
+  ],
+  [
+   "2026-10-16",
+   23146.150390625
+  ],
+  [
+   "2026-10-19",
+   22888.94921875
+  ],
+  [
+   "2026-10-21",
+   22811.349609375
+  ],
+  [
+   "2026-10-22",
+   22687.650390625
+  ],
+  [
+   "2026-10-23",
+   22600.0
+  ],
+  [
+   "2026-10-26",
+   22753.19921875
+  ],
+  [
+   "2026-10-27",
+   22749.75
+  ],
+  [
+   "2026-10-28",
+   22698.849609375
+  ],
+  [
+   "2026-10-29",
+   22936.75
+  ],
+  [
+   "2026-10-30",
+   23053.099609375
+  ],
+  [
+   "2026-11-02",
+   23440.80078125
+  ],
+  [
+   "2026-11-03",
+   23810.849609375
+  ],
+  [
+   "2026-11-04",
+   23960.599609375
+  ],
+  [
+   "2026-11-05",
+   24536.599609375
+  ],
+  [
+   "2026-11-06",
+   25030.349609375
+  ],
+  [
+   "2026-11-09",
+   25044.650390625
+  ],
+  [
+   "2026-11-11",
+   25255.05078125
+  ],
+  [
+   "2026-11-12",
+   25299.349609375
+  ],
+  [
+   "2026-11-13",
+   25144.30078125
+  ],
+  [
+   "2026-11-16",
+   25291.099609375
+  ],
+  [
+   "2026-11-17",
+   25387.400390625
+  ],
+  [
+   "2026-11-18",
+   25227.94921875
+  ],
+  [
+   "2026-11-19",
+   25514.30078125
+  ],
+  [
+   "2026-11-20",
+   25800.599609375
+  ],
+  [
+   "2026-11-23",
+   25349.650390625
+  ],
+  [
+   "2026-11-25",
+   25819.25
+  ],
+  [
+   "2026-11-26",
+   25884.5
+  ],
+  [
+   "2026-11-27",
+   25607.19921875
+  ],
+  [
+   "2026-11-30",
+   26150.55078125
+  ],
+  [
+   "2026-12-01",
+   25893.25
+  ],
+  [
+   "2026-12-02",
+   25670.0
+  ],
+  [
+   "2026-12-03",
+   25648.5
+  ],
+  [
+   "2026-12-04",
+   25698.900390625
+  ],
+  [
+   "2026-12-07",
+   25921.19921875
+  ],
+  [
+   "2026-12-08",
+   25935.349609375
+  ],
+  [
+   "2026-12-09",
+   25963.349609375
+  ],
+  [
+   "2026-12-10",
+   25877.75
+  ]
+ ],
+ "evidence": [
+  {
+   "id": "P1",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "Tata Consultancy Services (TCS.NS) closed at INR 2669.90 on 2026-12-10.",
+   "url": "https://finance.yahoo.com/quote/TCS.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "P2",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "Tata Consultancy Services returned 6.80% over the last 1 week (5 trading days).",
+   "url": "https://finance.yahoo.com/quote/TCS.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "P3",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "Over the last 4 weeks (20 trading days) Tata Consultancy Services returned 8.00% versus 2.47% for the NIFTY 50, a difference of 5.54 percentage points.",
+   "url": "https://finance.yahoo.com/quote/TCS.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "P4",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "Tata Consultancy Services returned 21.78% over the last 12 weeks (60 trading days).",
+   "url": "https://finance.yahoo.com/quote/TCS.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "P5",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "Over the last 52 weeks Tata Consultancy Services traded between INR 1961.36 and INR 3187.34; the latest close is -16.23% from the 52-week high.",
+   "url": "https://finance.yahoo.com/quote/TCS.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "P6",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "The annualised volatility of Tata Consultancy Services over the last 60 trading days is 33.38%.",
+   "url": "https://finance.yahoo.com/quote/TCS.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "P7",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "Tata Consultancy Services trades at a trailing P/E ratio of 18.52.",
+   "url": "https://finance.yahoo.com/quote/TCS.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "P8",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "Tata Consultancy Services is classified in the Technology sector.",
+   "url": "https://finance.yahoo.com/quote/TCS.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "N1",
+   "kind": "news",
+   "source_name": "Manufacturing Digital",
+   "text": "How TCS & Mistral Bring Physics AI to Vehicle Crash Testing",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSWNiLTZvUWhhVXY3Ujc0UW1kY2dnTFg3YmVXUl9Hb2lkRWw1QmVVQXdHU0hoOWotS25WVVNVRVFXN0ljY0R5M2hCYnlyVzVkcDZUWF80eDBTRlE0YWgyVUpTMHV3azdHRld0cHdOeEZHWDB2WW5CSVlBdzlGaXNPdHJPdTFKT2FNYjNicVJFb0pRTlJ2ZE1pdHUwZVVkclU2cjhUMDJnRG5kcF82WGdJ?oc=5",
+   "published_at": "2026-12-09T17:28:18Z",
+   "title": "How TCS & Mistral Bring Physics AI to Vehicle Crash Testing"
+  },
+  {
+   "id": "N2",
+   "kind": "news",
+   "source_name": "TechGig",
+   "text": "TCS partners with Mistral on physics AI model for automotive engineering",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSGo5NEF3T2FsOUpBZXUwV2tpSEJlX0pmX3loQTY0REJZV1hHZkFhNm82TnRUcUhXS09zRWVrODA3SW82MVVVakNPSVM2eHBocmhrM1JtTngyTjhyRGpaUndiemVmYS1US09Tc1hMMkluRV8zaTV4TDJBOW5JcnZYYkxzU1VROEczTmJPckdFZUltUE9pcDkzbmNjNWlkTUI1aUdKcFlkSHJWd0xEelNCVWZGdVhCeUktclJMSXNHazM4QTZIZVhHYVlseWhoYjdjRkZkdGVEZ2lUUkUtTHhMUjNSNUbSAbQBQVVfeXFMTzM1TVdkUzYtV2taNFBVSmd0VkxxbVpSaERiVUlmZzFIUEVvT0R3em9mYV9NNzl3ZkdiYnc4cG5USDVpSmo1SmFSVVFzZGhvcWxTTDY2WXN0R2ZMTEwtcmxTY0MyVE9iYmJBd2Z6WVFjVVdQQ0luamI2TFE1UGU2Nm5RZlNGbG9HRW9yaXc0RlFMNktWLWcxT2Rlam5JUEdzYzV4NWJsM2lXQnhWUFlNeXhYUzRi?oc=5",
+   "published_at": "2026-12-09T16:36:10Z",
+   "title": "TCS partners with Mistral on physics AI model for automotive engineering"
+  },
+  {
+   "id": "N3",
+   "kind": "news",
+   "source_name": "Wisevoter",
+   "text": "Tata Consultancy Services Develops Automotive Crash Model With Mistral's Physics AI",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbm15QWx6dHNnMkJTbFRwOWtZQmViak9nejliS2lZWE5nMktzWFFoSXpsT09jVlp5MEVnNEdjVm9PRDJLNmg2a3BzbXNaNWpWV1Q3WmlRdnRDWkxLXzFJNlJTR0xwcThqeUt1bVJpVkk4VGxMVDY3VHlXbEZFSW92QXVZSEpDT01EZWc?oc=5",
+   "published_at": "2026-12-09T10:59:00Z",
+   "title": "Tata Consultancy Services Develops Automotive Crash Model With Mistral's Physics AI"
+  },
+  {
+   "id": "N4",
+   "kind": "news",
+   "source_name": "Machine Maker",
+   "text": "TCS, Mistral Partner on Physics AI for Automotive Engineering",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS2t6RjhUdWh3Um5HdTBadU5XQ2tFNG9DLUVvYXRjMTc4MVR2TlZTaXRiSEpkTzJQOU5fQlVkTUh2dUdtSmJ2WWZCMkhJTDZoeE5NWjBMYVM1YUE2bEU3R0NjTTRlR2tEbFRWT2Z1VGFxUTVxLVQ1NzYyOEFBTzZjOUt6VjJxMGpyeHRUT0U1dkRuOTdDcWRQNldn?oc=5",
+   "published_at": "2026-12-09T10:53:07Z",
+   "title": "TCS, Mistral Partner on Physics AI for Automotive Engineering"
+  },
+  {
+   "id": "N5",
+   "kind": "news",
+   "source_name": "scanx.trade",
+   "text": "TCS to reimagine Bureau of Indian Standards' Manakonline as AI-powered platform",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVy1XTXg5UkhURTVYWWpEVDluZWx5clJRc242LWdmZ2xBMjdRcVo1ZW1IYzA0RVNIald6TExmSXlxS3pGTUNaRUpuOFNKZ1ZCUlJ6Sl9HSm9lTjdzQW9lLWhBQkRYTmpCWUhZODduTFNWVlRUOHdlZzg1S3diMWgzcUtrbmpMRWpKY0I3QlFCNENnSGo0cU90TGF2U3lhZ3JEYlJ0MEw0Y3k0YlYzM0lYSUlwa0VNX1ZHWWRGSWFB?oc=5",
+   "published_at": "2026-12-09T10:44:08Z",
+   "title": "TCS to reimagine Bureau of Indian Standards' Manakonline as AI-powered platform"
+  },
+  {
+   "id": "N6",
+   "kind": "news",
+   "source_name": "Business Today",
+   "text": "TCS, Infosys, HCLTech shares climb; what's driving buying interest in IT stocks?",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSlV0STFTa2lDbVJSTDN3RHNEOEhSUjNMaEk2RVpOTFgzVzZ2SUlCSnNPRHQyLVNMRm54ZGRCbk90aXR1ZjU0SVkwZUNjME9UdTh4UDRtWWM1a1JYUFZrcHg0YUJZRXdtR08yOVNwdmxUMXFIMzZobXFoUEF4WDhSOGJoeWxsMi1YUUE4TnZfYUp2VWhzRjJUQW5XbFduVkFJaDgxY25zZVpHNURna2dkN3hKT1RWa2lUTDlFd0ZBdWd0cUNWMDhtZG1aUzJ2QmZOQnJHVjlmUkZlS1HSAeABQVVfeXFMTlVBVi04S2NmVnZnUXlYZ1B5aFdDQThESDgydWc5el8xMVkwUWd4Nm9EZGl6Qmx0aXd0V3Q0N2RkcF9XNlljam9ROHB2LXh5N18yWGVYVzVKNlAtTUlDRTE2Mm1NZ0FIM1pGQ2x6VmluNXk0OWk3VTFJQldNSTFkUjB1T2hDUzItVUZyZEdhdnFrQzhDaFBaTTJMYVJXYVJtQ1Nkc1ozN1N4Rzk0TFF2ck0xTlZ3QXhtNEQ0UjJwZHVMRnBiQ0YxQ1ZXN1dub1FQY1l0VElpTjBJdWRhbHdiRVg?oc=5",
+   "published_at": "2026-12-09T10:03:01Z",
+   "title": "TCS, Infosys, HCLTech shares climb; what's driving buying interest in IT stocks?"
+  },
+  {
+   "id": "N7",
+   "kind": "news",
+   "source_name": "FlipItMoney",
+   "text": "TCS Chosen by BIS to Enhance Manakonline Platform with AI Solutions",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLUdHM0poSVl2eWpyVURGMnNlQ2NPZDlvZ3JzTXF6WExsczNKcTd0cDlhUUhFNVM3ZVJ5RjBNOEFfLW1NSFVYSjhpd2xmU1k5R0pKdFU0c05IcmJlQU93OTFDS2ZYXzViV19ZS0VaeHF4QVVVSzJKQ3JwYWdNNW9obzg0QWNCT1c4OVlFN0tCb2NKeEIwejJJSjVB?oc=5",
+   "published_at": "2026-12-09T08:51:36Z",
+   "title": "TCS Chosen by BIS to Enhance Manakonline Platform with AI Solutions"
+  },
+  {
+   "id": "N8",
+   "kind": "news",
+   "source_name": "Youth Incorporated Magazine",
+   "text": "TCS InQuizitive Hosts 2026 National Finale In Mumbai; Delhi Public School, Kolkata Emerges As National Champion",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2Y0JlanMtekFXZDZzN0o1RXhOaWNDMkVhWXhuOE9ONndYNkFMaTZMSlY0Ui1yYmFBMjJ0XzhlOTBLVnBhQ2ltWFlmT1h1WThHNktyTWdPXzZqSVpheXBic1U0VkNOVXFIODB0WExRdHE2S1lE?oc=5",
+   "published_at": "2026-12-09T08:50:02Z",
+   "title": "TCS InQuizitive Hosts 2026 National Finale In Mumbai; Delhi Public School, Kolkata Emerges As National Champion"
+  },
+  {
+   "id": "N9",
+   "kind": "news",
+   "source_name": "GK Today",
+   "text": "BIS Selects TCS to Upgrade Manakonline with AI",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4xUl81YjhXQkdEd2xnVVFZUmhCWWpIbVBQMDJKbS11emtnN3dnVFFHWFRRUGYtQ01RRll5aEtfTmd6eEtmbHZsQUxjdXFydC1pNV9tWnJXRWVGLTE0dFdvRHZrcFhkQ1lCTl8tQl9PS0tubE5pc3RkVU1R?oc=5",
+   "published_at": "2026-12-09T08:32:51Z",
+   "title": "BIS Selects TCS to Upgrade Manakonline with AI"
+  },
+  {
+   "id": "N10",
+   "kind": "news",
+   "source_name": "Business Today",
+   "text": "TCS wins BIS Manakonline modernisation mandate; JM Financial flags AI, cybersecurity opportunities",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPaTFGc0NGUXk3OTVmR3hKVmlOcWZuSU13SG1iNHpoT2pFOHpGdGQ4THNBOGVnY3R3MmF5VjBJN01Ub2RJZ25ldDRDeWg1bXRwYnhwQnQ2bmppSFJ4RENnVXl3WHBIRWw3cjZCeFJBaWx6OVMtSUV0Mmc5MFpTZEdtX1BoSmNONUpyTGZwSng4TTNfNmtFbTYzM2I4eU5BdDB2cGlGaExtTG13a3hjVHROU09zSGdkWnB6eER5MVBVTXdWVk9fMDB5RXdMcmpyMmlmNmFmN3FwYmMtazBmOVJhdEZ0V09sNzRNZHZ5MG5ucmhxbDhESUZF0gH8AUFVX3lxTFBHU3VjbEdIRnl1eDh5WTI5M3FIdVphMFYtNTI2bkNuRWFLVXBKTUtua1ByaXFPUXZNY0pDVGZhUnhLZFRyeWUtemlpZHJ2Y0dCOXZYS0pCcnh1bjBCSEZmbVFvV3l5NWdRNWtCOUxDVEZUR0JNQWthY2oxdFI5YkZwc1NCLVBoZnhaYVI5a1BwUl80ek9nOW1NMXQ0ZVZjZl9pZFFTekR2R1VGZUxPQnFFT05xd0ZFY3NnWC1Fd3paa3I3dWJOMDB0U3FwbzBEVmQxbHlHaXZVczFXdVRGYVR5UmJBTEJpRVZvWHFJamxvTDVVOXRCcXZOdXJlSQ?oc=5",
+   "published_at": "2026-12-09T07:43:57Z",
+   "title": "TCS wins BIS Manakonline modernisation mandate; JM Financial flags AI, cybersecurity opportunities"
+  },
+  {
+   "id": "N11",
+   "kind": "news",
+   "source_name": "Swarajya",
+   "text": "TCS To Modernise Bureau Of Indian Standards\u2019 Manakonline Portal Into AI-Powered Platform, Benefiting Nearly 7.5 Lakh Users",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPS05uRVN4Mlc4X2gtZkQ1M3pfT1NUdVdiZzBqazNuTGpxbUNVNUxNMmQ5Qkk2XzdjVU0wVXlIQWltQ3oyUVlIblVjRG92aXVXV2FxUE1hWGtyaG5GZ3gxREFjVmVzaWl3S1NMTG5lTlBwSmtHWkVnWWtzRWpNR0xQOTYxQmFnTnNNeG1SemluWjVlNHYyOUhJdTdzUk5mdkdzM1M5NW9TQk8zclRpcnBZYXZyblhDZXp1TkN0RnZ4dzl1R0oxQ0Y2ZEUwLUU0cGsxS3Y3dXJuNnBzN2UtN3fSAe4BQVVfeXFMUFhLV0QzS3YwWC04eEs3ZkwyRDlWZ3EySmJYV1BhLV9uQjRvZlFNOXVtS21KZTlYWnNCUWFCX1pfWm9wcXNnY0I2UXdvdDhWelcxNHZMSTFDUnVnS0ZUTVE5R1JLcEotRVpxU1gzMmFtcDdIWU9nYkVUQ1k5QVJjUTMxSVQ1dGZFaGJwNTloc3ZfcnhHVldzRC1obWV1WU5ybE1YemtmbmxCLXdkVWoycF9JN1BmbV9rOHJpeUNZcFBfVWlzNS1TZDdoTjU1V3JSRjNGY18yZlUxVVpxUmlINnBSTHNQaW5ocXBkNnVwdw?oc=5",
+   "published_at": "2026-12-09T07:43:03Z",
+   "title": "TCS To Modernise Bureau Of Indian Standards\u2019 Manakonline Portal Into AI-Powered Platform, Benefiting Nearly 7.5 Lakh Users"
+  },
+  {
+   "id": "N12",
+   "kind": "news",
+   "source_name": "HDFC Sky",
+   "text": "TCS Secures BIS Manakonline AI Platform Modernisation Project; Shares Rise 1.50%",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAtbDRKeXZXSGFoNTJ2aW02aVkxY3RNQ3NxUDBqb0R0RWlTaVhKYk9NSmltdUlkMl9mNkVYMGJjbDRjZXlmWmlRczV6UzZKeTBwOEJpdXkyd3U4RW52YW1lRV9QNllKa3NkRWc0bk1FNkVDQ2FTSl8waHRB?oc=5",
+   "published_at": "2026-12-09T07:38:47Z",
+   "title": "TCS Secures BIS Manakonline AI Platform Modernisation Project; Shares Rise 1.50%"
+  },
+  {
+   "id": "N13",
+   "kind": "news",
+   "source_name": "The Hindu",
+   "text": "BIS onboards TCS to strengthen its portal Manakonline as an AI-powered digital platform",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPc1hwd1pzX01sRS1FZUVYVUFYMG5MaXNEMVdXX2s3dm1IYjFDdEJzZHBRNlV4aFZudXpvc01qTVo4b3VUSGd5SWdfT081ekhKSDdSUWM5NlN2SkVnSmVNdEs2N2RnOGNGUzZod2kwZE9vRDh2Vzdwdl9Id3FLWWJYQ3IxSXVwLS1WSjY5cTE1Y2Rrd2ZXcU1UdEM2eFh6NGRyVjFyVXVfYWYzMm9HaEpmdnRnVlZpNWhCQ0piZVh3MWhoSDVZTVl6TlEtNkc4cTZZODhlLXZrdVZOZk9zWGZJ0gHfAUFVX3lxTE9zWHB3WnNfTWxFLUVlRVhVQVgwbkxpc0QxV1dfazd2bUhiMUN0QnNkcFE2VXhoVm51em9zTWpNWjhvdVRIZ3lJZ19PTzV6SEpIN1JRYzk2U3ZKRWdKZU10SzY3ZGc4Y0ZTNmh3aTBkT29EOHZXN3B2X0h3cUtZYlhDcjFJdXAtLVZKNjlxMTVjZGt3ZldxTVR0QzZ4WHo0ZHJWMXJVdV9hZjMyb0doSmZ2dGdWVmk1aEJDSmJlWHcxaGhINVlNWXpOUS02RzhxNlk4OGUtdmt1Vk5mT3NYZkk?oc=5",
+   "published_at": "2026-12-09T07:33:05Z",
+   "title": "BIS onboards TCS to strengthen its portal Manakonline as an AI-powered digital platform"
+  },
+  {
+   "id": "N14",
+   "kind": "news",
+   "source_name": "Urban Acres",
+   "text": "TCS to modernise BIS Manakonline portal for 7.5 lakh users",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1kR3ROd1lpZU1zT3VGaUFmWGdwczZnVVNXelk3bkhmNjNldGNpczdLdWktN0VZdW00dm1aQ0FadzFiSTNKNXFuUTJ1eV9TLVVKaFNfWkRVMGJldm1mbUFMaXJPc3ZxTnY0bDZWcUh6NUxKbGRqV2RKdw?oc=5",
+   "published_at": "2026-12-09T07:30:59Z",
+   "title": "TCS to modernise BIS Manakonline portal for 7.5 lakh users"
+  },
+  {
+   "id": "N15",
+   "kind": "news",
+   "source_name": "Howl.Link",
+   "text": "TCS to reimagine Bureau of Indian Standards\u2019 Manakonline as an AI-powered digital platform | EquityBulls",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5hZzBVXzZqbnFteE9RMXN3RkZIcldSYmJLQi1fQmduNm1VYmNzTkk3aXV4Q0xYaTdfTmln?oc=5",
+   "published_at": "2026-12-09T07:19:04Z",
+   "title": "TCS to reimagine Bureau of Indian Standards\u2019 Manakonline as an AI-powered digital platform | EquityBulls"
+  }
+ ],
+ "facts": [
+  {
+   "id": "P1",
+   "evidence_id": "P1",
+   "statement": "Tata Consultancy Services (TCS.NS) closed at INR 2669.90 on 2026-12-10.",
+   "quote": "Tata Consultancy Services (TCS.NS) closed at INR 2669.90 on 2026-12-10.",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "P2",
+   "evidence_id": "P2",
+   "statement": "Tata Consultancy Services returned 6.80% over the last 1 week (5 trading days).",
+   "quote": "Tata Consultancy Services returned 6.80% over the last 1 week (5 trading days).",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "P3",
+   "evidence_id": "P3",
+   "statement": "Over the last 4 weeks (20 trading days) Tata Consultancy Services returned 8.00% versus 2.47% for the NIFTY 50, a difference of 5.54 percentage points.",
+   "quote": "Over the last 4 weeks (20 trading days) Tata Consultancy Services returned 8.00% versus 2.47% for the NIFTY 50, a difference of 5.54 percentage points.",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "P4",
+   "evidence_id": "P4",
+   "statement": "Tata Consultancy Services returned 21.78% over the last 12 weeks (60 trading days).",
+   "quote": "Tata Consultancy Services returned 21.78% over the last 12 weeks (60 trading days).",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "P5",
+   "evidence_id": "P5",
+   "statement": "Over the last 52 weeks Tata Consultancy Services traded between INR 1961.36 and INR 3187.34; the latest close is -16.23% from the 52-week high.",
+   "quote": "Over the last 52 weeks Tata Consultancy Services traded between INR 1961.36 and INR 3187.34; the latest close is -16.23% from the 52-week high.",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "P6",
+   "evidence_id": "P6",
+   "statement": "The annualised volatility of Tata Consultancy Services over the last 60 trading days is 33.38%.",
+   "quote": "The annualised volatility of Tata Consultancy Services over the last 60 trading days is 33.38%.",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "P7",
+   "evidence_id": "P7",
+   "statement": "Tata Consultancy Services trades at a trailing P/E ratio of 18.52.",
+   "quote": "Tata Consultancy Services trades at a trailing P/E ratio of 18.52.",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "P8",
+   "evidence_id": "P8",
+   "statement": "Tata Consultancy Services is classified in the Technology sector.",
+   "quote": "Tata Consultancy Services is classified in the Technology sector.",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "F1",
+   "evidence_id": "N2",
+   "statement": "TCS partnered with Mistral on a physics AI model for automotive engineering.",
+   "quote": "TCS partners with Mistral on physics AI model for automotive engineering",
+   "sentiment": "positive"
+  },
+  {
+   "id": "F2",
+   "evidence_id": "N10",
+   "statement": "TCS secured a mandate to modernise the BIS Manakonline platform.",
+   "quote": "TCS wins BIS Manakonline modernisation mandate; JM Financial flags AI, cybersecurity opportunities",
+   "sentiment": "positive"
+  },
+  {
+   "id": "F3",
+   "evidence_id": "N11",
+   "statement": "TCS is set to modernise the Bureau of Indian Standards' Manakonline portal into an AI-powered platform for nearly 7.5 lakh users.",
+   "quote": "TCS To Modernise Bureau Of Indian Standards\u2019 Manakonline Portal Into AI-Powered Platform, Benefiting Nearly 7.5 Lakh Users",
+   "sentiment": "positive"
+  },
+  {
+   "id": "F4",
+   "evidence_id": "N12",
+   "statement": "TCS obtained the BIS Manakonline AI platform modernisation project as its shares increased 1.50%.",
+   "quote": "TCS Secures BIS Manakonline AI Platform Modernisation Project; Shares Rise 1.50%",
+   "sentiment": "positive"
+  }
+ ],
+ "claims": [
+  {
+   "text": "TCS partnered with Mistral on a physics AI model for automotive engineering.",
+   "fact_ids": [
+    "F1"
+   ],
+   "stance": "positive",
+   "rejection_reason": null
+  },
+  {
+   "text": "TCS secured a mandate to modernise the Bureau of Indian Standards' Manakonline platform.",
+   "fact_ids": [
+    "F2"
+   ],
+   "stance": "positive",
+   "rejection_reason": null
+  },
+  {
+   "text": "The modernization of the Bureau of Indian Standards' Manakonline portal will create an AI-powered platform for nearly 7.5 lakh users.",
+   "fact_ids": [
+    "F3"
+   ],
+   "stance": "neutral",
+   "rejection_reason": null
+  },
+  {
+   "text": "Over the last 4 weeks, TCS returned 8.00%, outperforming the NIFTY 50's 2.47% return by 5.54 percentage points.",
+   "fact_ids": [
+    "P3"
+   ],
+   "stance": "positive",
+   "rejection_reason": null
+  },
+  {
+   "text": "At its latest close of INR 2669.90 on 2026-12-10, TCS traded 16.23% below its 52-week high of INR 3187.34.",
+   "fact_ids": [
+    "P1",
+    "P5"
+   ],
+   "stance": "negative",
+   "rejection_reason": null
+  },
+  {
+   "text": "TCS demonstrated price volatility, recording an annualised volatility of 33.38% over the last 60 trading days.",
+   "fact_ids": [
+    "P6"
+   ],
+   "stance": "negative",
+   "rejection_reason": null
+  }
+ ],
+ "rejected_claims": [],
+ "rejected_facts": [],
+ "suspicious_ids": [],
+ "warnings": [],
+ "generated_at": "2026-12-10 04:53 UTC",
+ "model": "gemini-3.5-flash",
+ "anchor": {
+  "p": 0.5,
+  "model": "naive",
+  "signals": {
+   "exc_20": 0.05535643914217858,
+   "exc_60": 0.11555084236751356,
+   "vol_20": 0.36261346202994926,
+   "dist_high": -0.16234167870835947
+  },
+  "base_rate": 0.5
+ },
+ "debate": {
+  "openings": {
+   "bull": [
+    {
+     "text": "TCS returned 8.00% over the last 4 weeks compared to 2.47% for the NIFTY 50, a difference of 5.54 percentage points, alongside a 21.78% return over 12 weeks.",
+     "fact_ids": [
+      "P3",
+      "P4"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "TCS partnered with Mistral on a physics AI model and secured a project to modernise the BIS Manakonline portal into an AI platform for nearly 7.5 lakh users.",
+     "fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "Trading at a P/E ratio of 18.52, TCS gained 6.80% over 1 week and remains -16.23% from its 52-week high of INR 3187.34.",
+     "fact_ids": [
+      "P2",
+      "P5",
+      "P7"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    }
+   ],
+   "bear": [
+    {
+     "text": "The stock exhibits high price instability, showing an annualised volatility of 33.38% over the last 60 trading days, which could trigger sharp pullbacks following recent short-term gains.",
+     "fact_ids": [
+      "P6"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "Despite returning 6.80% over one week and 21.78% over 12 weeks, the current price of INR 2669.90 remains -16.23% below its 52-week high of INR 3187.34.",
+     "fact_ids": [
+      "P1",
+      "P2",
+      "P4",
+      "P5"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    }
+   ],
+   "skeptic": [
+    {
+     "text": "Recent news about AI partnerships and platform modernization projects may simply reflect short-term hype, which does not guarantee outperformance will continue over the coming weeks.",
+     "fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "Single-day share price moves from contract wins, such as a 1.50% increase, show immediate market noise rather than reliable evidence for future returns.",
+     "fact_ids": [
+      "F4"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "Past returns over 4 weeks do not ensure future success, especially given an annualised volatility of 33.38% over 60 trading days.",
+     "fact_ids": [
+      "P3",
+      "P6"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    }
+   ]
+  },
+  "rebuttals": {
+   "bull": [
+    {
+     "text": "Bear worries about 33.38% volatility, but strong momentum delivered an 8.00% return over 4 weeks compared to 2.47% for NIFTY 50, outperforming by 5.54 percentage points.",
+     "fact_ids": [
+      "P3",
+      "P6"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "Skeptic dismisses contract wins, but modernising the BIS Manakonline portal for nearly 7.5 lakh users alongside a Mistral AI deal supports business growth at a reasonable P/E ratio of 18.52.",
+     "fact_ids": [
+      "F1",
+      "F3",
+      "P7"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    }
+   ],
+   "bear": [
+    {
+     "text": "Bull highlights recent gains like 6.80% over 1 week and 21.78% over 12 weeks, but high annualized volatility of 33.38% indicates serious downside risk of a sharp pullback.",
+     "fact_ids": [
+      "P2",
+      "P4",
+      "P6"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "Bull assumes upside because the price is -16.23% from its 52-week high of INR 3187.34, but closing at INR 2669.90 leaves it susceptible after recent momentum fades.",
+     "fact_ids": [
+      "P1",
+      "P5"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    }
+   ],
+   "skeptic": [
+    {
+     "text": "Analysts rely on past returns of 21.78% over 12 weeks and the -16.23% distance from the 52-week high, but past trends do not reliably forecast future relative performance.",
+     "fact_ids": [
+      "P4",
+      "P5"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    }
+   ]
+  },
+  "judges": [
+   {
+    "key_points": [
+     {
+      "text": "TCS outperformed the broader market over recent weeks while securing new artificial intelligence partnerships and government contracts.",
+      "fact_ids": [
+       "P3",
+       "F1",
+       "F2"
+      ],
+      "stance": "neutral",
+      "rejection_reason": null
+     },
+     {
+      "text": "High annualized volatility over recent trading days indicates that the stock faces significant risk of a price pullback.",
+      "fact_ids": [
+       "P6"
+      ],
+      "stance": "neutral",
+      "rejection_reason": null
+     },
+     {
+      "text": "Single-day price gains from contract announcements might reflect brief enthusiasm rather than durable performance over the coming month.",
+      "fact_ids": [
+       "F4"
+      ],
+      "stance": "neutral",
+      "rejection_reason": null
+     }
+    ],
+    "adjustment_pp": 0.0,
+    "verdict": "The company shows solid short term momentum and contract wins, but high volatility creates uncertainty about outperforming the broader index over the coming month.",
+    "what_would_change": [
+     "A major broad market downturn that heavily impacts technology sector stocks.",
+     "A sharp drop in company revenues or the cancellation of major technology contracts.",
+     "A significant shift in broader market sentiment away from the IT sector."
+    ]
+   },
+   {
+    "key_points": [
+     {
+      "text": "TCS outperformed the index by 5.54 percentage points over 4 weeks, achieving an 8.00% return while trading at a P/E ratio of 18.52.",
+      "fact_ids": [
+       "P3",
+       "P7"
+      ],
+      "stance": "neutral",
+      "rejection_reason": null
+     },
+     {
+      "text": "New initiatives, including modernising a platform for nearly 7.5 lakh users and a physics AI partnership, reflect ongoing business expansion.",
+      "fact_ids": [
+       "F1",
+       "F3"
+      ],
+      "stance": "neutral",
+      "rejection_reason": null
+     },
+     {
+      "text": "An annualised volatility of 33.38% over 60 trading days highlights downside risk while the stock remains -16.23% below its peak.",
+      "fact_ids": [
+       "P5",
+       "P6"
+      ],
+      "stance": "neutral",
+      "rejection_reason": null
+     }
+    ],
+    "adjustment_pp": 0.0,
+    "verdict": "Recent contract wins and solid short-term momentum are offset by high price volatility, leaving the overall outlook balanced against the broader index.",
+    "what_would_change": [
+     "A broader slowdown in technology sector spending that undermines earnings growth.",
+     "Significant cancellation or execution delays on major public sector software modernization projects.",
+     "A sustained reduction in stock volatility combined with persistent market outperformance."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "text": "Bull focuses on contract wins, but a 1.50% single-day share price increase from the BIS news reflects temporary headline noise rather than guaranteed outperformance over 20 trading days.",
+    "fact_ids": [
+     "F4"
+    ],
+    "stance": "neutral",
+    "rejection_reason": "number_not_in_source"
+   }
+  ],
+  "warnings": []
+ },
+ "forecast": {
+  "anchor": 0.5,
+  "median_judge_pp": 0.0,
+  "adjustment_pp": 0.0,
+  "final": 0.5,
+  "spread_pp": 0.0,
+  "judge_adjustments_pp": [
+   0.0,
+   0.0
+  ]
+ }
+}

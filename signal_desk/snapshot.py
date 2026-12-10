@@ -72,6 +72,7 @@ def to_dict(r: ResearchResult) -> dict:
         "anchor": dict(r.anchor),
         "debate": debate,
         "forecast": r.forecast,
+        "shield_reports": r.shield_reports,
     }
 
 
@@ -106,6 +107,7 @@ def from_dict(d: dict) -> ResearchResult:
         anchor=d["anchor"],
         debate=debate,
         forecast=d["forecast"],
+        shield_reports=d.get("shield_reports") or [],
     )
 
 

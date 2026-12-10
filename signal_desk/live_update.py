@@ -1,0 +1,147 @@
+"""Live feed: a judge adds an item, the desk re-runs the analysis incrementally and explains what changed.
+
+Cost: 0 LLM calls if the shield holds the item back, otherwise 2 (isolated reader + updater) — the free-tier
+quota is scarce, so the saved analysis is reused instead of re-running all eight calls.
+"""
+
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+from datetime import UTC, datetime
+
+from pydantic import BaseModel, Field
+
+from signal_desk.citations import validate_claims, validate_facts
+from signal_desk.debate import COMMON_RULES, Argument
+from signal_desk.evidence import Claim, Evidence, Fact
+from signal_desk.forecast.combine import MAX_ADJUST_PP, combine_forecast
+from signal_desk.llm import LLMError, generate_json
+from signal_desk.reader import read_news
+from signal_desk.research import ResearchResult
+from signal_desk.shield import screen
+from signal_desk.universe import INDEX_NAME
+
+
+@dataclass
+class FeedItem:
+    title: str
+    text: str
+    source: str
+    kind: str = "news"  # news | social | document | official
+
+
+class UpdateOut(BaseModel):
+    claims: list[Argument] = Field(default_factory=list)
+    adjustment_change_pp: float = 0.0
+    explanation: str = ""
+
+
+@dataclass
+class LiveUpdate:
+    items: list[Evidence]
+    reports: list[dict]
+    new_facts: list[Fact] = field(default_factory=list)
+    claims: list[Claim] = field(default_factory=list)
+    rejected: list[Claim] = field(default_factory=list)
+    explanation: str = ""
+    change_pp: float = 0.0
+    before: dict = field(default_factory=dict)
+    after: dict = field(default_factory=dict)
+    llm_calls: int = 0
+    warnings: list[str] = field(default_factory=list)
+
+
+UPDATER_SYSTEM = (
+    "You are the desk's head analyst updating a published view after new information arrived.\n"
+    + COMMON_RULES
+    + "\n- claims: 1 to 3 arguments about how the NEW facts change (or do not change) the view, citing fact ids."
+    "\n- adjustment_change_pp: how many percentage points to move the current forecast, between -10 and +10. "
+    "Macro news (interest rates, inflation) usually matters for banks, rate-sensitive and high-valuation stocks; "
+    "explain the mechanism. Use 0 if the new facts do not bear on the next 4 weeks."
+    "\n- explanation: two plain-English sentences for a first-time investor on what changed and why."
+)
+
+
+def _feed_evidence(items: list[FeedItem], start: int) -> list[Evidence]:
+    now = datetime.now(UTC).isoformat(timespec="seconds").replace("+00:00", "Z")
+    return [
+        Evidence(id=f"U{start + i}", kind="news", source_name=f"{it.source} (added to feed)",
+                 text=f"{it.title.strip()}. {it.text.strip()}".strip(". "), title=it.title.strip(), published_at=now)
+        for i, it in enumerate(items)
+    ]
+
+
+def apply_feed(base: ResearchResult, items: list[FeedItem], start_id: int = 1) -> LiveUpdate:
+    stock = base.stock
+    new_ev = _feed_evidence(items, start_id)
+    existing_news = [e for e in base.evidence if e.kind == "news"]
+    passed, reports = screen(new_ev, stock, pool=existing_news)
+    before = dict(base.forecast)
+    up = LiveUpdate(items=new_ev, reports=reports, before=before, after=dict(before))
+
+    if not passed:
+        held = "; ".join(f"{r['id']}: {r['status']} — {r['reasons'][0]}" for r in reports if r["reasons"])
+        up.explanation = (
+            "The forecast did not change. The new item was not allowed to influence the analysis because it failed "
+            f"the manipulation shield ({held}). Unverified or manipulative content is shown, but never used as evidence."
+        )
+        return up
+
+    evidence = {e.id: e for e in base.evidence + new_ev}
+    try:
+        reader = read_news(stock, passed)
+        up.llm_calls += 1
+    except LLMError as exc:
+        up.warnings.append(f"Reader unavailable: {exc}")
+        return up
+    for sid in reader.suspicious_ids:
+        for r in reports:
+            if r["id"] == sid:
+                r["status"], r["reasons"] = "blocked", ["the isolated reader detected instructions aimed at the AI"]
+    allowed = {r["id"] for r in reports if r["status"] in ("ok", "verified")}
+    raw = [f.model_dump() for f in reader.facts if f.evidence_id in allowed]
+    facts, _ = validate_facts(raw, evidence)
+    if not facts:
+        # Fallback without an LLM: a verified headline is itself a verbatim quote of its own evidence.
+        verified = [e for e in passed if e.id in allowed and e.title]
+        facts, _ = validate_facts(
+            [{"evidence_id": e.id, "statement": e.title, "quote": e.title, "sentiment": "neutral"} for e in verified],
+            evidence,
+        )
+    offset = len([f for f in base.facts if f.id.startswith("F")])
+    up.new_facts = [Fact(id=f"F{offset + i}", evidence_id=f.evidence_id, statement=f.statement, quote=f.quote,
+                         sentiment=f.sentiment) for i, f in enumerate(facts, start=1)]
+    if not up.new_facts:
+        up.explanation = (
+            "The new item passed the shield but contained no verifiable fact about the company, so the view is unchanged."
+        )
+        return up
+
+    all_facts = {f.id: f for f in base.facts + up.new_facts}
+    prior = ""
+    if base.debate and base.debate.judges:
+        prior = "\n".join(f"- Judge view: {j['verdict']}" for j in base.debate.judges if j["verdict"])
+    new_block = "\n".join(f"[{f.id}] (NEW, {evidence[f.evidence_id].source_name}) {f.statement}" for f in up.new_facts)
+    old_block = "\n".join(f"[{f.id}] {f.statement}" for f in base.facts[:20])
+    prompt = (
+        f"Company: {stock.name} ({stock.ticker}), sector {stock.sector}.\n"
+        f"Question: will it beat the {INDEX_NAME} over the next 20 trading days?\n"
+        f"Current forecast: {before.get('final', 0.5):.0%} (anchor {before.get('anchor', 0.5):.0%}).\n{prior}\n\n"
+        f"Existing facts:\n{old_block}\n\nNEW facts just added to the feed:\n{new_block}\n\nUpdate the view."
+    )
+    try:
+        out = generate_json(prompt, UpdateOut, UPDATER_SYSTEM, temperature=0.3)
+        up.llm_calls += 1
+    except LLMError as exc:
+        up.warnings.append(f"Updater unavailable: {exc}")
+        return up
+    up.claims, up.rejected = validate_claims(
+        [Claim(text=a.text, fact_ids=a.fact_ids) for a in out.claims], all_facts, evidence
+    )
+    up.change_pp = max(-MAX_ADJUST_PP, min(MAX_ADJUST_PP, float(out.adjustment_change_pp)))
+    up.explanation = out.explanation
+    judge_adj = before.get("judge_adjustments_pp") or [0.0]
+    shifted = [max(-MAX_ADJUST_PP, min(MAX_ADJUST_PP, a + up.change_pp)) for a in judge_adj]
+    up.after = combine_forecast(before.get("anchor", 0.5), shifted)
+    up.after["judge_adjustments_pp"] = shifted
+    return up

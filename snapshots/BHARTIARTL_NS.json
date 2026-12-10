@@ -1,0 +1,2709 @@
+{
+ "version": 1,
+ "saved_at": "2026-12-10T04:55:24+00:00",
+ "ticker": "BHARTIARTL.NS",
+ "metrics": {
+  "last_close": 2024.4000244140625,
+  "ret_1w": -1.2487792968750022,
+  "ret_4w": -2.302015877328556,
+  "ret_12w": 11.555633376568398,
+  "index_ret_4w": 2.4539645767020835,
+  "excess_4w": -4.75598045403064,
+  "high_52w": 2161.699951171875,
+  "low_52w": 1734.965087890625,
+  "pct_from_high": -6.351479384702818,
+  "vol_annual": 25.29065428175144,
+  "as_of": "2026-12-10"
+ },
+ "history": [
+  [
+   "2025-11-20",
+   2131.474853515625
+  ],
+  [
+   "2025-11-21",
+   2135.820068359375
+  ],
+  [
+   "2025-11-24",
+   2125.35205078125
+  ],
+  [
+   "2025-11-25",
+   2134.73388671875
+  ],
+  [
+   "2025-11-26",
+   2100.366455078125
+  ],
+  [
+   "2025-11-27",
+   2089.3056640625
+  ],
+  [
+   "2025-11-28",
+   2075.479736328125
+  ],
+  [
+   "2025-12-01",
+   2063.7275390625
+  ],
+  [
+   "2025-12-02",
+   2077.849853515625
+  ],
+  [
+   "2025-12-03",
+   2060.073486328125
+  ],
+  [
+   "2025-12-04",
+   2077.65234375
+  ],
+  [
+   "2025-12-05",
+   2082.590087890625
+  ],
+  [
+   "2025-12-08",
+   2060.27099609375
+  ],
+  [
+   "2025-12-09",
+   2063.7275390625
+  ],
+  [
+   "2025-12-10",
+   2041.3095703125
+  ],
+  [
+   "2025-12-11",
+   2027.68115234375
+  ],
+  [
+   "2025-12-12",
+   2057.505615234375
+  ],
+  [
+   "2025-12-15",
+   2043.97607421875
+  ],
+  [
+   "2025-12-16",
+   2075.87451171875
+  ],
+  [
+   "2025-12-17",
+   2081.800048828125
+  ],
+  [
+   "2025-12-18",
+   2065.9990234375
+  ],
+  [
+   "2025-12-19",
+   2071.6279296875
+  ],
+  [
+   "2025-12-22",
+   2120.907958984375
+  ],
+  [
+   "2025-12-23",
+   2096.5146484375
+  ],
+  [
+   "2025-12-24",
+   2097.304931640625
+  ],
+  [
+   "2025-12-26",
+   2079.232177734375
+  ],
+  [
+   "2025-12-29",
+   2055.728271484375
+  ],
+  [
+   "2025-12-30",
+   2073.701904296875
+  ],
+  [
+   "2025-12-31",
+   2079.429931640625
+  ],
+  [
+   "2026-01-01",
+   2084.170166015625
+  ],
+  [
+   "2026-01-02",
+   2080.121337890625
+  ],
+  [
+   "2026-01-05",
+   2078.83740234375
+  ],
+  [
+   "2026-01-06",
+   2079.133544921875
+  ],
+  [
+   "2026-01-07",
+   2058.2958984375
+  ],
+  [
+   "2026-01-08",
+   2040.618408203125
+  ],
+  [
+   "2026-01-09",
+   2001.905517578125
+  ],
+  [
+   "2026-01-12",
+   2018.595458984375
+  ],
+  [
+   "2026-01-13",
+   2001.7080078125
+  ],
+  [
+   "2026-01-14",
+   1997.3626708984375
+  ],
+  [
+   "2026-01-15",
+   1997.3626708984375
+  ],
+  [
+   "2026-01-16",
+   1991.3385009765625
+  ],
+  [
+   "2026-01-19",
+   1985.01806640625
+  ],
+  [
+   "2026-01-20",
+   1971.1920166015625
+  ],
+  [
+   "2026-01-21",
+   1971.290771484375
+  ],
+  [
+   "2026-01-22",
+   1977.31494140625
+  ],
+  [
+   "2026-01-23",
+   1960.032470703125
+  ],
+  [
+   "2026-01-27",
+   1948.873046875
+  ],
+  [
+   "2026-01-28",
+   1933.3680419921875
+  ],
+  [
+   "2026-01-29",
+   1943.44140625
+  ],
+  [
+   "2026-01-30",
+   1944.2313232421875
+  ],
+  [
+   "2026-02-02",
+   1940.972412109375
+  ],
+  [
+   "2026-02-03",
+   1972.4759521484375
+  ],
+  [
+   "2026-02-04",
+   2000.6217041015625
+  ],
+  [
+   "2026-02-05",
+   1967.6368408203125
+  ],
+  [
+   "2026-02-06",
+   2013.0650634765625
+  ],
+  [
+   "2026-02-09",
+   2012.8675537109375
+  ],
+  [
+   "2026-02-10",
+   1986.302001953125
+  ],
+  [
+   "2026-02-11",
+   1987.0919189453125
+  ],
+  [
+   "2026-02-12",
+   1989.462158203125
+  ],
+  [
+   "2026-02-13",
+   1979.783935546875
+  ],
+  [
+   "2026-02-16",
+   2004.177001953125
+  ],
+  [
+   "2026-02-17",
+   1995.1900634765625
+  ],
+  [
+   "2026-02-18",
+   1996.6715087890625
+  ],
+  [
+   "2026-02-19",
+   1963.884033203125
+  ],
+  [
+   "2026-02-20",
+   1952.8232421875
+  ],
+  [
+   "2026-02-23",
+   1972.4759521484375
+  ],
+  [
+   "2026-02-24",
+   1916.8756103515625
+  ],
+  [
+   "2026-02-25",
+   1889.6187744140625
+  ],
+  [
+   "2026-02-26",
+   1905.6173095703125
+  ],
+  [
+   "2026-02-27",
+   1855.942626953125
+  ],
+  [
+   "2026-03-02",
+   1849.9183349609375
+  ],
+  [
+   "2026-03-04",
+   1882.2119140625
+  ],
+  [
+   "2026-03-05",
+   1883.2982177734375
+  ],
+  [
+   "2026-03-06",
+   1847.5482177734375
+  ],
+  [
+   "2026-03-09",
+   1843.4990234375
+  ],
+  [
+   "2026-03-10",
+   1827.4017333984375
+  ],
+  [
+   "2026-03-11",
+   1784.5411376953125
+  ],
+  [
+   "2026-03-12",
+   1778.9119873046875
+  ],
+  [
+   "2026-03-13",
+   1780.98583984375
+  ],
+  [
+   "2026-03-16",
+   1766.5673828125
+  ],
+  [
+   "2026-03-17",
+   1804.2926025390625
+  ],
+  [
+   "2026-03-18",
+   1832.339599609375
+  ],
+  [
+   "2026-03-19",
+   1804.2926025390625
+  ],
+  [
+   "2026-03-20",
+   1823.1551513671875
+  ],
+  [
+   "2026-03-23",
+   1773.5791015625
+  ],
+  [
+   "2026-03-24",
+   1779.7020263671875
+  ],
+  [
+   "2026-03-25",
+   1812.0943603515625
+  ],
+  [
+   "2026-03-27",
+   1820.9825439453125
+  ],
+  [
+   "2026-03-30",
+   1760.2469482421875
+  ],
+  [
+   "2026-04-01",
+   1759.7530517578125
+  ],
+  [
+   "2026-04-02",
+   1767.4560546875
+  ],
+  [
+   "2026-04-06",
+   1770.5177001953125
+  ],
+  [
+   "2026-04-07",
+   1807.5516357421875
+  ],
+  [
+   "2026-04-08",
+   1838.4625244140625
+  ],
+  [
+   "2026-04-09",
+   1836.2899169921875
+  ],
+  [
+   "2026-04-10",
+   1846.758056640625
+  ],
+  [
+   "2026-04-13",
+   1847.64697265625
+  ],
+  [
+   "2026-04-15",
+   1832.6357421875
+  ],
+  [
+   "2026-04-16",
+   1817.7235107421875
+  ],
+  [
+   "2026-04-17",
+   1823.9451904296875
+  ],
+  [
+   "2026-04-20",
+   1823.1551513671875
+  ],
+  [
+   "2026-04-21",
+   1831.944580078125
+  ],
+  [
+   "2026-04-22",
+   1806.2677001953125
+  ],
+  [
+   "2026-04-23",
+   1818.3160400390625
+  ],
+  [
+   "2026-04-24",
+   1791.9478759765625
+  ],
+  [
+   "2026-04-27",
+   1797.478271484375
+  ],
+  [
+   "2026-04-28",
+   1820.8837890625
+  ],
+  [
+   "2026-04-29",
+   1864.6331787109375
+  ],
+  [
+   "2026-04-30",
+   1863.349365234375
+  ],
+  [
+   "2026-05-04",
+   1804.3912353515625
+  ],
+  [
+   "2026-05-05",
+   1783.65234375
+  ],
+  [
+   "2026-05-06",
+   1810.9091796875
+  ],
+  [
+   "2026-05-07",
+   1803.8974609375
+  ],
+  [
+   "2026-05-08",
+   1811.6993408203125
+  ],
+  [
+   "2026-05-11",
+   1737.9278564453125
+  ],
+  [
+   "2026-05-12",
+   1734.965087890625
+  ],
+  [
+   "2026-05-13",
+   1766.9622802734375
+  ],
+  [
+   "2026-05-14",
+   1860.09033203125
+  ],
+  [
+   "2026-05-15",
+   1881.7181396484375
+  ],
+  [
+   "2026-05-18",
+   1914.01171875
+  ],
+  [
+   "2026-05-19",
+   1889.7174072265625
+  ],
+  [
+   "2026-05-20",
+   1881.224365234375
+  ],
+  [
+   "2026-05-21",
+   1861.8680419921875
+  ],
+  [
+   "2026-05-22",
+   1848.1407470703125
+  ],
+  [
+   "2026-05-25",
+   1851.49853515625
+  ],
+  [
+   "2026-05-26",
+   1823.9451904296875
+  ],
+  [
+   "2026-05-27",
+   1829.1793212890625
+  ],
+  [
+   "2026-05-29",
+   1806.2677001953125
+  ],
+  [
+   "2026-06-01",
+   1788.0963134765625
+  ],
+  [
+   "2026-06-02",
+   1791.651611328125
+  ],
+  [
+   "2026-06-03",
+   1801.4285888671875
+  ],
+  [
+   "2026-06-04",
+   1796.293212890625
+  ],
+  [
+   "2026-06-05",
+   1775.8504638671875
+  ],
+  [
+   "2026-06-08",
+   1790.7628173828125
+  ],
+  [
+   "2026-06-09",
+   1776.6405029296875
+  ],
+  [
+   "2026-06-10",
+   1753.1363525390625
+  ],
+  [
+   "2026-06-11",
+   1760.4443359375
+  ],
+  [
+   "2026-06-12",
+   1799.8485107421875
+  ],
+  [
+   "2026-06-15",
+   1818.3160400390625
+  ],
+  [
+   "2026-06-16",
+   1829.9693603515625
+  ],
+  [
+   "2026-06-17",
+   1852.38720703125
+  ],
+  [
+   "2026-06-18",
+   1851.49853515625
+  ],
+  [
+   "2026-06-19",
+   1887.051025390625
+  ],
+  [
+   "2026-06-22",
+   1892.7789306640625
+  ],
+  [
+   "2026-06-23",
+   1877.96533203125
+  ],
+  [
+   "2026-06-24",
+   1853.9674072265625
+  ],
+  [
+   "2026-06-25",
+   1827.6978759765625
+  ],
+  [
+   "2026-06-29",
+   1818.21728515625
+  ],
+  [
+   "2026-06-30",
+   1828.9818115234375
+  ],
+  [
+   "2026-07-01",
+   1847.7457275390625
+  ],
+  [
+   "2026-07-02",
+   1851.6959228515625
+  ],
+  [
+   "2026-07-03",
+   1886.656005859375
+  ],
+  [
+   "2026-07-06",
+   1901.7657470703125
+  ],
+  [
+   "2026-07-07",
+   1901.8646240234375
+  ],
+  [
+   "2026-07-08",
+   1864.6331787109375
+  ],
+  [
+   "2026-07-09",
+   1907.0986328125
+  ],
+  [
+   "2026-07-10",
+   1896.53173828125
+  ],
+  [
+   "2026-07-13",
+   1878.1629638671875
+  ],
+  [
+   "2026-07-14",
+   1912.431640625
+  ],
+  [
+   "2026-07-15",
+   1894.4578857421875
+  ],
+  [
+   "2026-07-16",
+   1897.914306640625
+  ],
+  [
+   "2026-07-17",
+   1885.075927734375
+  ],
+  [
+   "2026-07-20",
+   1915.98681640625
+  ],
+  [
+   "2026-07-21",
+   1924.1837158203125
+  ],
+  [
+   "2026-07-22",
+   1924.7762451171875
+  ],
+  [
+   "2026-07-23",
+   1907.0
+  ],
+  [
+   "2026-07-24",
+   1898.199951171875
+  ],
+  [
+   "2026-07-27",
+   1905.300048828125
+  ],
+  [
+   "2026-07-28",
+   1901.800048828125
+  ],
+  [
+   "2026-07-29",
+   1950.199951171875
+  ],
+  [
+   "2026-07-30",
+   1956.800048828125
+  ],
+  [
+   "2026-07-31",
+   1972.0
+  ],
+  [
+   "2026-08-03",
+   1970.5
+  ],
+  [
+   "2026-08-04",
+   1970.0999755859375
+  ],
+  [
+   "2026-08-05",
+   1978.0
+  ],
+  [
+   "2026-08-06",
+   1948.0
+  ],
+  [
+   "2026-08-07",
+   1959.9000244140625
+  ],
+  [
+   "2026-08-10",
+   1943.0
+  ],
+  [
+   "2026-08-11",
+   1915.199951171875
+  ],
+  [
+   "2026-08-12",
+   1945.0
+  ],
+  [
+   "2026-08-13",
+   1939.0999755859375
+  ],
+  [
+   "2026-08-14",
+   1992.0999755859375
+  ],
+  [
+   "2026-08-17",
+   1969.300048828125
+  ],
+  [
+   "2026-08-18",
+   1934.199951171875
+  ],
+  [
+   "2026-08-19",
+   1922.0
+  ],
+  [
+   "2026-08-20",
+   1941.699951171875
+  ],
+  [
+   "2026-08-21",
+   1946.0
+  ],
+  [
+   "2026-08-24",
+   1935.0
+  ],
+  [
+   "2026-08-25",
+   1947.0
+  ],
+  [
+   "2026-08-26",
+   1902.0999755859375
+  ],
+  [
+   "2026-08-27",
+   1878.300048828125
+  ],
+  [
+   "2026-08-28",
+   1882.4000244140625
+  ],
+  [
+   "2026-08-31",
+   1811.9000244140625
+  ],
+  [
+   "2026-09-01",
+   1877.199951171875
+  ],
+  [
+   "2026-09-02",
+   1862.800048828125
+  ],
+  [
+   "2026-09-03",
+   1869.0
+  ],
+  [
+   "2026-09-04",
+   1840.0
+  ],
+  [
+   "2026-09-07",
+   1854.0
+  ],
+  [
+   "2026-09-08",
+   1844.0
+  ],
+  [
+   "2026-09-09",
+   1814.699951171875
+  ],
+  [
+   "2026-09-10",
+   1839.0
+  ],
+  [
+   "2026-09-11",
+   1831.0999755859375
+  ],
+  [
+   "2026-09-15",
+   1830.4000244140625
+  ],
+  [
+   "2026-09-16",
+   1835.0
+  ],
+  [
+   "2026-09-17",
+   1836.0
+  ],
+  [
+   "2026-09-18",
+   1893.300048828125
+  ],
+  [
+   "2026-09-21",
+   1830.199951171875
+  ],
+  [
+   "2026-09-22",
+   1817.199951171875
+  ],
+  [
+   "2026-09-23",
+   1833.199951171875
+  ],
+  [
+   "2026-09-24",
+   1795.800048828125
+  ],
+  [
+   "2026-09-25",
+   1785.4000244140625
+  ],
+  [
+   "2026-09-28",
+   1771.4000244140625
+  ],
+  [
+   "2026-09-29",
+   1771.199951171875
+  ],
+  [
+   "2026-09-30",
+   1757.0
+  ],
+  [
+   "2026-10-01",
+   1741.0999755859375
+  ],
+  [
+   "2026-10-05",
+   1779.9000244140625
+  ],
+  [
+   "2026-10-06",
+   1810.5
+  ],
+  [
+   "2026-10-07",
+   1833.9000244140625
+  ],
+  [
+   "2026-10-08",
+   1804.5999755859375
+  ],
+  [
+   "2026-10-09",
+   1805.0999755859375
+  ],
+  [
+   "2026-10-12",
+   1778.699951171875
+  ],
+  [
+   "2026-10-13",
+   1806.5
+  ],
+  [
+   "2026-10-14",
+   1794.5999755859375
+  ],
+  [
+   "2026-10-15",
+   1854.0
+  ],
+  [
+   "2026-10-16",
+   1905.0
+  ],
+  [
+   "2026-10-19",
+   1875.199951171875
+  ],
+  [
+   "2026-10-21",
+   1891.699951171875
+  ],
+  [
+   "2026-10-22",
+   1895.0
+  ],
+  [
+   "2026-10-23",
+   1892.0999755859375
+  ],
+  [
+   "2026-10-26",
+   1917.5
+  ],
+  [
+   "2026-10-27",
+   1978.800048828125
+  ],
+  [
+   "2026-10-28",
+   1948.0999755859375
+  ],
+  [
+   "2026-10-29",
+   1972.0999755859375
+  ],
+  [
+   "2026-10-30",
+   1973.699951171875
+  ],
+  [
+   "2026-11-02",
+   1989.9000244140625
+  ],
+  [
+   "2026-11-03",
+   2065.0
+  ],
+  [
+   "2026-11-04",
+   2067.60009765625
+  ],
+  [
+   "2026-11-05",
+   2056.89990234375
+  ],
+  [
+   "2026-11-06",
+   2107.199951171875
+  ],
+  [
+   "2026-11-09",
+   2072.10009765625
+  ],
+  [
+   "2026-11-11",
+   2109.0
+  ],
+  [
+   "2026-11-12",
+   2096.0
+  ],
+  [
+   "2026-11-13",
+   2106.0
+  ],
+  [
+   "2026-11-16",
+   2153.5
+  ],
+  [
+   "2026-11-17",
+   2138.300048828125
+  ],
+  [
+   "2026-11-18",
+   2132.0
+  ],
+  [
+   "2026-11-19",
+   2144.0
+  ],
+  [
+   "2026-11-20",
+   2161.699951171875
+  ],
+  [
+   "2026-11-23",
+   2128.5
+  ],
+  [
+   "2026-11-25",
+   2117.5
+  ],
+  [
+   "2026-11-26",
+   2102.5
+  ],
+  [
+   "2026-11-27",
+   2067.89990234375
+  ],
+  [
+   "2026-11-30",
+   2146.300048828125
+  ],
+  [
+   "2026-12-01",
+   2097.39990234375
+  ],
+  [
+   "2026-12-02",
+   2050.0
+  ],
+  [
+   "2026-12-03",
+   2053.89990234375
+  ],
+  [
+   "2026-12-04",
+   2049.0
+  ],
+  [
+   "2026-12-07",
+   2055.0
+  ],
+  [
+   "2026-12-08",
+   2033.800048828125
+  ],
+  [
+   "2026-12-10",
+   2024.4000244140625
+  ]
+ ],
+ "index_history": [
+  [
+   "2025-11-20",
+   26192.150390625
+  ],
+  [
+   "2025-11-21",
+   26068.150390625
+  ],
+  [
+   "2025-11-24",
+   25959.5
+  ],
+  [
+   "2025-11-25",
+   25884.80078125
+  ],
+  [
+   "2025-11-26",
+   26205.30078125
+  ],
+  [
+   "2025-11-27",
+   26215.55078125
+  ],
+  [
+   "2025-11-28",
+   26202.94921875
+  ],
+  [
+   "2025-12-01",
+   26175.75
+  ],
+  [
+   "2025-12-02",
+   26032.19921875
+  ],
+  [
+   "2025-12-03",
+   25986.0
+  ],
+  [
+   "2025-12-04",
+   26033.75
+  ],
+  [
+   "2025-12-05",
+   26186.44921875
+  ],
+  [
+   "2025-12-08",
+   25960.55078125
+  ],
+  [
+   "2025-12-09",
+   25839.650390625
+  ],
+  [
+   "2025-12-10",
+   25758.0
+  ],
+  [
+   "2025-12-11",
+   25898.55078125
+  ],
+  [
+   "2025-12-12",
+   26046.94921875
+  ],
+  [
+   "2025-12-15",
+   26027.30078125
+  ],
+  [
+   "2025-12-16",
+   25860.099609375
+  ],
+  [
+   "2025-12-17",
+   25818.55078125
+  ],
+  [
+   "2025-12-18",
+   25815.55078125
+  ],
+  [
+   "2025-12-19",
+   25966.400390625
+  ],
+  [
+   "2025-12-22",
+   26172.400390625
+  ],
+  [
+   "2025-12-23",
+   26177.150390625
+  ],
+  [
+   "2025-12-24",
+   26142.099609375
+  ],
+  [
+   "2025-12-26",
+   26042.30078125
+  ],
+  [
+   "2025-12-29",
+   25942.099609375
+  ],
+  [
+   "2025-12-30",
+   25938.849609375
+  ],
+  [
+   "2025-12-31",
+   26129.599609375
+  ],
+  [
+   "2026-01-01",
+   26146.55078125
+  ],
+  [
+   "2026-01-02",
+   26328.55078125
+  ],
+  [
+   "2026-01-05",
+   26250.30078125
+  ],
+  [
+   "2026-01-06",
+   26178.69921875
+  ],
+  [
+   "2026-01-07",
+   26140.75
+  ],
+  [
+   "2026-01-08",
+   25876.849609375
+  ],
+  [
+   "2026-01-09",
+   25683.30078125
+  ],
+  [
+   "2026-01-12",
+   25790.25
+  ],
+  [
+   "2026-01-13",
+   25732.30078125
+  ],
+  [
+   "2026-01-14",
+   25665.599609375
+  ],
+  [
+   "2026-01-16",
+   25694.349609375
+  ],
+  [
+   "2026-01-19",
+   25585.5
+  ],
+  [
+   "2026-01-20",
+   25232.5
+  ],
+  [
+   "2026-01-21",
+   25157.5
+  ],
+  [
+   "2026-01-22",
+   25289.900390625
+  ],
+  [
+   "2026-01-23",
+   25048.650390625
+  ],
+  [
+   "2026-01-27",
+   25175.400390625
+  ],
+  [
+   "2026-01-28",
+   25342.75
+  ],
+  [
+   "2026-01-29",
+   25418.900390625
+  ],
+  [
+   "2026-01-30",
+   25320.650390625
+  ],
+  [
+   "2026-02-02",
+   25088.400390625
+  ],
+  [
+   "2026-02-03",
+   25727.55078125
+  ],
+  [
+   "2026-02-04",
+   25776.0
+  ],
+  [
+   "2026-02-05",
+   25642.80078125
+  ],
+  [
+   "2026-02-06",
+   25693.69921875
+  ],
+  [
+   "2026-02-09",
+   25867.30078125
+  ],
+  [
+   "2026-02-10",
+   25935.150390625
+  ],
+  [
+   "2026-02-11",
+   25953.849609375
+  ],
+  [
+   "2026-02-12",
+   25807.19921875
+  ],
+  [
+   "2026-02-13",
+   25471.099609375
+  ],
+  [
+   "2026-02-16",
+   25682.75
+  ],
+  [
+   "2026-02-17",
+   25725.400390625
+  ],
+  [
+   "2026-02-18",
+   25819.349609375
+  ],
+  [
+   "2026-02-19",
+   25454.349609375
+  ],
+  [
+   "2026-02-20",
+   25571.25
+  ],
+  [
+   "2026-02-23",
+   25713.0
+  ],
+  [
+   "2026-02-24",
+   25424.650390625
+  ],
+  [
+   "2026-02-25",
+   25482.5
+  ],
+  [
+   "2026-02-26",
+   25496.55078125
+  ],
+  [
+   "2026-02-27",
+   25178.650390625
+  ],
+  [
+   "2026-03-02",
+   24865.69921875
+  ],
+  [
+   "2026-03-04",
+   24480.5
+  ],
+  [
+   "2026-03-05",
+   24765.900390625
+  ],
+  [
+   "2026-03-06",
+   24450.44921875
+  ],
+  [
+   "2026-03-09",
+   24028.05078125
+  ],
+  [
+   "2026-03-10",
+   24261.599609375
+  ],
+  [
+   "2026-03-11",
+   23866.849609375
+  ],
+  [
+   "2026-03-12",
+   23639.150390625
+  ],
+  [
+   "2026-03-13",
+   23151.099609375
+  ],
+  [
+   "2026-03-16",
+   23408.80078125
+  ],
+  [
+   "2026-03-17",
+   23581.150390625
+  ],
+  [
+   "2026-03-18",
+   23777.80078125
+  ],
+  [
+   "2026-03-19",
+   23002.150390625
+  ],
+  [
+   "2026-03-20",
+   23114.5
+  ],
+  [
+   "2026-03-23",
+   22512.650390625
+  ],
+  [
+   "2026-03-24",
+   22912.400390625
+  ],
+  [
+   "2026-03-25",
+   23306.44921875
+  ],
+  [
+   "2026-03-27",
+   22819.599609375
+  ],
+  [
+   "2026-03-30",
+   22331.400390625
+  ],
+  [
+   "2026-04-01",
+   22679.400390625
+  ],
+  [
+   "2026-04-02",
+   22713.099609375
+  ],
+  [
+   "2026-04-06",
+   22968.25
+  ],
+  [
+   "2026-04-07",
+   23123.650390625
+  ],
+  [
+   "2026-04-08",
+   23997.349609375
+  ],
+  [
+   "2026-04-09",
+   23775.099609375
+  ],
+  [
+   "2026-04-10",
+   24050.599609375
+  ],
+  [
+   "2026-04-13",
+   23842.650390625
+  ],
+  [
+   "2026-04-15",
+   24231.30078125
+  ],
+  [
+   "2026-04-16",
+   24196.75
+  ],
+  [
+   "2026-04-17",
+   24353.55078125
+  ],
+  [
+   "2026-04-20",
+   24364.849609375
+  ],
+  [
+   "2026-04-21",
+   24576.599609375
+  ],
+  [
+   "2026-04-22",
+   24378.099609375
+  ],
+  [
+   "2026-04-23",
+   24173.05078125
+  ],
+  [
+   "2026-04-24",
+   23897.94921875
+  ],
+  [
+   "2026-04-27",
+   24092.69921875
+  ],
+  [
+   "2026-04-28",
+   23995.69921875
+  ],
+  [
+   "2026-04-29",
+   24177.650390625
+  ],
+  [
+   "2026-04-30",
+   23997.55078125
+  ],
+  [
+   "2026-05-04",
+   24119.30078125
+  ],
+  [
+   "2026-05-05",
+   24032.80078125
+  ],
+  [
+   "2026-05-06",
+   24330.94921875
+  ],
+  [
+   "2026-05-07",
+   24326.650390625
+  ],
+  [
+   "2026-05-08",
+   24176.150390625
+  ],
+  [
+   "2026-05-11",
+   23815.849609375
+  ],
+  [
+   "2026-05-12",
+   23379.55078125
+  ],
+  [
+   "2026-05-13",
+   23412.599609375
+  ],
+  [
+   "2026-05-14",
+   23689.599609375
+  ],
+  [
+   "2026-05-15",
+   23643.5
+  ],
+  [
+   "2026-05-18",
+   23649.94921875
+  ],
+  [
+   "2026-05-19",
+   23618.0
+  ],
+  [
+   "2026-05-20",
+   23659.0
+  ],
+  [
+   "2026-05-21",
+   23654.69921875
+  ],
+  [
+   "2026-05-22",
+   23719.30078125
+  ],
+  [
+   "2026-05-25",
+   24031.69921875
+  ],
+  [
+   "2026-05-26",
+   23913.69921875
+  ],
+  [
+   "2026-05-27",
+   23907.150390625
+  ],
+  [
+   "2026-05-29",
+   23547.75
+  ],
+  [
+   "2026-06-01",
+   23382.599609375
+  ],
+  [
+   "2026-06-02",
+   23483.55078125
+  ],
+  [
+   "2026-06-03",
+   23405.599609375
+  ],
+  [
+   "2026-06-04",
+   23416.55078125
+  ],
+  [
+   "2026-06-05",
+   23366.69921875
+  ],
+  [
+   "2026-06-08",
+   23123.0
+  ],
+  [
+   "2026-06-09",
+   23242.099609375
+  ],
+  [
+   "2026-06-10",
+   23214.94921875
+  ],
+  [
+   "2026-06-11",
+   23161.599609375
+  ],
+  [
+   "2026-06-12",
+   23622.900390625
+  ],
+  [
+   "2026-06-15",
+   23853.900390625
+  ],
+  [
+   "2026-06-16",
+   23989.150390625
+  ],
+  [
+   "2026-06-17",
+   24085.69921875
+  ],
+  [
+   "2026-06-18",
+   24168.0
+  ],
+  [
+   "2026-06-19",
+   24013.099609375
+  ],
+  [
+   "2026-06-22",
+   24102.900390625
+  ],
+  [
+   "2026-06-23",
+   23824.099609375
+  ],
+  [
+   "2026-06-24",
+   24021.650390625
+  ],
+  [
+   "2026-06-25",
+   24056.0
+  ],
+  [
+   "2026-06-29",
+   23946.25
+  ],
+  [
+   "2026-06-30",
+   23865.75
+  ],
+  [
+   "2026-07-01",
+   24005.849609375
+  ],
+  [
+   "2026-07-02",
+   24175.69921875
+  ],
+  [
+   "2026-07-03",
+   24270.849609375
+  ],
+  [
+   "2026-07-06",
+   24430.349609375
+  ],
+  [
+   "2026-07-07",
+   24398.69921875
+  ],
+  [
+   "2026-07-08",
+   23882.05078125
+  ],
+  [
+   "2026-07-09",
+   23962.80078125
+  ],
+  [
+   "2026-07-10",
+   24206.900390625
+  ],
+  [
+   "2026-07-13",
+   24211.0
+  ],
+  [
+   "2026-07-14",
+   24052.05078125
+  ],
+  [
+   "2026-07-15",
+   24078.5
+  ],
+  [
+   "2026-07-16",
+   24072.75
+  ],
+  [
+   "2026-07-17",
+   24334.30078125
+  ],
+  [
+   "2026-07-20",
+   24238.5
+  ],
+  [
+   "2026-07-21",
+   24187.69921875
+  ],
+  [
+   "2026-07-22",
+   23996.25
+  ],
+  [
+   "2026-07-23",
+   23869.599609375
+  ],
+  [
+   "2026-07-24",
+   23767.44921875
+  ],
+  [
+   "2026-07-27",
+   23995.94921875
+  ],
+  [
+   "2026-07-28",
+   23985.349609375
+  ],
+  [
+   "2026-07-29",
+   24250.19921875
+  ],
+  [
+   "2026-07-30",
+   24317.150390625
+  ],
+  [
+   "2026-07-31",
+   24383.599609375
+  ],
+  [
+   "2026-08-03",
+   24774.30078125
+  ],
+  [
+   "2026-08-04",
+   24614.900390625
+  ],
+  [
+   "2026-08-05",
+   24624.650390625
+  ],
+  [
+   "2026-08-06",
+   24636.0
+  ],
+  [
+   "2026-08-07",
+   24570.650390625
+  ],
+  [
+   "2026-08-10",
+   24583.80078125
+  ],
+  [
+   "2026-08-11",
+   24471.69921875
+  ],
+  [
+   "2026-08-12",
+   24435.94921875
+  ],
+  [
+   "2026-08-13",
+   24395.849609375
+  ],
+  [
+   "2026-08-14",
+   24366.0
+  ],
+  [
+   "2026-08-17",
+   24287.650390625
+  ],
+  [
+   "2026-08-18",
+   24154.900390625
+  ],
+  [
+   "2026-08-19",
+   24078.30078125
+  ],
+  [
+   "2026-08-20",
+   24231.849609375
+  ],
+  [
+   "2026-08-21",
+   24252.0
+  ],
+  [
+   "2026-08-24",
+   24219.05078125
+  ],
+  [
+   "2026-08-25",
+   24334.55078125
+  ],
+  [
+   "2026-08-26",
+   24207.75
+  ],
+  [
+   "2026-08-27",
+   24090.849609375
+  ],
+  [
+   "2026-08-28",
+   24175.650390625
+  ],
+  [
+   "2026-08-31",
+   24080.400390625
+  ],
+  [
+   "2026-09-01",
+   24055.80078125
+  ],
+  [
+   "2026-09-02",
+   23914.44921875
+  ],
+  [
+   "2026-09-03",
+   23873.44921875
+  ],
+  [
+   "2026-09-04",
+   23897.69921875
+  ],
+  [
+   "2026-09-07",
+   23779.150390625
+  ],
+  [
+   "2026-09-08",
+   23635.099609375
+  ],
+  [
+   "2026-09-09",
+   23431.5
+  ],
+  [
+   "2026-09-10",
+   23477.80078125
+  ],
+  [
+   "2026-09-11",
+   23398.099609375
+  ],
+  [
+   "2026-09-15",
+   23118.599609375
+  ],
+  [
+   "2026-09-16",
+   23217.599609375
+  ],
+  [
+   "2026-09-17",
+   23270.599609375
+  ],
+  [
+   "2026-09-18",
+   23346.400390625
+  ],
+  [
+   "2026-09-21",
+   23414.30078125
+  ],
+  [
+   "2026-09-22",
+   23329.0
+  ],
+  [
+   "2026-09-23",
+   23446.80078125
+  ],
+  [
+   "2026-09-24",
+   23063.099609375
+  ],
+  [
+   "2026-09-25",
+   23140.5
+  ],
+  [
+   "2026-09-28",
+   22780.25
+  ],
+  [
+   "2026-09-29",
+   22716.19921875
+  ],
+  [
+   "2026-09-30",
+   22620.44921875
+  ],
+  [
+   "2026-10-01",
+   22421.94921875
+  ],
+  [
+   "2026-10-05",
+   22555.75
+  ],
+  [
+   "2026-10-06",
+   22776.099609375
+  ],
+  [
+   "2026-10-07",
+   22603.05078125
+  ],
+  [
+   "2026-10-08",
+   22231.80078125
+  ],
+  [
+   "2026-10-09",
+   22520.44921875
+  ],
+  [
+   "2026-10-12",
+   22363.349609375
+  ],
+  [
+   "2026-10-13",
+   22721.94921875
+  ],
+  [
+   "2026-10-14",
+   22622.69921875
+  ],
+  [
+   "2026-10-15",
+   22997.349609375
+  ],
+  [
+   "2026-10-16",
+   23146.150390625
+  ],
+  [
+   "2026-10-19",
+   22888.94921875
+  ],
+  [
+   "2026-10-21",
+   22811.349609375
+  ],
+  [
+   "2026-10-22",
+   22687.650390625
+  ],
+  [
+   "2026-10-23",
+   22600.0
+  ],
+  [
+   "2026-10-26",
+   22753.19921875
+  ],
+  [
+   "2026-10-27",
+   22749.75
+  ],
+  [
+   "2026-10-28",
+   22698.849609375
+  ],
+  [
+   "2026-10-29",
+   22936.75
+  ],
+  [
+   "2026-10-30",
+   23053.099609375
+  ],
+  [
+   "2026-11-02",
+   23440.80078125
+  ],
+  [
+   "2026-11-03",
+   23810.849609375
+  ],
+  [
+   "2026-11-04",
+   23960.599609375
+  ],
+  [
+   "2026-11-05",
+   24536.599609375
+  ],
+  [
+   "2026-11-06",
+   25030.349609375
+  ],
+  [
+   "2026-11-09",
+   25044.650390625
+  ],
+  [
+   "2026-11-11",
+   25255.05078125
+  ],
+  [
+   "2026-11-12",
+   25299.349609375
+  ],
+  [
+   "2026-11-13",
+   25144.30078125
+  ],
+  [
+   "2026-11-16",
+   25291.099609375
+  ],
+  [
+   "2026-11-17",
+   25387.400390625
+  ],
+  [
+   "2026-11-18",
+   25227.94921875
+  ],
+  [
+   "2026-11-19",
+   25514.30078125
+  ],
+  [
+   "2026-11-20",
+   25800.599609375
+  ],
+  [
+   "2026-11-23",
+   25349.650390625
+  ],
+  [
+   "2026-11-25",
+   25819.25
+  ],
+  [
+   "2026-11-26",
+   25884.5
+  ],
+  [
+   "2026-11-27",
+   25607.19921875
+  ],
+  [
+   "2026-11-30",
+   26150.55078125
+  ],
+  [
+   "2026-12-01",
+   25893.25
+  ],
+  [
+   "2026-12-02",
+   25670.0
+  ],
+  [
+   "2026-12-03",
+   25648.5
+  ],
+  [
+   "2026-12-04",
+   25698.900390625
+  ],
+  [
+   "2026-12-07",
+   25921.19921875
+  ],
+  [
+   "2026-12-08",
+   25935.349609375
+  ],
+  [
+   "2026-12-09",
+   25963.349609375
+  ],
+  [
+   "2026-12-10",
+   25874.80078125
+  ]
+ ],
+ "evidence": [
+  {
+   "id": "P1",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "Bharti Airtel (BHARTIARTL.NS) closed at INR 2024.40 on 2026-12-10.",
+   "url": "https://finance.yahoo.com/quote/BHARTIARTL.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "P2",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "Bharti Airtel returned -1.25% over the last 1 week (5 trading days).",
+   "url": "https://finance.yahoo.com/quote/BHARTIARTL.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "P3",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "Over the last 4 weeks (20 trading days) Bharti Airtel returned -2.30% versus 2.45% for the NIFTY 50, a difference of -4.76 percentage points.",
+   "url": "https://finance.yahoo.com/quote/BHARTIARTL.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "P4",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "Bharti Airtel returned 11.56% over the last 12 weeks (60 trading days).",
+   "url": "https://finance.yahoo.com/quote/BHARTIARTL.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "P5",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "Over the last 52 weeks Bharti Airtel traded between INR 1734.97 and INR 2161.70; the latest close is -6.35% from the 52-week high.",
+   "url": "https://finance.yahoo.com/quote/BHARTIARTL.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "P6",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "The annualised volatility of Bharti Airtel over the last 60 trading days is 25.29%.",
+   "url": "https://finance.yahoo.com/quote/BHARTIARTL.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "P7",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "Bharti Airtel trades at a trailing P/E ratio of 40.27.",
+   "url": "https://finance.yahoo.com/quote/BHARTIARTL.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "P8",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "Bharti Airtel is classified in the Communication Services sector.",
+   "url": "https://finance.yahoo.com/quote/BHARTIARTL.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "N1",
+   "kind": "news",
+   "source_name": "NDTV Profit",
+   "text": "Buy, Sell Or Hold: Raymond, Bharti Airtel, Eternal, Titan, RVNL And Dixon Tech \u2014 Ask Profit",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSGJIb3hzeC1yNE1rY0Y4eDFBUHdFRzdXNkxvaU0yS19sSlRzNHRaWjBCVDZLQ0Z1Ym1YenJleE9Yc2hVeGkyOEt5a3Z6RjVhSVZvTTVrRzh3a19sVmNIaDR4VnpUbzRVbHVrdFVxcDdSNERmdWZTLUJyR0JzZVRMeHAzd2FaUzlEYXF3eDIzZzVoRDRiMUNMdDVQU25MekpXbHpBdVRlNW5JbDFGRWFoUXBDSzBYNEdpd2ZGd0FYRHZKT01mSWfSAc4BQVVfeXFMTlRMUHlBWUk5TmhzczNLY21kVVBwbnRDLVA2M18yQm5VSm9fZmh3emVhVjFJVlJ5R3NNSkdXT3FXSzY4ZW5GVmNKOGFxVmVTS0JmckQxeTVUZzNPMjJHOWtxemM5WWNLWU0xRUs1OHgybUZ3LVJLbW5VcldySldDeTAyQVVha0l3bUVxX1k0WU42OUhWV3lGQ2k3NV9TTVNhVk5td0Rtd2dNekNBSWt4YURjckJISFVQWEUtMC1XdWRNcjl3MmNYQVE0VXZtRmc?oc=5",
+   "published_at": "2026-12-09T15:54:51Z",
+   "title": "Buy, Sell Or Hold: Raymond, Bharti Airtel, Eternal, Titan, RVNL And Dixon Tech \u2014 Ask Profit"
+  },
+  {
+   "id": "N2",
+   "kind": "news",
+   "source_name": "PSU Connect",
+   "text": "Bharti Airtel to Pay \u20b91.44 Lakh DoT Penalty Over Subscriber Verification",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUVNwSGo3ZzFPZDZoUVBjRkpJazJ1bjk5dHEyS1MtYW1SN2NwR1l4Y19RZFpSN1d6enE0RGJiNzNJNUFLc05Pb01BVHRDN0FYU2xJZ3VGS0g3RmlISmtqQTN6R1YyWEJsdlJiNEs5TDExZTNHLXpTZzIzOUVOSGZlZjFaelBzZkY1RlZMa1kzRXp0dzBQelgzaHJHVl9idjhBamhwQlgtZHNTUjBPcW1xNnFuOVM1d2tacGc?oc=5",
+   "published_at": "2026-12-09T12:26:00Z",
+   "title": "Bharti Airtel to Pay \u20b91.44 Lakh DoT Penalty Over Subscriber Verification"
+  },
+  {
+   "id": "N3",
+   "kind": "news",
+   "source_name": "MarketWatch",
+   "text": "Bharti Airtel slips Wednesday, underperforms market",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPb2VVVUhqb3V6Z0JwajNON2ZVRHcxb0NWUHpkM0lucUUtazJUcnVFNjZKdHRKbnNtckUwcWpMNm5TVTFFSmlZbjVNNEo0VHd6Q21wVG1pR3plQThjWFNmczZUajJoNUhFWm05YXZ4dHYwX2c3N0x4Z1hlSlJEZ1JXZXZOZXozb1JGVVE3ZkE0Q0hiaGphc2FKY2NqVlhKWjMtZDJUSVBLWWlETEYzLTNmSVBWb001UmxLZzJHbDhzSHgwQjg5ZWFz?oc=5",
+   "published_at": "2026-12-09T10:33:00Z",
+   "title": "Bharti Airtel slips Wednesday, underperforms market"
+  },
+  {
+   "id": "N4",
+   "kind": "news",
+   "source_name": ":: India News Calling ::",
+   "text": "48 LPU Engineering Students Receive Fully Funded Bharti Airtel Scholarships and Laptops",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMWN1azk4WWkyeXQ5MU5KYW9uX2JTVkFmYldnWGlvd0FCS2VqV3l2V1NFbkoxYnhhRXREbVBkcEltWWUzS1U3VGN5T0ZNVl9JSDVIcV9UU2w2YmFIZUJuUTJIM01INWs5TlprTDhncHozSkp3M0pZUnE1T3VlMElqMDU1NGt5OVI2b1dGNHh2UGxaaUJRT3BNSDBITG91RTRVc3pQUGNqZkkzTFhVdTdUXzZWYmh0ZDRqcnJncWRfU0N2NEpWQ2FyU253aW9YYXRSZXMw?oc=5",
+   "published_at": "2026-12-09T10:20:23Z",
+   "title": "48 LPU Engineering Students Receive Fully Funded Bharti Airtel Scholarships and Laptops"
+  },
+  {
+   "id": "N5",
+   "kind": "news",
+   "source_name": "EventFAQs",
+   "text": "Airtel Elevates Saurabh Dwivedi to Head of Marketing",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYXJqMlhHb3pob3VTTHZ6VEY4TlRuaUdYZml4YkcxQVVxQ2hVRzllY2twNzBJSjZBbHRxejEybW5kTktraXFJUDJIR2VlMlBWNzM4TzdEYjNGRF9hWGJYQVJTdlloNnhJdnl3M1BpT0V1cEFtSkVLb1BvWjBmREIxQ3F4WExGN0FTMVZMdXFWcnNYaEk?oc=5",
+   "published_at": "2026-12-09T10:16:16Z",
+   "title": "Airtel Elevates Saurabh Dwivedi to Head of Marketing"
+  },
+  {
+   "id": "N6",
+   "kind": "news",
+   "source_name": "Marksmen Daily",
+   "text": "Saurabh Dwivedi Takes Over as Head of Marketing at Airtel",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRGRZR3VKVy1UZUpiTEFqeXBGaF9fbGxZbGkwU0V5VVZiZTFCY2tscVhocmdKaDRhTGRISWZMb0FnNUFNZjZUbFd2V293Y280WmE2VG5xS29Nb0cwNmdseXFmQUNBRU56bHZjSkQzUThsSjNGMXA0ekdReDdaVHp5Q1NFRUQ?oc=5",
+   "published_at": "2026-12-09T09:19:58Z",
+   "title": "Saurabh Dwivedi Takes Over as Head of Marketing at Airtel"
+  },
+  {
+   "id": "N7",
+   "kind": "news",
+   "source_name": "BMI",
+   "text": "Airtel elevates Saurabh Dwivedi to Head of Marketing for Rajasthan",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaUJ0OVU3aWU1Q2VIM3VsTVRleDVzQmU0NXU1SmplLVp4dldiazZPOTR5REZNZ0ZrRDQ1dmZWcDVRTTg5aHc0d2ZnVEdBRGN4ODg1VDQzNW9uRk9CZmJ1RmRMN3ZScVBsSzVJN08tX2JpM2M1MUVrSGdQTV9WdEdqUER5RkdURXVDQ1AwdDZ0QncwVmszTGlzRkN5NzJuRk1JdGd0eUdjYl9QLTIzU192SWlSNWFMdUZkbzgwOG16ZE4yYTliT213M2NHZ9IBywFBVV95cUxPaUJ0OVU3aWU1Q2VIM3VsTVRleDVzQmU0NXU1SmplLVp4dldiazZPOTR5REZNZ0ZrRDQ1dmZWcDVRTTg5aHc0d2ZnVEdBRGN4ODg1VDQzNW9uRk9CZmJ1RmRMN3ZScVBsSzVJN08tX2JpM2M1MUVrSGdQTV9WdEdqUER5RkdURXVDQ1AwdDZ0QncwVmszTGlzRkN5NzJuRk1JdGd0eUdjYl9QLTIzU192SWlSNWFMdUZkbzgwOG16ZE4yYTliT213M2NHZw?oc=5",
+   "published_at": "2026-12-09T07:23:03Z",
+   "title": "Airtel elevates Saurabh Dwivedi to Head of Marketing for Rajasthan"
+  },
+  {
+   "id": "N8",
+   "kind": "news",
+   "source_name": "scanx.trade",
+   "text": "F&O ban list 09 December 2026: Stocks in ban and MWPL watchlist, Bharti Airtel at 934.24%",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbWpQNzc4d0lMZVl5b0l2ZFhBdzBoSTlndjJUQXNORTI3Vmo0S3FsckpSVWVocS1xRWF3NjA2LV9iTUlDYzVaVTFPWFpRcm9MU3ZxSjZ5ekxXUkZhN3lXLTVLcXhHalFUeG9FaTN5YVZSanZfM1A3RUhWdGxaTHZRMjVEYVFVck1NMTRtTkJvOUVHd2M2UzJKN09JdXp5aFRwekdWUWRuRi1BR0NmNERRdmgxOE1GTUx3MEtLZmw3Nmtic3hnNTEwSnVCVQ?oc=5",
+   "published_at": "2026-12-09T02:17:46Z",
+   "title": "F&O ban list 09 December 2026: Stocks in ban and MWPL watchlist, Bharti Airtel at 934.24%"
+  },
+  {
+   "id": "N9",
+   "kind": "news",
+   "source_name": "Trade Brains",
+   "text": "Bharti Airtel and 4 Other Stocks Trading Above Their 50-Day and 200-Day EMAs to Keep on Your Radar",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeE1MSEQ0S2hYS0ZfTDJZVG9lMXdHcm82emJ5bDF5Qi1LSzdKcWpGR3ZYNktuRllZVEJIa3JUY0FySWVHMHFYbFZFUl9mSmcybW1DUF9zSDRLUDZibUdUN09Ha0xtVjFrcXI2MENsYWpYWWVHNHpvam8tX20yempsMFBpQ0lhUGswaVFtLThjLVQ0VWpFVWNFZU5kcWRtUWdsbDZtOEZFbXpPLVRGa0NqclRiTElkeXZoLV9NWGVhVFV1dzBnZU1VcHVzZnQwNk5UXzhWX181aFNuQmMxUVE?oc=5",
+   "published_at": "2026-12-09T01:30:37Z",
+   "title": "Bharti Airtel and 4 Other Stocks Trading Above Their 50-Day and 200-Day EMAs to Keep on Your Radar"
+  },
+  {
+   "id": "N10",
+   "kind": "news",
+   "source_name": "KARV Tech Insider",
+   "text": "Saurabh Dwivedi Becomes Head of Marketing at Airtel",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMnQ2dnRCcXF3cHlfUlpKRmJ0ZHVqbWIzN3l4WV9BaDZncTJ0M3MwYkpmQ3JwMWJFd2RqYVlnaFFkdkVZN0JacWtjbWo5ZktCOTdwSW54U3FxQjZZNjVLY1hyVk9mdTM5QkFnbHJ6Q1FTcEwxclVxRjFKWVFtTFJSU2VuYzk3MWZ5azhzdE93dmk1NEdlV0JWUjUtS0Z1Rlk?oc=5",
+   "published_at": "2026-12-09T00:00:00Z",
+   "title": "Saurabh Dwivedi Becomes Head of Marketing at Airtel"
+  },
+  {
+   "id": "N11",
+   "kind": "news",
+   "source_name": "BigGo Finance",
+   "text": "Inside Airtel Xstream's Turnaround: Varun Jha Says 45 Million Users and No Revenue Was the Real Warning",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OcVdndFByZ19fdVNQNlF5ei1POXF4Z2pFdWdoX0l4d3c2UlA0bEJYeW52RWlLcDctTll0cDEtYms2Y2x1eHppcEhwX0szOXIxWFV3dFNkMDRoUDQ?oc=5",
+   "published_at": "2026-12-08T17:08:00Z",
+   "title": "Inside Airtel Xstream's Turnaround: Varun Jha Says 45 Million Users and No Revenue Was the Real Warning"
+  },
+  {
+   "id": "N12",
+   "kind": "news",
+   "source_name": "MarketWatch",
+   "text": "Bharti Airtel slips Tuesday, underperforms market",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTWNLcXVuaW9GYzFCX0RGVWJBaHpMVk9YU2NCY2dCZDEyV0VfNXZjTUJkUkFtM1pXTDI1MTJsYzRZZXJTNy1ILTQxS1I0QVFSV0g2SUotTDYyQUN0eHF5UEtnZU5oMTlUTE9FMVljVkdlZTRTX1RaNHJ6NkE4QWpFaGR4TEEtbGpQcGRWbXUtUHJPRDYxbXVMSVdITWxWQXZiOUlWaXpIaw?oc=5",
+   "published_at": "2026-12-08T10:33:00Z",
+   "title": "Bharti Airtel slips Tuesday, underperforms market"
+  },
+  {
+   "id": "N13",
+   "kind": "news",
+   "source_name": "tele.net",
+   "text": "Jio set to grow home broadband base ahead of Airtel, with UBR technology opening global tie-up options, say analysts",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxORHVPSTc2NHNZTjdUYnM2UW5uMVQ4Umd1WkU1a01LZG01SjZ3RGIzVEU0QVVxamJVZEI0c3VPQm1iV1BUNm5VQ3R3SGNjQ3Z3UHppekp6WkNoLVZzZ1p0cnJ4SlBET3Z5MUxhT0ZRLUkzOXFjQThoWlZsY19LdlZjRlhtSzVfeVpyWU13TDVIa1lQcGxGSm16aHlNN0x1WmtXZ2JwYVJBejg1SkpZRmUxQ21ZcUdqN0k5TVRqQkNYY0pTYjc5bUhDWjJFelM2NlBvNm5sVm9RaG5JejJjTDVvR04wSzM5Zl9BcklFbUFR?oc=5",
+   "published_at": "2026-12-08T05:11:13Z",
+   "title": "Jio set to grow home broadband base ahead of Airtel, with UBR technology opening global tie-up options, say analysts"
+  },
+  {
+   "id": "N14",
+   "kind": "news",
+   "source_name": "tele.net",
+   "text": "Airtel's ARPU has grown faster than Jio's over FY22 to FY26, as per Kotak Institutional Equities",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNd3dQejJNaGRVdGVKWDdWRDhtUkhZY2c5YXhfNGExSTBTd1plRVpKbFVMaXBtdnN5VzY5NXVIZUJiMEktNDVtbmdNNmI1R25YNTdFNXdyRkdIOUx4RDFQMkRNaVYwS0VXUGlwcEE4TlNnQmd0cExUVC12Q3lBaERWT0tndkhUbTV2TzVOUXFRSlh6b3lZWWhCejFpMUdxaW9DV0gtNjZ1M2RyMi11Tm44cTNWdThYcGZSa3ZEenQtMERXdGJnMkg0MzN3ZTVGMXM5anc?oc=5",
+   "published_at": "2026-12-08T05:09:14Z",
+   "title": "Airtel's ARPU has grown faster than Jio's over FY22 to FY26, as per Kotak Institutional Equities"
+  },
+  {
+   "id": "N15",
+   "kind": "news",
+   "source_name": "PaidFreeDroid",
+   "text": "Bharti Airtel Rolls Out VoNR Calling in Kerala, Adds 4 New 5G Sites Along Sabarimala Route",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVmFLMmlCR2VoWFNkeXh2S0FVaWdXVDdmdHhiYmx5eVcwaVg5dnJBNWZBQVJPanBvSFJNczRpR2ktYk44MHBsYVZ6eDEwTUFUeGxKODM2MUhxQ1FBLXBVN3FBM3pFOUlaay1mbkprRXlNbnFBLXp3M0pSLTNLVE1vV3RFMjVTNDRZVkZYUmpWSk5HQy02NmQ5YlVLS0JQb01ZMWZRWFJ5cDU?oc=5",
+   "published_at": "2026-12-08T02:56:43Z",
+   "title": "Bharti Airtel Rolls Out VoNR Calling in Kerala, Adds 4 New 5G Sites Along Sabarimala Route"
+  }
+ ],
+ "facts": [
+  {
+   "id": "P1",
+   "evidence_id": "P1",
+   "statement": "Bharti Airtel (BHARTIARTL.NS) closed at INR 2024.40 on 2026-12-10.",
+   "quote": "Bharti Airtel (BHARTIARTL.NS) closed at INR 2024.40 on 2026-12-10.",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "P2",
+   "evidence_id": "P2",
+   "statement": "Bharti Airtel returned -1.25% over the last 1 week (5 trading days).",
+   "quote": "Bharti Airtel returned -1.25% over the last 1 week (5 trading days).",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "P3",
+   "evidence_id": "P3",
+   "statement": "Over the last 4 weeks (20 trading days) Bharti Airtel returned -2.30% versus 2.45% for the NIFTY 50, a difference of -4.76 percentage points.",
+   "quote": "Over the last 4 weeks (20 trading days) Bharti Airtel returned -2.30% versus 2.45% for the NIFTY 50, a difference of -4.76 percentage points.",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "P4",
+   "evidence_id": "P4",
+   "statement": "Bharti Airtel returned 11.56% over the last 12 weeks (60 trading days).",
+   "quote": "Bharti Airtel returned 11.56% over the last 12 weeks (60 trading days).",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "P5",
+   "evidence_id": "P5",
+   "statement": "Over the last 52 weeks Bharti Airtel traded between INR 1734.97 and INR 2161.70; the latest close is -6.35% from the 52-week high.",
+   "quote": "Over the last 52 weeks Bharti Airtel traded between INR 1734.97 and INR 2161.70; the latest close is -6.35% from the 52-week high.",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "P6",
+   "evidence_id": "P6",
+   "statement": "The annualised volatility of Bharti Airtel over the last 60 trading days is 25.29%.",
+   "quote": "The annualised volatility of Bharti Airtel over the last 60 trading days is 25.29%.",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "P7",
+   "evidence_id": "P7",
+   "statement": "Bharti Airtel trades at a trailing P/E ratio of 40.27.",
+   "quote": "Bharti Airtel trades at a trailing P/E ratio of 40.27.",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "P8",
+   "evidence_id": "P8",
+   "statement": "Bharti Airtel is classified in the Communication Services sector.",
+   "quote": "Bharti Airtel is classified in the Communication Services sector.",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "F1",
+   "evidence_id": "N2",
+   "statement": "Bharti Airtel has been penalized \u20b91.44 Lakh by the Department of Telecommunications over subscriber verification.",
+   "quote": "Bharti Airtel to Pay \u20b91.44 Lakh DoT Penalty Over Subscriber Verification",
+   "sentiment": "negative"
+  },
+  {
+   "id": "F2",
+   "evidence_id": "N3",
+   "statement": "Bharti Airtel shares slipped on Wednesday and underperformed the market.",
+   "quote": "Bharti Airtel slips Wednesday, underperforms market",
+   "sentiment": "negative"
+  },
+  {
+   "id": "F3",
+   "evidence_id": "N12",
+   "statement": "Bharti Airtel slipped on Tuesday and underperformed the market.",
+   "quote": "Bharti Airtel slips Tuesday, underperforms market",
+   "sentiment": "negative"
+  },
+  {
+   "id": "F4",
+   "evidence_id": "N14",
+   "statement": "According to Kotak Institutional Equities, Airtel's ARPU has grown faster than Jio's over FY22 to FY26.",
+   "quote": "Airtel's ARPU has grown faster than Jio's over FY22 to FY26, as per Kotak Institutional Equities",
+   "sentiment": "positive"
+  },
+  {
+   "id": "F5",
+   "evidence_id": "N15",
+   "statement": "Bharti Airtel rolled out VoNR calling in Kerala and added 4 new 5G sites along the Sabarimala route.",
+   "quote": "Bharti Airtel Rolls Out VoNR Calling in Kerala, Adds 4 New 5G Sites Along Sabarimala Route",
+   "sentiment": "positive"
+  }
+ ],
+ "claims": [
+  {
+   "text": "Bharti Airtel closed at INR 2024.40 on 2026-12-10 in the Communication Services sector.",
+   "fact_ids": [
+    "P1",
+    "P8"
+   ],
+   "stance": "neutral",
+   "rejection_reason": null
+  },
+  {
+   "text": "Over the last 52 weeks, the share price traded between INR 1734.97 and INR 2161.70.",
+   "fact_ids": [
+    "P5"
+   ],
+   "stance": "neutral",
+   "rejection_reason": null
+  },
+  {
+   "text": "Bharti Airtel has a trailing price-to-earnings ratio of 40.27.",
+   "fact_ids": [
+    "P7"
+   ],
+   "stance": "neutral",
+   "rejection_reason": null
+  },
+  {
+   "text": "The company faced a penalty of \u20b91.44 Lakh from the Department of Telecommunications regarding subscriber verification.",
+   "fact_ids": [
+    "F1"
+   ],
+   "stance": "negative",
+   "rejection_reason": null
+  },
+  {
+   "text": "Kotak Institutional Equities reported that Airtel's ARPU grew faster than Jio's from FY22 to FY26.",
+   "fact_ids": [
+    "F4"
+   ],
+   "stance": "positive",
+   "rejection_reason": null
+  },
+  {
+   "text": "Bharti Airtel launched VoNR calling in Kerala and expanded 5G coverage along the Sabarimala route.",
+   "fact_ids": [
+    "F5"
+   ],
+   "stance": "positive",
+   "rejection_reason": null
+  }
+ ],
+ "rejected_claims": [],
+ "rejected_facts": [],
+ "suspicious_ids": [],
+ "warnings": [],
+ "generated_at": "2026-12-10 04:55 UTC",
+ "model": "gemini-3.1-flash-lite",
+ "anchor": {
+  "p": 0.5,
+  "model": "naive",
+  "signals": {
+   "exc_20": -0.05616697366896284,
+   "exc_60": 0.01128213957197044,
+   "vol_20": 0.23655179595163442,
+   "dist_high": -0.06351479384702818
+  },
+  "base_rate": 0.5333333333333333
+ },
+ "debate": {
+  "openings": {
+   "bull": [
+    {
+     "text": "Bharti Airtel has demonstrated strong medium-term momentum with a return of 11.56% over the last 12 weeks, showing solid potential to catch up over the next four weeks.",
+     "fact_ids": [
+      "P4"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "Analyst reports show Airtel's average revenue per user grew faster than its competitor Jio from fiscal year 22 to fiscal year 26, pointing to strong underlying business strength.",
+     "fact_ids": [
+      "F4"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "The company continues to expand its technology footprint by rolling out voice over new radio calling and adding new 5G sites, strengthening its network offerings.",
+     "fact_ids": [
+      "F5"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    }
+   ],
+   "bear": [
+    {
+     "text": "Bharti Airtel has consistently underperformed the NIFTY 50, trailing the index by 4.76 percentage points over the last 20 trading days.",
+     "fact_ids": [
+      "P3"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "Recent market sentiment is negative, as the stock underperformed the broader market on both Tuesday and Wednesday.",
+     "fact_ids": [
+      "F2",
+      "F3"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "The stock is currently trading 6.35% below its 52-week high, and the company recently faced a penalty from the Department of Telecommunications regarding subscriber verification.",
+     "fact_ids": [
+      "P5",
+      "F1"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    }
+   ],
+   "skeptic": [
+    {
+     "text": "Historical performance shows the stock trailed the NIFTY 50 by 4.76 percentage points over the last 4 weeks, but past trends do not guarantee future results in the short term.",
+     "fact_ids": [
+      "P3"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "Operational updates like new 5G sites or regulatory penalties are isolated events. They do not necessarily dictate market price movements relative to the broader index over a 4-week window.",
+     "fact_ids": [
+      "F1",
+      "F5"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    }
+   ]
+  },
+  "rebuttals": {
+   "bull": [
+    {
+     "text": "While recent performance lagged, the 11.56% return over 12 weeks shows the stock's capacity for growth. Short-term dips like those mentioned by the bear are temporary fluctuations in a stronger trend.",
+     "fact_ids": [
+      "P4"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "Regulatory penalties are minor operational costs that do not impact the core business strength of faster revenue growth per user compared to competitors, which drives long-term value.",
+     "fact_ids": [
+      "F4",
+      "F1"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    }
+   ],
+   "bear": [
+    {
+     "text": "The bull ignores that the stock has trailed the NIFTY 50 by 4.76 percentage points over the last 20 trading days, proving that momentum is currently working against the stock.",
+     "fact_ids": [
+      "P3"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "Network expansions do not offset immediate market sentiment, as evidenced by the stock underperforming the market on consecutive days this week.",
+     "fact_ids": [
+      "F2",
+      "F3",
+      "F5"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    }
+   ],
+   "skeptic": [
+    {
+     "text": "The bull's 12-week return is stale data that ignores the recent 4.76 percentage point underperformance against the index. Neither trend reliably predicts the next 20 trading days.",
+     "fact_ids": [
+      "P3",
+      "P4"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "Both sides focus on isolated news like penalties or site additions. These headlines are often noise that fails to correlate with the stock's actual price movement relative to the index.",
+     "fact_ids": [
+      "F1",
+      "F5"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    }
+   ]
+  },
+  "judges": [
+   {
+    "key_points": [
+     {
+      "text": "The company has underperformed the broader index by 4.76 percentage points over the last 20 trading days, reflecting recent negative price momentum.",
+      "fact_ids": [
+       "P3"
+      ],
+      "stance": "neutral",
+      "rejection_reason": null
+     },
+     {
+      "text": "Market sentiment remains weak with consistent underperformance against the NIFTY 50 over consecutive recent trading sessions.",
+      "fact_ids": [
+       "F2",
+       "F3"
+      ],
+      "stance": "neutral",
+      "rejection_reason": null
+     },
+     {
+      "text": "Long-term revenue growth and network expansion projects are positive business developments but have failed to prevent recent short-term price slippage relative to the market.",
+      "fact_ids": [
+       "F4",
+       "F5"
+      ],
+      "stance": "neutral",
+      "rejection_reason": null
+     }
+    ],
+    "adjustment_pp": -2.0,
+    "verdict": "The recent trend of underperforming the broader market suggests that the stock may continue to face headwinds in the immediate future.",
+    "what_would_change": [
+     "A sustained reversal in daily price performance relative to the index",
+     "Positive shifts in market sentiment or institutional inflow data"
+    ]
+   },
+   {
+    "key_points": [
+     {
+      "text": "The stock has underperformed the NIFTY 50 by 4.76 percentage points over the last 20 trading days, reflecting recent negative price momentum.",
+      "fact_ids": [
+       "P3"
+      ],
+      "stance": "neutral",
+      "rejection_reason": null
+     },
+     {
+      "text": "While the company shows long-term revenue growth and network expansion, these factors have not prevented recent consecutive days of market underperformance.",
+      "fact_ids": [
+       "F2",
+       "F3",
+       "F4",
+       "F5"
+      ],
+      "stance": "neutral",
+      "rejection_reason": null
+     },
+     {
+      "text": "The stock is trading 6.35% below its 52-week high, and minor regulatory penalties add to the recent negative sentiment surrounding the shares.",
+      "fact_ids": [
+       "P5",
+       "F1"
+      ],
+      "stance": "neutral",
+      "rejection_reason": null
+     }
+    ],
+    "adjustment_pp": -2.0,
+    "verdict": "The stock faces significant short-term headwinds and recent negative momentum relative to the broader market index.",
+    "what_would_change": [
+     "A sustained reversal in daily price performance compared to the broader index.",
+     "Significant shifts in market sentiment or sector-wide valuation changes."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "text": "Recent news reports of share price slips are backward-looking and do not provide evidence of how the stock will perform against the NIFTY 50 over the next 20 trading days.",
+    "fact_ids": [
+     "F2",
+     "F3"
+    ],
+    "stance": "neutral",
+    "rejection_reason": "number_not_in_source"
+   }
+  ],
+  "warnings": []
+ },
+ "forecast": {
+  "anchor": 0.5,
+  "median_judge_pp": -2.0,
+  "adjustment_pp": -1.0,
+  "final": 0.49,
+  "spread_pp": 0.0,
+  "judge_adjustments_pp": [
+   -2.0,
+   -2.0
+  ]
+ }
+}

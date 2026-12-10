@@ -1,0 +1,2723 @@
+{
+ "version": 1,
+ "saved_at": "2026-12-10T04:56:13+00:00",
+ "ticker": "SBIN.NS",
+ "metrics": {
+  "last_close": 1135.5999755859375,
+  "ret_1w": 1.7562702137936759,
+  "ret_4w": 7.010933644682438,
+  "ret_12w": 12.46904643525857,
+  "index_ret_4w": 2.4561377187391153,
+  "excess_4w": 4.554795925943322,
+  "high_52w": 1206.0606689453125,
+  "low_52w": 931.31298828125,
+  "pct_from_high": -5.842217988999854,
+  "vol_annual": 23.534978993341035,
+  "as_of": "2026-12-10"
+ },
+ "history": [
+  [
+   "2025-11-21",
+   955.3792114257812
+  ],
+  [
+   "2025-11-24",
+   953.4146118164062
+  ],
+  [
+   "2025-11-25",
+   966.1844482421875
+  ],
+  [
+   "2025-11-26",
+   966.4791870117188
+  ],
+  [
+   "2025-11-27",
+   955.624755859375
+  ],
+  [
+   "2025-11-28",
+   961.6658935546875
+  ],
+  [
+   "2025-12-01",
+   955.870361328125
+  ],
+  [
+   "2025-12-02",
+   950.1730346679688
+  ],
+  [
+   "2025-12-03",
+   934.2107543945312
+  ],
+  [
+   "2025-12-04",
+   931.31298828125
+  ],
+  [
+   "2025-12-05",
+   954.2987060546875
+  ],
+  [
+   "2025-12-08",
+   939.466064453125
+  ],
+  [
+   "2025-12-09",
+   942.3638305664062
+  ],
+  [
+   "2025-12-10",
+   942.7567749023438
+  ],
+  [
+   "2025-12-11",
+   946.1947631835938
+  ],
+  [
+   "2025-12-12",
+   946.0965576171875
+  ],
+  [
+   "2025-12-15",
+   950.1239624023438
+  ],
+  [
+   "2025-12-16",
+   944.1319580078125
+  ],
+  [
+   "2025-12-17",
+   958.5716552734375
+  ],
+  [
+   "2025-12-18",
+   960.2415771484375
+  ],
+  [
+   "2025-12-19",
+   962.94287109375
+  ],
+  [
+   "2025-12-22",
+   957.0491333007812
+  ],
+  [
+   "2025-12-23",
+   954.691650390625
+  ],
+  [
+   "2025-12-24",
+   951.7938842773438
+  ],
+  [
+   "2025-12-26",
+   949.1907348632812
+  ],
+  [
+   "2025-12-29",
+   947.962890625
+  ],
+  [
+   "2025-12-30",
+   956.2141723632812
+  ],
+  [
+   "2025-12-31",
+   964.8092651367188
+  ],
+  [
+   "2026-01-01",
+   967.3140869140625
+  ],
+  [
+   "2026-01-02",
+   981.2626953125
+  ],
+  [
+   "2026-01-05",
+   987.7457885742188
+  ],
+  [
+   "2026-01-06",
+   1000.8594360351562
+  ],
+  [
+   "2026-01-07",
+   989.3175048828125
+  ],
+  [
+   "2026-01-08",
+   980.3294677734375
+  ],
+  [
+   "2026-01-09",
+   982.7852172851562
+  ],
+  [
+   "2026-01-12",
+   997.1758422851562
+  ],
+  [
+   "2026-01-13",
+   1010.2402954101562
+  ],
+  [
+   "2026-01-14",
+   1010.14208984375
+  ],
+  [
+   "2026-01-15",
+   1010.14208984375
+  ],
+  [
+   "2026-01-16",
+   1023.8451538085938
+  ],
+  [
+   "2026-01-19",
+   1020.0142211914062
+  ],
+  [
+   "2026-01-20",
+   1018.0496215820312
+  ],
+  [
+   "2026-01-21",
+   1010.4368286132812
+  ],
+  [
+   "2026-01-22",
+   1029.7879638671875
+  ],
+  [
+   "2026-01-23",
+   1011.271728515625
+  ],
+  [
+   "2026-01-27",
+   1034.5030517578125
+  ],
+  [
+   "2026-01-28",
+   1044.6697998046875
+  ],
+  [
+   "2026-01-29",
+   1047.3218994140625
+  ],
+  [
+   "2026-01-30",
+   1058.078125
+  ],
+  [
+   "2026-02-02",
+   1010.4859008789062
+  ],
+  [
+   "2026-02-03",
+   1045.3572998046875
+  ],
+  [
+   "2026-02-04",
+   1049.2864990234375
+  ],
+  [
+   "2026-02-05",
+   1054.49267578125
+  ],
+  [
+   "2026-02-06",
+   1047.5184326171875
+  ],
+  [
+   "2026-02-09",
+   1125.708984375
+  ],
+  [
+   "2026-02-10",
+   1123.8426513671875
+  ],
+  [
+   "2026-02-11",
+   1161.9556884765625
+  ],
+  [
+   "2026-02-12",
+   1171.2874755859375
+  ],
+  [
+   "2026-02-13",
+   1177.377685546875
+  ],
+  [
+   "2026-02-16",
+   1186.70947265625
+  ],
+  [
+   "2026-02-17",
+   1191.9156494140625
+  ],
+  [
+   "2026-02-18",
+   1197.3182373046875
+  ],
+  [
+   "2026-02-19",
+   1184.3519287109375
+  ],
+  [
+   "2026-02-20",
+   1194.5677490234375
+  ],
+  [
+   "2026-02-23",
+   1206.0606689453125
+  ],
+  [
+   "2026-02-24",
+   1201.640380859375
+  ],
+  [
+   "2026-02-25",
+   1178.85107421875
+  ],
+  [
+   "2026-02-26",
+   1188.084716796875
+  ],
+  [
+   "2026-02-27",
+   1180.4227294921875
+  ],
+  [
+   "2026-03-02",
+   1168.831787109375
+  ],
+  [
+   "2026-03-04",
+   1153.704345703125
+  ],
+  [
+   "2026-03-05",
+   1148.79296875
+  ],
+  [
+   "2026-03-06",
+   1122.7620849609375
+  ],
+  [
+   "2026-03-09",
+   1079.050048828125
+  ],
+  [
+   "2026-03-10",
+   1092.5074462890625
+  ],
+  [
+   "2026-03-11",
+   1071.781005859375
+  ],
+  [
+   "2026-03-12",
+   1065.9854736328125
+  ],
+  [
+   "2026-03-13",
+   1028.4619140625
+  ],
+  [
+   "2026-03-16",
+   1047.8131103515625
+  ],
+  [
+   "2026-03-17",
+   1045.8485107421875
+  ],
+  [
+   "2026-03-18",
+   1050.8582763671875
+  ],
+  [
+   "2026-03-19",
+   1030.3282470703125
+  ],
+  [
+   "2026-03-20",
+   1039.26708984375
+  ],
+  [
+   "2026-03-23",
+   1013.6292724609375
+  ],
+  [
+   "2026-03-24",
+   1012.5487670898438
+  ],
+  [
+   "2026-03-25",
+   1041.821044921875
+  ],
+  [
+   "2026-03-27",
+   1001.4487915039062
+  ],
+  [
+   "2026-03-30",
+   962.058837890625
+  ],
+  [
+   "2026-04-01",
+   999.7789306640625
+  ],
+  [
+   "2026-04-02",
+   1000.3683471679688
+  ],
+  [
+   "2026-04-06",
+   1014.4642333984375
+  ],
+  [
+   "2026-04-07",
+   1012.1558227539062
+  ],
+  [
+   "2026-04-08",
+   1042.656005859375
+  ],
+  [
+   "2026-04-09",
+   1022.5189819335938
+  ],
+  [
+   "2026-04-10",
+   1047.8131103515625
+  ],
+  [
+   "2026-04-13",
+   1044.7188720703125
+  ],
+  [
+   "2026-04-15",
+   1052.528076171875
+  ],
+  [
+   "2026-04-16",
+   1048.255126953125
+  ],
+  [
+   "2026-04-17",
+   1061.1231689453125
+  ],
+  [
+   "2026-04-20",
+   1088.2344970703125
+  ],
+  [
+   "2026-04-21",
+   1092.1636962890625
+  ],
+  [
+   "2026-04-22",
+   1083.76513671875
+  ],
+  [
+   "2026-04-23",
+   1074.875244140625
+  ],
+  [
+   "2026-04-24",
+   1081.60400390625
+  ],
+  [
+   "2026-04-27",
+   1092.1636962890625
+  ],
+  [
+   "2026-04-28",
+   1071.9775390625
+  ],
+  [
+   "2026-04-29",
+   1067.655517578125
+  ],
+  [
+   "2026-04-30",
+   1049.5321044921875
+  ],
+  [
+   "2026-05-04",
+   1049.4830322265625
+  ],
+  [
+   "2026-05-05",
+   1041.133544921875
+  ],
+  [
+   "2026-05-06",
+   1076.5943603515625
+  ],
+  [
+   "2026-05-07",
+   1072.6651611328125
+  ],
+  [
+   "2026-05-08",
+   1001.2523193359375
+  ],
+  [
+   "2026-05-11",
+   956.3615112304688
+  ],
+  [
+   "2026-05-12",
+   957.3438110351562
+  ],
+  [
+   "2026-05-13",
+   952.9234619140625
+  ],
+  [
+   "2026-05-14",
+   962.5499877929688
+  ],
+  [
+   "2026-05-15",
+   963.2000122070312
+  ],
+  [
+   "2026-05-18",
+   939.4000244140625
+  ],
+  [
+   "2026-05-19",
+   948.7999877929688
+  ],
+  [
+   "2026-05-20",
+   950.9000244140625
+  ],
+  [
+   "2026-05-21",
+   950.9000244140625
+  ],
+  [
+   "2026-05-22",
+   949.2000122070312
+  ],
+  [
+   "2026-05-25",
+   969.5999755859375
+  ],
+  [
+   "2026-05-26",
+   968.5
+  ],
+  [
+   "2026-05-27",
+   967.7999877929688
+  ],
+  [
+   "2026-05-29",
+   964.4000244140625
+  ],
+  [
+   "2026-06-01",
+   954.0999755859375
+  ],
+  [
+   "2026-06-02",
+   956.6500244140625
+  ],
+  [
+   "2026-06-03",
+   970.4500122070312
+  ],
+  [
+   "2026-06-04",
+   979.25
+  ],
+  [
+   "2026-06-05",
+   977.7000122070312
+  ],
+  [
+   "2026-06-08",
+   981.9500122070312
+  ],
+  [
+   "2026-06-09",
+   1002.7000122070312
+  ],
+  [
+   "2026-06-10",
+   1003.25
+  ],
+  [
+   "2026-06-11",
+   1000.7000122070312
+  ],
+  [
+   "2026-06-12",
+   1017.1500244140625
+  ],
+  [
+   "2026-06-15",
+   1020.8499755859375
+  ],
+  [
+   "2026-06-16",
+   1015.2999877929688
+  ],
+  [
+   "2026-06-17",
+   1026.5
+  ],
+  [
+   "2026-06-18",
+   1042.699951171875
+  ],
+  [
+   "2026-06-19",
+   1035.0999755859375
+  ],
+  [
+   "2026-06-22",
+   1040.75
+  ],
+  [
+   "2026-06-23",
+   1024.199951171875
+  ],
+  [
+   "2026-06-24",
+   1034.5999755859375
+  ],
+  [
+   "2026-06-25",
+   1045.4000244140625
+  ],
+  [
+   "2026-06-29",
+   1036.0999755859375
+  ],
+  [
+   "2026-06-30",
+   1026.9000244140625
+  ],
+  [
+   "2026-07-01",
+   1047.4000244140625
+  ],
+  [
+   "2026-07-02",
+   1051.5999755859375
+  ],
+  [
+   "2026-07-03",
+   1040.0
+  ],
+  [
+   "2026-07-06",
+   1037.699951171875
+  ],
+  [
+   "2026-07-07",
+   1038.0999755859375
+  ],
+  [
+   "2026-07-08",
+   1016.9000244140625
+  ],
+  [
+   "2026-07-09",
+   1022.0999755859375
+  ],
+  [
+   "2026-07-10",
+   1036.0
+  ],
+  [
+   "2026-07-13",
+   1037.0
+  ],
+  [
+   "2026-07-14",
+   1015.4000244140625
+  ],
+  [
+   "2026-07-15",
+   1030.0999755859375
+  ],
+  [
+   "2026-07-16",
+   1031.199951171875
+  ],
+  [
+   "2026-07-17",
+   1044.300048828125
+  ],
+  [
+   "2026-07-20",
+   1060.0
+  ],
+  [
+   "2026-07-21",
+   1044.4000244140625
+  ],
+  [
+   "2026-07-22",
+   1025.0
+  ],
+  [
+   "2026-07-23",
+   1012.5999755859375
+  ],
+  [
+   "2026-07-24",
+   1015.0
+  ],
+  [
+   "2026-07-27",
+   1020.5999755859375
+  ],
+  [
+   "2026-07-28",
+   1013.2000122070312
+  ],
+  [
+   "2026-07-29",
+   1013.7000122070312
+  ],
+  [
+   "2026-07-30",
+   1025.300048828125
+  ],
+  [
+   "2026-07-31",
+   1027.4000244140625
+  ],
+  [
+   "2026-08-03",
+   1045.0
+  ],
+  [
+   "2026-08-04",
+   1042.699951171875
+  ],
+  [
+   "2026-08-05",
+   1055.0
+  ],
+  [
+   "2026-08-06",
+   1085.0
+  ],
+  [
+   "2026-08-07",
+   1097.199951171875
+  ],
+  [
+   "2026-08-10",
+   1071.0
+  ],
+  [
+   "2026-08-11",
+   1066.0
+  ],
+  [
+   "2026-08-12",
+   1082.0
+  ],
+  [
+   "2026-08-13",
+   1083.0
+  ],
+  [
+   "2026-08-14",
+   1067.699951171875
+  ],
+  [
+   "2026-08-17",
+   1061.199951171875
+  ],
+  [
+   "2026-08-18",
+   1053.0
+  ],
+  [
+   "2026-08-19",
+   1048.5999755859375
+  ],
+  [
+   "2026-08-20",
+   1048.0
+  ],
+  [
+   "2026-08-21",
+   1048.699951171875
+  ],
+  [
+   "2026-08-24",
+   1039.5
+  ],
+  [
+   "2026-08-25",
+   1048.0
+  ],
+  [
+   "2026-08-26",
+   1052.0
+  ],
+  [
+   "2026-08-27",
+   1042.9000244140625
+  ],
+  [
+   "2026-08-28",
+   1047.5
+  ],
+  [
+   "2026-08-31",
+   1060.0
+  ],
+  [
+   "2026-09-01",
+   1034.5
+  ],
+  [
+   "2026-09-02",
+   1020.9000244140625
+  ],
+  [
+   "2026-09-03",
+   1023.4000244140625
+  ],
+  [
+   "2026-09-04",
+   1016.0999755859375
+  ],
+  [
+   "2026-09-07",
+   1005.9000244140625
+  ],
+  [
+   "2026-09-08",
+   1008.0
+  ],
+  [
+   "2026-09-09",
+   1000.5
+  ],
+  [
+   "2026-09-10",
+   1009.7000122070312
+  ],
+  [
+   "2026-09-11",
+   995.7000122070312
+  ],
+  [
+   "2026-09-15",
+   968.0
+  ],
+  [
+   "2026-09-16",
+   991.4000244140625
+  ],
+  [
+   "2026-09-17",
+   988.7000122070312
+  ],
+  [
+   "2026-09-18",
+   996.2000122070312
+  ],
+  [
+   "2026-09-21",
+   996.0
+  ],
+  [
+   "2026-09-22",
+   987.0
+  ],
+  [
+   "2026-09-23",
+   994.0999755859375
+  ],
+  [
+   "2026-09-24",
+   978.5
+  ],
+  [
+   "2026-09-25",
+   983.0
+  ],
+  [
+   "2026-09-28",
+   962.0
+  ],
+  [
+   "2026-09-29",
+   964.7000122070312
+  ],
+  [
+   "2026-09-30",
+   959.5
+  ],
+  [
+   "2026-10-01",
+   954.0999755859375
+  ],
+  [
+   "2026-10-05",
+   958.0
+  ],
+  [
+   "2026-10-06",
+   958.75
+  ],
+  [
+   "2026-10-07",
+   954.0
+  ],
+  [
+   "2026-10-08",
+   940.0
+  ],
+  [
+   "2026-10-09",
+   959.0999755859375
+  ],
+  [
+   "2026-10-12",
+   941.0
+  ],
+  [
+   "2026-10-13",
+   957.0
+  ],
+  [
+   "2026-10-14",
+   954.9000244140625
+  ],
+  [
+   "2026-10-15",
+   960.0
+  ],
+  [
+   "2026-10-16",
+   962.5999755859375
+  ],
+  [
+   "2026-10-19",
+   973.7000122070312
+  ],
+  [
+   "2026-10-21",
+   963.0
+  ],
+  [
+   "2026-10-22",
+   970.0
+  ],
+  [
+   "2026-10-23",
+   958.5999755859375
+  ],
+  [
+   "2026-10-26",
+   960.7999877929688
+  ],
+  [
+   "2026-10-27",
+   945.0999755859375
+  ],
+  [
+   "2026-10-28",
+   956.7999877929688
+  ],
+  [
+   "2026-10-29",
+   971.9000244140625
+  ],
+  [
+   "2026-10-30",
+   961.8499755859375
+  ],
+  [
+   "2026-11-02",
+   987.0
+  ],
+  [
+   "2026-11-03",
+   970.25
+  ],
+  [
+   "2026-11-04",
+   979.0
+  ],
+  [
+   "2026-11-05",
+   1006.4000244140625
+  ],
+  [
+   "2026-11-06",
+   1018.5
+  ],
+  [
+   "2026-11-09",
+   1042.0
+  ],
+  [
+   "2026-11-11",
+   1061.199951171875
+  ],
+  [
+   "2026-11-12",
+   1086.5
+  ],
+  [
+   "2026-11-13",
+   1080.0
+  ],
+  [
+   "2026-11-16",
+   1090.5
+  ],
+  [
+   "2026-11-17",
+   1108.5999755859375
+  ],
+  [
+   "2026-11-18",
+   1135.0
+  ],
+  [
+   "2026-11-19",
+   1156.0
+  ],
+  [
+   "2026-11-20",
+   1165.0999755859375
+  ],
+  [
+   "2026-11-23",
+   1132.6500244140625
+  ],
+  [
+   "2026-11-25",
+   1138.1500244140625
+  ],
+  [
+   "2026-11-26",
+   1136.6500244140625
+  ],
+  [
+   "2026-11-27",
+   1123.9000244140625
+  ],
+  [
+   "2026-11-30",
+   1164.5
+  ],
+  [
+   "2026-12-01",
+   1135.699951171875
+  ],
+  [
+   "2026-12-02",
+   1133.5
+  ],
+  [
+   "2026-12-03",
+   1116.0
+  ],
+  [
+   "2026-12-04",
+   1126.9000244140625
+  ],
+  [
+   "2026-12-07",
+   1129.800048828125
+  ],
+  [
+   "2026-12-08",
+   1123.0
+  ],
+  [
+   "2026-12-09",
+   1132.5
+  ],
+  [
+   "2026-12-10",
+   1135.5999755859375
+  ]
+ ],
+ "index_history": [
+  [
+   "2025-11-20",
+   26192.150390625
+  ],
+  [
+   "2025-11-21",
+   26068.150390625
+  ],
+  [
+   "2025-11-24",
+   25959.5
+  ],
+  [
+   "2025-11-25",
+   25884.80078125
+  ],
+  [
+   "2025-11-26",
+   26205.30078125
+  ],
+  [
+   "2025-11-27",
+   26215.55078125
+  ],
+  [
+   "2025-11-28",
+   26202.94921875
+  ],
+  [
+   "2025-12-01",
+   26175.75
+  ],
+  [
+   "2025-12-02",
+   26032.19921875
+  ],
+  [
+   "2025-12-03",
+   25986.0
+  ],
+  [
+   "2025-12-04",
+   26033.75
+  ],
+  [
+   "2025-12-05",
+   26186.44921875
+  ],
+  [
+   "2025-12-08",
+   25960.55078125
+  ],
+  [
+   "2025-12-09",
+   25839.650390625
+  ],
+  [
+   "2025-12-10",
+   25758.0
+  ],
+  [
+   "2025-12-11",
+   25898.55078125
+  ],
+  [
+   "2025-12-12",
+   26046.94921875
+  ],
+  [
+   "2025-12-15",
+   26027.30078125
+  ],
+  [
+   "2025-12-16",
+   25860.099609375
+  ],
+  [
+   "2025-12-17",
+   25818.55078125
+  ],
+  [
+   "2025-12-18",
+   25815.55078125
+  ],
+  [
+   "2025-12-19",
+   25966.400390625
+  ],
+  [
+   "2025-12-22",
+   26172.400390625
+  ],
+  [
+   "2025-12-23",
+   26177.150390625
+  ],
+  [
+   "2025-12-24",
+   26142.099609375
+  ],
+  [
+   "2025-12-26",
+   26042.30078125
+  ],
+  [
+   "2025-12-29",
+   25942.099609375
+  ],
+  [
+   "2025-12-30",
+   25938.849609375
+  ],
+  [
+   "2025-12-31",
+   26129.599609375
+  ],
+  [
+   "2026-01-01",
+   26146.55078125
+  ],
+  [
+   "2026-01-02",
+   26328.55078125
+  ],
+  [
+   "2026-01-05",
+   26250.30078125
+  ],
+  [
+   "2026-01-06",
+   26178.69921875
+  ],
+  [
+   "2026-01-07",
+   26140.75
+  ],
+  [
+   "2026-01-08",
+   25876.849609375
+  ],
+  [
+   "2026-01-09",
+   25683.30078125
+  ],
+  [
+   "2026-01-12",
+   25790.25
+  ],
+  [
+   "2026-01-13",
+   25732.30078125
+  ],
+  [
+   "2026-01-14",
+   25665.599609375
+  ],
+  [
+   "2026-01-16",
+   25694.349609375
+  ],
+  [
+   "2026-01-19",
+   25585.5
+  ],
+  [
+   "2026-01-20",
+   25232.5
+  ],
+  [
+   "2026-01-21",
+   25157.5
+  ],
+  [
+   "2026-01-22",
+   25289.900390625
+  ],
+  [
+   "2026-01-23",
+   25048.650390625
+  ],
+  [
+   "2026-01-27",
+   25175.400390625
+  ],
+  [
+   "2026-01-28",
+   25342.75
+  ],
+  [
+   "2026-01-29",
+   25418.900390625
+  ],
+  [
+   "2026-01-30",
+   25320.650390625
+  ],
+  [
+   "2026-02-02",
+   25088.400390625
+  ],
+  [
+   "2026-02-03",
+   25727.55078125
+  ],
+  [
+   "2026-02-04",
+   25776.0
+  ],
+  [
+   "2026-02-05",
+   25642.80078125
+  ],
+  [
+   "2026-02-06",
+   25693.69921875
+  ],
+  [
+   "2026-02-09",
+   25867.30078125
+  ],
+  [
+   "2026-02-10",
+   25935.150390625
+  ],
+  [
+   "2026-02-11",
+   25953.849609375
+  ],
+  [
+   "2026-02-12",
+   25807.19921875
+  ],
+  [
+   "2026-02-13",
+   25471.099609375
+  ],
+  [
+   "2026-02-16",
+   25682.75
+  ],
+  [
+   "2026-02-17",
+   25725.400390625
+  ],
+  [
+   "2026-02-18",
+   25819.349609375
+  ],
+  [
+   "2026-02-19",
+   25454.349609375
+  ],
+  [
+   "2026-02-20",
+   25571.25
+  ],
+  [
+   "2026-02-23",
+   25713.0
+  ],
+  [
+   "2026-02-24",
+   25424.650390625
+  ],
+  [
+   "2026-02-25",
+   25482.5
+  ],
+  [
+   "2026-02-26",
+   25496.55078125
+  ],
+  [
+   "2026-02-27",
+   25178.650390625
+  ],
+  [
+   "2026-03-02",
+   24865.69921875
+  ],
+  [
+   "2026-03-04",
+   24480.5
+  ],
+  [
+   "2026-03-05",
+   24765.900390625
+  ],
+  [
+   "2026-03-06",
+   24450.44921875
+  ],
+  [
+   "2026-03-09",
+   24028.05078125
+  ],
+  [
+   "2026-03-10",
+   24261.599609375
+  ],
+  [
+   "2026-03-11",
+   23866.849609375
+  ],
+  [
+   "2026-03-12",
+   23639.150390625
+  ],
+  [
+   "2026-03-13",
+   23151.099609375
+  ],
+  [
+   "2026-03-16",
+   23408.80078125
+  ],
+  [
+   "2026-03-17",
+   23581.150390625
+  ],
+  [
+   "2026-03-18",
+   23777.80078125
+  ],
+  [
+   "2026-03-19",
+   23002.150390625
+  ],
+  [
+   "2026-03-20",
+   23114.5
+  ],
+  [
+   "2026-03-23",
+   22512.650390625
+  ],
+  [
+   "2026-03-24",
+   22912.400390625
+  ],
+  [
+   "2026-03-25",
+   23306.44921875
+  ],
+  [
+   "2026-03-27",
+   22819.599609375
+  ],
+  [
+   "2026-03-30",
+   22331.400390625
+  ],
+  [
+   "2026-04-01",
+   22679.400390625
+  ],
+  [
+   "2026-04-02",
+   22713.099609375
+  ],
+  [
+   "2026-04-06",
+   22968.25
+  ],
+  [
+   "2026-04-07",
+   23123.650390625
+  ],
+  [
+   "2026-04-08",
+   23997.349609375
+  ],
+  [
+   "2026-04-09",
+   23775.099609375
+  ],
+  [
+   "2026-04-10",
+   24050.599609375
+  ],
+  [
+   "2026-04-13",
+   23842.650390625
+  ],
+  [
+   "2026-04-15",
+   24231.30078125
+  ],
+  [
+   "2026-04-16",
+   24196.75
+  ],
+  [
+   "2026-04-17",
+   24353.55078125
+  ],
+  [
+   "2026-04-20",
+   24364.849609375
+  ],
+  [
+   "2026-04-21",
+   24576.599609375
+  ],
+  [
+   "2026-04-22",
+   24378.099609375
+  ],
+  [
+   "2026-04-23",
+   24173.05078125
+  ],
+  [
+   "2026-04-24",
+   23897.94921875
+  ],
+  [
+   "2026-04-27",
+   24092.69921875
+  ],
+  [
+   "2026-04-28",
+   23995.69921875
+  ],
+  [
+   "2026-04-29",
+   24177.650390625
+  ],
+  [
+   "2026-04-30",
+   23997.55078125
+  ],
+  [
+   "2026-05-04",
+   24119.30078125
+  ],
+  [
+   "2026-05-05",
+   24032.80078125
+  ],
+  [
+   "2026-05-06",
+   24330.94921875
+  ],
+  [
+   "2026-05-07",
+   24326.650390625
+  ],
+  [
+   "2026-05-08",
+   24176.150390625
+  ],
+  [
+   "2026-05-11",
+   23815.849609375
+  ],
+  [
+   "2026-05-12",
+   23379.55078125
+  ],
+  [
+   "2026-05-13",
+   23412.599609375
+  ],
+  [
+   "2026-05-14",
+   23689.599609375
+  ],
+  [
+   "2026-05-15",
+   23643.5
+  ],
+  [
+   "2026-05-18",
+   23649.94921875
+  ],
+  [
+   "2026-05-19",
+   23618.0
+  ],
+  [
+   "2026-05-20",
+   23659.0
+  ],
+  [
+   "2026-05-21",
+   23654.69921875
+  ],
+  [
+   "2026-05-22",
+   23719.30078125
+  ],
+  [
+   "2026-05-25",
+   24031.69921875
+  ],
+  [
+   "2026-05-26",
+   23913.69921875
+  ],
+  [
+   "2026-05-27",
+   23907.150390625
+  ],
+  [
+   "2026-05-29",
+   23547.75
+  ],
+  [
+   "2026-06-01",
+   23382.599609375
+  ],
+  [
+   "2026-06-02",
+   23483.55078125
+  ],
+  [
+   "2026-06-03",
+   23405.599609375
+  ],
+  [
+   "2026-06-04",
+   23416.55078125
+  ],
+  [
+   "2026-06-05",
+   23366.69921875
+  ],
+  [
+   "2026-06-08",
+   23123.0
+  ],
+  [
+   "2026-06-09",
+   23242.099609375
+  ],
+  [
+   "2026-06-10",
+   23214.94921875
+  ],
+  [
+   "2026-06-11",
+   23161.599609375
+  ],
+  [
+   "2026-06-12",
+   23622.900390625
+  ],
+  [
+   "2026-06-15",
+   23853.900390625
+  ],
+  [
+   "2026-06-16",
+   23989.150390625
+  ],
+  [
+   "2026-06-17",
+   24085.69921875
+  ],
+  [
+   "2026-06-18",
+   24168.0
+  ],
+  [
+   "2026-06-19",
+   24013.099609375
+  ],
+  [
+   "2026-06-22",
+   24102.900390625
+  ],
+  [
+   "2026-06-23",
+   23824.099609375
+  ],
+  [
+   "2026-06-24",
+   24021.650390625
+  ],
+  [
+   "2026-06-25",
+   24056.0
+  ],
+  [
+   "2026-06-29",
+   23946.25
+  ],
+  [
+   "2026-06-30",
+   23865.75
+  ],
+  [
+   "2026-07-01",
+   24005.849609375
+  ],
+  [
+   "2026-07-02",
+   24175.69921875
+  ],
+  [
+   "2026-07-03",
+   24270.849609375
+  ],
+  [
+   "2026-07-06",
+   24430.349609375
+  ],
+  [
+   "2026-07-07",
+   24398.69921875
+  ],
+  [
+   "2026-07-08",
+   23882.05078125
+  ],
+  [
+   "2026-07-09",
+   23962.80078125
+  ],
+  [
+   "2026-07-10",
+   24206.900390625
+  ],
+  [
+   "2026-07-13",
+   24211.0
+  ],
+  [
+   "2026-07-14",
+   24052.05078125
+  ],
+  [
+   "2026-07-15",
+   24078.5
+  ],
+  [
+   "2026-07-16",
+   24072.75
+  ],
+  [
+   "2026-07-17",
+   24334.30078125
+  ],
+  [
+   "2026-07-20",
+   24238.5
+  ],
+  [
+   "2026-07-21",
+   24187.69921875
+  ],
+  [
+   "2026-07-22",
+   23996.25
+  ],
+  [
+   "2026-07-23",
+   23869.599609375
+  ],
+  [
+   "2026-07-24",
+   23767.44921875
+  ],
+  [
+   "2026-07-27",
+   23995.94921875
+  ],
+  [
+   "2026-07-28",
+   23985.349609375
+  ],
+  [
+   "2026-07-29",
+   24250.19921875
+  ],
+  [
+   "2026-07-30",
+   24317.150390625
+  ],
+  [
+   "2026-07-31",
+   24383.599609375
+  ],
+  [
+   "2026-08-03",
+   24774.30078125
+  ],
+  [
+   "2026-08-04",
+   24614.900390625
+  ],
+  [
+   "2026-08-05",
+   24624.650390625
+  ],
+  [
+   "2026-08-06",
+   24636.0
+  ],
+  [
+   "2026-08-07",
+   24570.650390625
+  ],
+  [
+   "2026-08-10",
+   24583.80078125
+  ],
+  [
+   "2026-08-11",
+   24471.69921875
+  ],
+  [
+   "2026-08-12",
+   24435.94921875
+  ],
+  [
+   "2026-08-13",
+   24395.849609375
+  ],
+  [
+   "2026-08-14",
+   24366.0
+  ],
+  [
+   "2026-08-17",
+   24287.650390625
+  ],
+  [
+   "2026-08-18",
+   24154.900390625
+  ],
+  [
+   "2026-08-19",
+   24078.30078125
+  ],
+  [
+   "2026-08-20",
+   24231.849609375
+  ],
+  [
+   "2026-08-21",
+   24252.0
+  ],
+  [
+   "2026-08-24",
+   24219.05078125
+  ],
+  [
+   "2026-08-25",
+   24334.55078125
+  ],
+  [
+   "2026-08-26",
+   24207.75
+  ],
+  [
+   "2026-08-27",
+   24090.849609375
+  ],
+  [
+   "2026-08-28",
+   24175.650390625
+  ],
+  [
+   "2026-08-31",
+   24080.400390625
+  ],
+  [
+   "2026-09-01",
+   24055.80078125
+  ],
+  [
+   "2026-09-02",
+   23914.44921875
+  ],
+  [
+   "2026-09-03",
+   23873.44921875
+  ],
+  [
+   "2026-09-04",
+   23897.69921875
+  ],
+  [
+   "2026-09-07",
+   23779.150390625
+  ],
+  [
+   "2026-09-08",
+   23635.099609375
+  ],
+  [
+   "2026-09-09",
+   23431.5
+  ],
+  [
+   "2026-09-10",
+   23477.80078125
+  ],
+  [
+   "2026-09-11",
+   23398.099609375
+  ],
+  [
+   "2026-09-15",
+   23118.599609375
+  ],
+  [
+   "2026-09-16",
+   23217.599609375
+  ],
+  [
+   "2026-09-17",
+   23270.599609375
+  ],
+  [
+   "2026-09-18",
+   23346.400390625
+  ],
+  [
+   "2026-09-21",
+   23414.30078125
+  ],
+  [
+   "2026-09-22",
+   23329.0
+  ],
+  [
+   "2026-09-23",
+   23446.80078125
+  ],
+  [
+   "2026-09-24",
+   23063.099609375
+  ],
+  [
+   "2026-09-25",
+   23140.5
+  ],
+  [
+   "2026-09-28",
+   22780.25
+  ],
+  [
+   "2026-09-29",
+   22716.19921875
+  ],
+  [
+   "2026-09-30",
+   22620.44921875
+  ],
+  [
+   "2026-10-01",
+   22421.94921875
+  ],
+  [
+   "2026-10-05",
+   22555.75
+  ],
+  [
+   "2026-10-06",
+   22776.099609375
+  ],
+  [
+   "2026-10-07",
+   22603.05078125
+  ],
+  [
+   "2026-10-08",
+   22231.80078125
+  ],
+  [
+   "2026-10-09",
+   22520.44921875
+  ],
+  [
+   "2026-10-12",
+   22363.349609375
+  ],
+  [
+   "2026-10-13",
+   22721.94921875
+  ],
+  [
+   "2026-10-14",
+   22622.69921875
+  ],
+  [
+   "2026-10-15",
+   22997.349609375
+  ],
+  [
+   "2026-10-16",
+   23146.150390625
+  ],
+  [
+   "2026-10-19",
+   22888.94921875
+  ],
+  [
+   "2026-10-21",
+   22811.349609375
+  ],
+  [
+   "2026-10-22",
+   22687.650390625
+  ],
+  [
+   "2026-10-23",
+   22600.0
+  ],
+  [
+   "2026-10-26",
+   22753.19921875
+  ],
+  [
+   "2026-10-27",
+   22749.75
+  ],
+  [
+   "2026-10-28",
+   22698.849609375
+  ],
+  [
+   "2026-10-29",
+   22936.75
+  ],
+  [
+   "2026-10-30",
+   23053.099609375
+  ],
+  [
+   "2026-11-02",
+   23440.80078125
+  ],
+  [
+   "2026-11-03",
+   23810.849609375
+  ],
+  [
+   "2026-11-04",
+   23960.599609375
+  ],
+  [
+   "2026-11-05",
+   24536.599609375
+  ],
+  [
+   "2026-11-06",
+   25030.349609375
+  ],
+  [
+   "2026-11-09",
+   25044.650390625
+  ],
+  [
+   "2026-11-11",
+   25255.05078125
+  ],
+  [
+   "2026-11-12",
+   25299.349609375
+  ],
+  [
+   "2026-11-13",
+   25144.30078125
+  ],
+  [
+   "2026-11-16",
+   25291.099609375
+  ],
+  [
+   "2026-11-17",
+   25387.400390625
+  ],
+  [
+   "2026-11-18",
+   25227.94921875
+  ],
+  [
+   "2026-11-19",
+   25514.30078125
+  ],
+  [
+   "2026-11-20",
+   25800.599609375
+  ],
+  [
+   "2026-11-23",
+   25349.650390625
+  ],
+  [
+   "2026-11-25",
+   25819.25
+  ],
+  [
+   "2026-11-26",
+   25884.5
+  ],
+  [
+   "2026-11-27",
+   25607.19921875
+  ],
+  [
+   "2026-11-30",
+   26150.55078125
+  ],
+  [
+   "2026-12-01",
+   25893.25
+  ],
+  [
+   "2026-12-02",
+   25670.0
+  ],
+  [
+   "2026-12-03",
+   25648.5
+  ],
+  [
+   "2026-12-04",
+   25698.900390625
+  ],
+  [
+   "2026-12-07",
+   25921.19921875
+  ],
+  [
+   "2026-12-08",
+   25935.349609375
+  ],
+  [
+   "2026-12-09",
+   25963.349609375
+  ],
+  [
+   "2026-12-10",
+   25875.349609375
+  ]
+ ],
+ "evidence": [
+  {
+   "id": "P1",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "State Bank of India (SBIN.NS) closed at INR 1135.60 on 2026-12-10.",
+   "url": "https://finance.yahoo.com/quote/SBIN.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "P2",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "State Bank of India returned 1.76% over the last 1 week (5 trading days).",
+   "url": "https://finance.yahoo.com/quote/SBIN.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "P3",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "Over the last 4 weeks (20 trading days) State Bank of India returned 7.01% versus 2.46% for the NIFTY 50, a difference of 4.55 percentage points.",
+   "url": "https://finance.yahoo.com/quote/SBIN.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "P4",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "State Bank of India returned 12.47% over the last 12 weeks (60 trading days).",
+   "url": "https://finance.yahoo.com/quote/SBIN.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "P5",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "Over the last 52 weeks State Bank of India traded between INR 931.31 and INR 1206.06; the latest close is -5.84% from the 52-week high.",
+   "url": "https://finance.yahoo.com/quote/SBIN.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "P6",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "The annualised volatility of State Bank of India over the last 60 trading days is 23.53%.",
+   "url": "https://finance.yahoo.com/quote/SBIN.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "P7",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "State Bank of India trades at a trailing P/E ratio of 11.66.",
+   "url": "https://finance.yahoo.com/quote/SBIN.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "P8",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "State Bank of India is classified in the Financial Services sector.",
+   "url": "https://finance.yahoo.com/quote/SBIN.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "N1",
+   "kind": "news",
+   "source_name": "Deccan Chronicle",
+   "text": "SBI Is Keen To Fund Singareni's 800 MW Thermal Plant",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRmtCc05NcF9iSzY5VWdZcFZYaEQ4MnBuZzVnU18tNlZjTDZTT29XZXVQQmxFNEF0X29tajl0NXQ2NzNpUW15Qzh4d1hGNFZzWHFVdVBQOFpEV2drOHdIN3NDS0V2dzNQcHVWb29LZnd5Zm02d3V0dEk0eTE5Q05ncUFlY0tNbzJKTnRkRGhlQ25acEU0MHB2amhtZXZ5V18tWmdLeEp4czNXd3JKM2pibXY4YlY1MnE5dEZ3d1hR0gG-AUFVX3lxTE1Ga0JzTk1wX2JLNjlVZ1lwVlhoRDgycG5nNWdTXy02VmNMNlNPb1dldVBCbEU0QXRfb21qOXQ1dDY3M2lRbXlDOHh3WEY0VnNYcVV1UFA4WkRXZ2s4d0g3c0NLRXZ3M1BwdVZvb0tmd3lmbTZ3dXR0STR5MTlDTmdxQWVjS01vMkpOdGREaGVDblpwRTQwcHZqaG1ldnlXXy1aZ0t4SnhzM1d3ckozamJtdjhiVjUycTl0Rnd3WFE?oc=5",
+   "published_at": "2026-12-09T19:35:27Z",
+   "title": "SBI Is Keen To Fund Singareni's 800 MW Thermal Plant"
+  },
+  {
+   "id": "N2",
+   "kind": "news",
+   "source_name": "Business Standard",
+   "text": "Repo hike may weigh on loans for consumption, not biz: SBI Chairman Setty",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUVpHTVBTQ0lEZVdKMWRRTEtZRGg3V1N5V2VIOFdwbTZpRXFGYUVBeEl4aHU3aHh2S2JFRkVQc3pxTkpOWnJ6WEZLRUhJSGNGMldYTDI1ZWwtWlNPa1VVc3NlN3RCMDF0RWg5X1FWNDU0clBNblFjV256Y0lkMWxiWnhCWVZvX21Od0kwYWY3UndqT2oyMEI1Q0ptaXBLai1fX3JtZDJMdmxMWVZsbzdqRVdnbm1fUVI4eXk2dTN2eGlqTzdXbUZZNHhGeWQyclR3dDZfd9IB2gFBVV95cUxPdzZQWWJjVV9uMUpaUW5vQXF1QTYteHV3aFpXSEhQajR3TFEzcGwzSHBITjRadnkzNVF0SnFralVoNkRCMFp4Szh0cFJ4ZmFlbnd6ZzhFc1pYOEZiVW9uTGZZa0JtdmtUa2haeEl3SFVNM3RRamRkWG9DM0RtWnZJbnZxdDNRWFNJbllkU05MYVZfbmQydndYOTlrZHpkeVdpUEI1b3lJMXJxOXNsWEFpbkFscF9LTFpaeUpKY1FRYTE2X3RVcG5CRHZKSVVsc3RmTVJGbkh6U003Zw?oc=5",
+   "published_at": "2026-12-09T17:32:29Z",
+   "title": "Repo hike may weigh on loans for consumption, not biz: SBI Chairman Setty"
+  },
+  {
+   "id": "N3",
+   "kind": "news",
+   "source_name": "Business Standard",
+   "text": "Former SBI chairman Dinesh Khara suggests 10-year cap on bank CEO tenure",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSk5qektELVdMNXVFZGIyenRvbTZReV9ISjNFV3BRMVRSVVBNQTdSUjRjOE81aUtmZnhpTGc5RVBiUmEzeFdmRVRoWHRqVVI4b2xabGlFbTdUVFhaSUtqS28wTTJERHhjTWRVMk43VlUwaWQ2WjNtbnFJQXlFcHA5dlpaOFpIa19jemZHSlhjSklPUWh1ME9VTmhoQnBneUN4M0V6OUV6Q0RCMU5IYVYycm5uLVc1VzdlTnlsaGNMTVd3Q0h4OVlVQm50b3FmeF91N1JSMW05MGprZDDSAeABQVVfeXFMTVdUWmR4UEI2TTV0aU90NmtpSm9mdUlVaWhsRkZscTkxYUdNSlJiTktINHV4bE0ydWppM0xHQ2FpNUtIYUxaRGVBNTFwTnJDb1FaVVJYeGsyVVQ2WDQ3NFpkdzBHeXlNMFgyb2RXbnRndmRvdWwwb2hHblhQWHpBbUl3QnhTMGtiVmhqcEM4alFTa3loMDVmS2NUaWZIUTJzLUdUSkY0V1BCNFJ5WHgxZDRmLXNYX0liT0o3N0xXWXBmNVVTTjNVNUQ3bFB5VGVfTll1VjNRZG5xTTkxc05IQlo?oc=5",
+   "published_at": "2026-12-09T15:58:13Z",
+   "title": "Former SBI chairman Dinesh Khara suggests 10-year cap on bank CEO tenure"
+  },
+  {
+   "id": "N4",
+   "kind": "news",
+   "source_name": "The Times of India",
+   "text": "SBI says open to funding Singareni\u2019s 800 MW power plant in Mancherial",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORHVvdWx1YWdEZGVWeVdVN2Npa1hReVJhQXA0NXl0VjJUU29TZlU0SkxmYUV6dkR5M0RmUUdUMGlnYzFvSGNVc2E3TG90WlVmRTgtbjJidEY3TjJ1VllwdmM3bVp2UlVVVlU3aDhJaG9nbDdoZFEyUDlST2NKcU1GZW5sXzNtc2ZGZXFxQThzdU01MnE2Q0FlZ0VXUkpOQ0dMLUxPWVFScTd3Qm1ZTmxYRXVOOHhsQXJZS0Z5aFp3akhpRFpVdGlQRnVvWjJiMnB3RHQwVmJBbloxSjZPNVHSAeMBQVVfeXFMTXRtTjRObjJ3NFBuQ2FVaDY5TThHclpnT0xUaXdhRDZLaVJkTG9RZkJac3pVaGhXbXIyS0JUMkdpY0oxNEFBUmFxQ0tkcEVlaS1KQVNoSHAtZ1QyOWtBLU4tUlVUaW82YUl1VkszZGZ3X1R3OWtQT3NpN1kxTTB6eG5feXJqd1FYajcwUkk5elVSX2JIdGZEdFA4N3JhUzFiN1A3bW56UFlzMXNDNXNrSzczNjVrWE1zNVZPVUdNYWtKTjJpYnR1UWpURmptRmltTTdwQzliV1kxX1hGNjRIX3YtWTA?oc=5",
+   "published_at": "2026-12-09T14:36:00Z",
+   "title": "SBI says open to funding Singareni\u2019s 800 MW power plant in Mancherial"
+  },
+  {
+   "id": "N5",
+   "kind": "news",
+   "source_name": "ETCFO.com",
+   "text": "NCDRC holds SBI liable for insurance renewal delay, restores compensation to pharma firm",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPYXEtVnNKUm9xSk5hOEtPRVR3clp6NWhVZmN6S056V09jTVlWay1sTlNDWHJQZnRpaHFXZTctUzJXNXFENTVpdUJNYVY3TEwteVlIeWxTWkZlbmlWeGtGMWk5QXJydGs4dkJsNzNzcXZsQ0JIS3B0Y1cyYXdfN2t0T2JQUTRWVWJtS0ZqUEp5ZjF6cDB6YTRYSkJIbEpNZFk5aURxTFphbEI4eUV5cHBZZmZDWWk4NjJBLXdXc0Z0ZDlRNFZ3NUNJcXRYNFZ2ZFVfSG5iM212ZjVFNktJME9vdzAwQUI0Wm00VnBlSnVoV1U1cG1saS1LU3VoWVF4bWPSAYQCQVVfeXFMTncydlphQVZQeldGTVBJdm05a3FENjZ6SFA0ay1wZnZfQ09HZ2NTWHczejhVT1NvWl9oNFkxUjNPbW0wNXFMRFdTQnJEUTRUZ0szYkNnSk1VczhhY21jY3V6S3dZc21acmp0SzdHZlBMb3NLM0NJdVN2ZWN5UEZDckRLcWFhSWdLc1FHV2JhOXNlTEZmWGk5RzVQa2d3ZG1WRXA2bGhWSE1IUll4YnpwUmYtd05JbTFnOENVeTFVeGdWRk8tUDJHUFlScHdOVFpkM2dsRllCZjZrYUw4dDlkbGFDN3YwNXptU3lHTWpvV0hKNWxfOC1hTVZrRnlLajZ4VTlQQTU?oc=5",
+   "published_at": "2026-12-09T13:13:01Z",
+   "title": "NCDRC holds SBI liable for insurance renewal delay, restores compensation to pharma firm"
+  },
+  {
+   "id": "N6",
+   "kind": "news",
+   "source_name": "The Statesman",
+   "text": "CBI arrests SBI deputy manager in Guwahati over alleged corruption case",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPU1ZOc2cwMHJDZU0tQm9McGEtNkgxXzNQZnRPbWtXVmdTM015V2FGSVJRaW9WYnN4NHZtMFh1dVZkZ2dvSkFPMWRCa053amRGdWZaVlhUdW9iazBEaC1VZW9SLU82STJ5OWUzaDlTOGtFN3VQa29Hc3diVXN0cDRfSUlhWE5vLXdCM3VrNE9rODF4SjZqSFYxN2ZmamxQWHF0SXh0THdmVUVnWVdNcVlaOWFaTEpyeHAzRlhvWEFOONIBxAFBVV95cUxPamNyYWNMYktEV2JnTzVfdS05eUFhZlZPTUpFTkZBUXFnNXAtc3JTcEYzMWJyUm1jTkpJTXdzM2NtVlo3Z1hzczNlNEpKSGhQem1iU2dxaHFVNVB3WlhhWm5ycmMyUVVSMk12UWFZbmdZVFNCVnNPZVVHQ2R6alJBRzNTbGpVeFFzcG5FV1JRUkhzX25aempVMXc0a3dGR0pxX2FTc0VrNXZZd1dQekVFcUV4WHRpRHlTRXFFQ0tQMW9PXzRs?oc=5",
+   "published_at": "2026-12-09T12:33:00Z",
+   "title": "CBI arrests SBI deputy manager in Guwahati over alleged corruption case"
+  },
+  {
+   "id": "N7",
+   "kind": "news",
+   "source_name": "TradingView",
+   "text": "SBI to set up Innovation & Advanced Capability Centre in Hyderabad",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSDlwRTlmSXROaFg1YUVmWDZJclVFYzVEN0dUVlU3SFBWU2NuQlE3dzIwSVNrNGhWOHlPTEhtdG9tSW5Na05qakFud0lYRElsNjB3b3QzbkFzbV9COE15V1JuYWpoWHBqcGJxOXlFdW1WYWxUOGk1T2trNXU0bmtTX3BfTU1kZ3VHOW9uX1FPMy1PcUVCWm5xcWRSTWZyeUFXdExSbjVjX19tR01TRWxxZGE1eExSSGt2SFRQQ05B?oc=5",
+   "published_at": "2026-12-09T10:21:28Z",
+   "title": "SBI to set up Innovation & Advanced Capability Centre in Hyderabad"
+  },
+  {
+   "id": "N8",
+   "kind": "news",
+   "source_name": "BusinessLine",
+   "text": "Title: SBI sets up Innovation & Advanced Capability Centre in Hyderabad",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYmV0aXRseEEtdzh5dTIwMWVTUE54R01wSGRVVWU0UWtfaTRKam1ZTzZQQVpKTmdJaU92Rm81VGVtWElxa0lhanM0d2RMbUdlWkNXUm9mNjZwX1p0c3phQURHRXVRTkx6NzhRZ2dQYWU4Mi1wS2lQa3BWSzR3dlJza2dZLTVRLTlLdUV2MUVlOVZZWlBnSkwtRDE5enlIVzF2SzJoWjJQbWFybFZfVGdHc2VIVG5ldFRTdU9jTmhVZy1UWGtJRHd1WjZ2RHhwRHZmMlRkcXJ30gHcAUFVX3lxTE9NbG9YZlhjbFA0ZFFab0ZpOUdrR0VuWF9TMnJHN2h0VkhYTzg5UkF3OVVGOENkNnY5ZHEwLVI1SjYxX1dyN0RFdVpBajE2YUxKR0k0MTQtVDZsWjlIR3h6WUVaMklBWmVTUnVpa1dPRXZQY0pFYVIwV1RxMDBqd3RWY0F5X0ZCcXNqUDJHR1g5TTlvanZOV092Y0lleGxxS016SGo4c2JrQkhhMXhSSERNX2tEUFBGR25sdUZ4U2JiSlZ2ck9BOVBwbGd0WEY0VlZtN2Q5cmtNRXYzNTk?oc=5",
+   "published_at": "2026-12-09T10:06:23Z",
+   "title": "Title: SBI sets up Innovation & Advanced Capability Centre in Hyderabad"
+  },
+  {
+   "id": "N9",
+   "kind": "news",
+   "source_name": "NDTV",
+   "text": "Guwahati SBI Deputy Manager Arrested By CBI In Alleged Corruption Case",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMklyWWh5TE5uSmxvemh5TWsydkl4TkthRjBpX0ZmNnp4ZXRzQXA0NGFBX2VVc2NyV1E2RGU5NUlBVnBaZ0pqMkhFMXFPUnVTNmhhVE51YnowTUJCLUUtQ25sMWxvTEdCTkI3V09DN3ZZZEV3NkJBZGN3Zlh0dm1xNDFGak1DV2ZMSzNQUHhQMGRoN1lIU0h6Z0JHR18zb1VyTXNBc2IwTUg4VXN1Zkpjck9CNEdNVS1JVDdLM014Qkg5OWV0T1ZBanlB0gHSAUFVX3lxTE90ZzlyVkZIYnltb2FMbXFMemVILUlyd3lIeTNOZkxfX3k4b2lVbHhVcXpPUWlpQzdJUnpNc19zeTFZNTJDM1NSYUxPWmxOU0FGTWtZTWFSdU9rUWhvV1oyRHlRQlhueE5xQWpmLTZqTHpsWERlcFI2eUN0X005aWIzUGNwWDBTbjVYQ2lBeS03U3JFVnlPMlRfbGZZdEU2MXdWQ2gydmxwb280WmxQcUhmTm1ZMzlRSzNjc01vTzFlaS1qWUxXUEp6VjZKdzJNbWpwdw?oc=5",
+   "published_at": "2026-12-09T08:03:59Z",
+   "title": "Guwahati SBI Deputy Manager Arrested By CBI In Alleged Corruption Case"
+  },
+  {
+   "id": "N10",
+   "kind": "news",
+   "source_name": "G Plus News",
+   "text": "CBI Arrests SBI Deputy Manager in Guwahati in Corruption Case",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQREh1ektwZU5uQnFRYzFfUkRvNE5TS01ETElwcGlLNFo0NlNlZDQ1T3AzNmRZSTExV1lhMjZYUzBhckpMMVQ0dmlaSlptTno1Qkt2Nks0QnRsbENpdl9EOHdEb29CU3gtRFpQSVpWd1JNZnV1V3lJOEo5NnNKWkxSNWlhNTNsNUFBcldKa1VFZUFYaUgt?oc=5",
+   "published_at": "2026-12-09T07:59:30Z",
+   "title": "CBI Arrests SBI Deputy Manager in Guwahati in Corruption Case"
+  },
+  {
+   "id": "N11",
+   "kind": "news",
+   "source_name": "Energetica India Magazine",
+   "text": "Godawari New Energy Secures INR 2,175 Cr Credit Facility from SBI for 20 GWh BESS Plant",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONG1iT3U2YUFXWHJheXQ4OERBVkN5X1hFbGp1MlRNN2pROWtYajI0LWtMY3VxVlRGajBOUWpIUUQ5NTNjTGhmRDJkd2dhNmgwSlI0Nk1nd3NRTDFlS0o2UXA0cGVfdXNFZXgwYWI5cTV5SllLX0EzXzZQNXFqWUJkYU9BQ1hVZlp6dkc1OFB6S2syNkQ4RGk4cC12RWtCNUo5bG5Ga0I0ZUlUcXNSSXBNYnRzOWpPR1ZxcVlkQ2lVZmdUZw?oc=5",
+   "published_at": "2026-12-09T05:49:12Z",
+   "title": "Godawari New Energy Secures INR 2,175 Cr Credit Facility from SBI for 20 GWh BESS Plant"
+  },
+  {
+   "id": "N12",
+   "kind": "news",
+   "source_name": "SSBCrack",
+   "text": "CBI Arrests SBI Deputy Manager in Guwahati Corruption Case",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMXNBeU1oRkVOTjNEa3JLRUVZcEk3dl9XUFpuc2d0bnJZYjV4YmsxWG1tR2k2ZVRvR2pBdGZfTXN4U1I5SGYyOHYtcmxtZHRxVlJPdXRVREpNWjBVZTZOT3E4RlNfM3ZjY2R4c0p5SzNEQ3J5Z1pSQWJZM3lVVmhycHZ3MGZ1VmllSEtfQjdGT2JKLThJVmswMTNza2g?oc=5",
+   "published_at": "2026-12-09T04:41:21Z",
+   "title": "CBI Arrests SBI Deputy Manager in Guwahati Corruption Case"
+  },
+  {
+   "id": "N13",
+   "kind": "news",
+   "source_name": "India Today NE",
+   "text": "CBI arrests SBI deputy manager in Guwahati corruption case, court remands him to 4 day custody",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTFBoc29QOHFmUEVIOFc4T1ktanNTOEwteklCY1VhUXVlZHFrWG9EUmlQTTExSzcxY1JEaXN3cHJiQ1FCcEw1Q1h2bGVUVzdocW5aVHdBXy1ETVhDV09RTGs4UmRFXzRkdzN3ZGE4UENHSjByU3NtTkV3VHNiZm5PZHVBcVJlY1hfTFZCZXp1VHFsWUVoS0Q1WjE5UzRCUTRnRVVjeW1XVDlqcUUzOFRWNTJ3U2x4TzNFbm53NWFKRU9nc3JveU5IMk0xa3JiSTFuU0F6NVcwMHQ5Q2dYWk9RNTBGWFVjWHlpRnhjWtIB7AFBVV95cUxQTFBoc29QOHFmUEVIOFc4T1ktanNTOEwteklCY1VhUXVlZHFrWG9EUmlQTTExSzcxY1JEaXN3cHJiQ1FCcEw1Q1h2bGVUVzdocW5aVHdBXy1ETVhDV09RTGs4UmRFXzRkdzN3ZGE4UENHSjByU3NtTkV3VHNiZm5PZHVBcVJlY1hfTFZCZXp1VHFsWUVoS0Q1WjE5UzRCUTRnRVVjeW1XVDlqcUUzOFRWNTJ3U2x4TzNFbm53NWFKRU9nc3JveU5IMk0xa3JiSTFuU0F6NVcwMHQ5Q2dYWk9RNTBGWFVjWHlpRnhjWg?oc=5",
+   "published_at": "2026-12-09T02:30:01Z",
+   "title": "CBI arrests SBI deputy manager in Guwahati corruption case, court remands him to 4 day custody"
+  },
+  {
+   "id": "N14",
+   "kind": "news",
+   "source_name": "Livemint",
+   "text": "Bank holiday today, 9 December Wed: SBI, HDFC, ICICI Bank branches closed in this state \u2013 Know why and when they reopen",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOSjZ0Z01ZTlUyNEpsMjd3RGZZYzN4d0tOM0QxOVNvcUV4WC05UXlBRjJwb3MtV0NBTk9hTHRsN3RYZzgwMG1GcGdOd21xWkJnS0ZMLUtlZ09SMndWQ1dPMEJFTnFJMWZXWTZ0OXRiRUp0LXFVdGlickg5eE1iYVFRbXJ2elh5Zm9VVTdPYUV6NHFBUVl0cVowQzVZbW81V042RXBBTmxDM2lwMDhRLVVYLUk5VHk4S1Ftc3B0SU90Tm9Kay1RNEk1WTU2TmhwOEhlT2tZa0NaTHl6TURNWjZmREVyU18xY3BBNFl4QzlzU1cxQVVPZ0dobzZ5M2JUQzMtSlAwOG1IUldwZ1JxY2fSAZMCQVVfeXFMUGdJcWMzOW5NNkR1MnZ2cGZ5cUFxaDJkOVdyWkowS2VnZTNnbG5takZwb0xscE5aM29sOTNTSHZUZ1dxbkJKcHlVSDVpMzUtSFdseXRwUmNFTkx5aTRVT0IydGR1S3lLdFFWRi1tVDlPb3BRVkk5dHJxNVEwSjViaFdUVWR0NzFfZnVtSlB4dWktNFlWaGVZT3BwWnJNOXRCczBMVURkX2pfLXJyRDFZWXQyeDdQYkdFZjg2RHdEc2dWVUZQa09WZzdWME5Ec3Q0LUFYM1FjT0hXR0QxR3B4cHk1dTJuN3ZFQjdoaU54YUFIamoyLVNxdVJKOVdyOG9LY2V2Z1FQNW1QOXN6aTV1SFlXY2s?oc=5",
+   "published_at": "2026-12-09T01:42:38Z",
+   "title": "Bank holiday today, 9 December Wed: SBI, HDFC, ICICI Bank branches closed in this state \u2013 Know why and when they reopen"
+  },
+  {
+   "id": "N15",
+   "kind": "news",
+   "source_name": "bfsi.economictimes.indiatimes.com",
+   "text": "SBI sees scope to raise personal loan penetration among 20 million salary-account customers",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONnQ3cTlpM3hjQndDMVdtY0Ftdk9NcmRNTzJQN3RSMVBLQzc4cXl2NkhSOHRzZ2ZOOERlSW5lOWNja1M2SkNyX2JZUmVDNmxFeVBjeldZTE1tYmNLdlRSX0txcjgtaUZNaE5pVU9kS2M1Z1JDcjdzZWtDM1RYUU1fVnlMYTFCMURNdWdRejdSYXVwdjBMMVdSbHhWYWkyWGZWM29LazhIS2wzRzBRRnM0OTYwMVZOWURqNUFCcy0xVUhDeEs0SWRsR216aFpGUWt6eUYyMHdyWEx6SExYRnNaaENXekVNUDTSAewBQVVfeXFMTWFWbFRxS1VhUkl2TGwxak42WFkzaHBUajdvaHRrZThuNEF0UHhwOEJFNTJHWWYwMXIzT2E0YUpPTnpEaGplQkdnUnBUYlI3LXBpa0FLMVB3eDZ4YzhOTS0tY0RfMURWelRaU0dXaHVzSW5zUlJGTTcwdlctTXA5b0NVTFdZcFNnVGdCZ0tBZ1Jyc1dWUTZZR1d4Q0FMNG5oamdvaWVWZUxQRzNwcXR4N3NBT0xNa2h3VEFVQy1jWTcwN2JPcWp2cW9WS3ByWVFXMFpFeVYyWEM2V3hRdDVLTUZSUXdaVG8wSGZ1Wmg?oc=5",
+   "published_at": "2026-12-09T01:11:36Z",
+   "title": "SBI sees scope to raise personal loan penetration among 20 million salary-account customers"
+  }
+ ],
+ "facts": [
+  {
+   "id": "P1",
+   "evidence_id": "P1",
+   "statement": "State Bank of India (SBIN.NS) closed at INR 1135.60 on 2026-12-10.",
+   "quote": "State Bank of India (SBIN.NS) closed at INR 1135.60 on 2026-12-10.",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "P2",
+   "evidence_id": "P2",
+   "statement": "State Bank of India returned 1.76% over the last 1 week (5 trading days).",
+   "quote": "State Bank of India returned 1.76% over the last 1 week (5 trading days).",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "P3",
+   "evidence_id": "P3",
+   "statement": "Over the last 4 weeks (20 trading days) State Bank of India returned 7.01% versus 2.46% for the NIFTY 50, a difference of 4.55 percentage points.",
+   "quote": "Over the last 4 weeks (20 trading days) State Bank of India returned 7.01% versus 2.46% for the NIFTY 50, a difference of 4.55 percentage points.",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "P4",
+   "evidence_id": "P4",
+   "statement": "State Bank of India returned 12.47% over the last 12 weeks (60 trading days).",
+   "quote": "State Bank of India returned 12.47% over the last 12 weeks (60 trading days).",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "P5",
+   "evidence_id": "P5",
+   "statement": "Over the last 52 weeks State Bank of India traded between INR 931.31 and INR 1206.06; the latest close is -5.84% from the 52-week high.",
+   "quote": "Over the last 52 weeks State Bank of India traded between INR 931.31 and INR 1206.06; the latest close is -5.84% from the 52-week high.",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "P6",
+   "evidence_id": "P6",
+   "statement": "The annualised volatility of State Bank of India over the last 60 trading days is 23.53%.",
+   "quote": "The annualised volatility of State Bank of India over the last 60 trading days is 23.53%.",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "P7",
+   "evidence_id": "P7",
+   "statement": "State Bank of India trades at a trailing P/E ratio of 11.66.",
+   "quote": "State Bank of India trades at a trailing P/E ratio of 11.66.",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "P8",
+   "evidence_id": "P8",
+   "statement": "State Bank of India is classified in the Financial Services sector.",
+   "quote": "State Bank of India is classified in the Financial Services sector.",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "F1",
+   "evidence_id": "N1",
+   "statement": "State Bank of India is interested in providing financing for an 800 MW thermal power plant project for Singareni.",
+   "quote": "SBI Is Keen To Fund Singareni's 800 MW Thermal Plant",
+   "sentiment": "positive"
+  },
+  {
+   "id": "F2",
+   "evidence_id": "N2",
+   "statement": "The Chairman of SBI, Setty, indicated that increases in the repo rate are more likely to impact consumer loans than business loans.",
+   "quote": "Repo hike may weigh on loans for consumption, not biz: SBI Chairman Setty",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "F3",
+   "evidence_id": "N7",
+   "statement": "State Bank of India is establishing an Innovation and Advanced Capability Centre located in Hyderabad.",
+   "quote": "SBI to set up Innovation & Advanced Capability Centre in Hyderabad",
+   "sentiment": "positive"
+  },
+  {
+   "id": "F4",
+   "evidence_id": "N11",
+   "statement": "Godawari New Energy has obtained a credit facility of INR 2,175 crore from State Bank of India for a BESS plant.",
+   "quote": "Godawari New Energy Secures INR 2,175 Cr Credit Facility from SBI for 20 GWh BESS Plant",
+   "sentiment": "positive"
+  },
+  {
+   "id": "F5",
+   "evidence_id": "N15",
+   "statement": "State Bank of India identifies an opportunity to increase the adoption of personal loans among its 20 million salary-account holders.",
+   "quote": "SBI sees scope to raise personal loan penetration among 20 million salary-account customers",
+   "sentiment": "positive"
+  }
+ ],
+ "claims": [
+  {
+   "text": "State Bank of India has outperformed the NIFTY 50 index by 4.55 percentage points over the past four weeks.",
+   "fact_ids": [
+    "P3"
+   ],
+   "stance": "positive",
+   "rejection_reason": null
+  },
+  {
+   "text": "The stock currently trades at a trailing price-to-earnings ratio of 11.66.",
+   "fact_ids": [
+    "P7"
+   ],
+   "stance": "neutral",
+   "rejection_reason": null
+  },
+  {
+   "text": "The company's share price has experienced an annualised volatility of 23.53% over the last 60 trading days.",
+   "fact_ids": [
+    "P6"
+   ],
+   "stance": "negative",
+   "rejection_reason": null
+  },
+  {
+   "text": "The bank is expanding its business reach by financing large-scale energy projects, including a thermal power plant and a battery energy storage system.",
+   "fact_ids": [
+    "F1",
+    "F4"
+   ],
+   "stance": "positive",
+   "rejection_reason": null
+  },
+  {
+   "text": "SBI aims to grow its retail business by increasing the adoption of personal loans among its 20 million salary-account holders.",
+   "fact_ids": [
+    "F5"
+   ],
+   "stance": "positive",
+   "rejection_reason": null
+  },
+  {
+   "text": "The bank is investing in technology by establishing a new Innovation and Advanced Capability Centre in Hyderabad.",
+   "fact_ids": [
+    "F3"
+   ],
+   "stance": "positive",
+   "rejection_reason": null
+  },
+  {
+   "text": "Management has noted that potential increases in the repo rate are expected to have a greater impact on consumer loans than on business loans.",
+   "fact_ids": [
+    "F2"
+   ],
+   "stance": "negative",
+   "rejection_reason": null
+  }
+ ],
+ "rejected_claims": [],
+ "rejected_facts": [],
+ "suspicious_ids": [],
+ "warnings": [],
+ "generated_at": "2026-12-10 04:56 UTC",
+ "model": "gemini-3.1-flash-lite",
+ "anchor": {
+  "p": 0.5,
+  "model": "naive",
+  "signals": {
+   "exc_20": 0.045547959259433224,
+   "exc_60": 0.022570642719217604,
+   "vol_20": 0.25754094900698976,
+   "dist_high": -0.05842217988999854
+  },
+  "base_rate": 0.5333333333333333
+ },
+ "debate": {
+  "openings": {
+   "bull": [
+    {
+     "text": "State Bank of India has demonstrated strong recent momentum, outperforming the NIFTY 50 by 4.55 percentage points over the last 20 trading days.",
+     "fact_ids": [
+      "P3"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "The bank is actively expanding its business through new financing deals, including an 800 MW thermal power plant project and a significant credit facility for a BESS plant.",
+     "fact_ids": [
+      "F1",
+      "F4"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "Management is targeting growth by increasing personal loan adoption among 20 million salary-account holders, while maintaining a reasonable trailing P/E ratio of 11.66.",
+     "fact_ids": [
+      "P7",
+      "F5"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    }
+   ],
+   "bear": [
+    {
+     "text": "State Bank of India recently outperformed the NIFTY 50 by 4.55 percentage points over the last 4 weeks. Historically, such strong short-term runs often lead to profit-taking and mean reversion.",
+     "fact_ids": [
+      "P3"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "The stock is currently trading only 5.84% below its 52-week high. This proximity to peak levels may limit further upside potential in the coming month compared to broader market indices.",
+     "fact_ids": [
+      "P5"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    }
+   ],
+   "skeptic": [
+    {
+     "text": "Past performance is not a reliable indicator of future results. While the stock outperformed the NIFTY 50 by 4.55 percentage points recently, this historical data does not guarantee similar performance over the next 20 days.",
+     "fact_ids": [
+      "P3"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "News reports regarding potential credit facilities and innovation centers are speculative. These announcements reflect long-term corporate strategy and do not provide evidence of immediate price movement over the next four weeks.",
+     "fact_ids": [
+      "F1",
+      "F3",
+      "F4"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "The bank's trailing P/E ratio of 11.66 and 23.53% volatility are static metrics. Such figures describe past conditions and offer no insight into how the stock will behave relative to the market shortly.",
+     "fact_ids": [
+      "P6",
+      "P7"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    }
+   ]
+  },
+  "rebuttals": {
+   "bull": [
+    {
+     "text": "While some fear mean reversion, the bank's active pursuit of new revenue streams like the 800 MW power project and BESS credit facility provides tangible growth catalysts that support continued momentum.",
+     "fact_ids": [
+      "F1",
+      "F4"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "The 5.84% gap to the 52-week high leaves room for growth, especially as the bank leverages its 20 million salary-account holders to drive personal loan adoption and improve earnings.",
+     "fact_ids": [
+      "P5",
+      "F5"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    }
+   ],
+   "bear": [
+    {
+     "text": "Management's focus on long-term projects like an Innovation Centre or power plants does not translate into immediate earnings, and high volatility of 23.53% increases risk for short-term investors.",
+     "fact_ids": [
+      "F1",
+      "F3",
+      "P6"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "The potential impact of repo rate changes on consumer loans highlights a fundamental risk that could dampen performance, regardless of the bank's current loan adoption goals.",
+     "fact_ids": [
+      "F2",
+      "F5"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    }
+   ],
+   "skeptic": [
+    {
+     "text": "Bullish claims about loan adoption and bearish concerns regarding repo rates are both speculative. These qualitative news items do not offer a measurable timeline for actual price impact.",
+     "fact_ids": [
+      "F2",
+      "F5"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "Using the 52-week high or recent 4.55 percentage point outperformance as a guide is flawed. These are historical snapshots that ignore the random nature of market movements over 20 days.",
+     "fact_ids": [
+      "P3",
+      "P5"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    }
+   ]
+  },
+  "judges": [
+   {
+    "key_points": [
+     {
+      "text": "The stock recently outperformed the broader market by a significant margin, which creates a risk of profit-taking and mean reversion over the short term.",
+      "fact_ids": [
+       "P3"
+      ],
+      "stance": "neutral",
+      "rejection_reason": null
+     },
+     {
+      "text": "Strategic announcements regarding new credit facilities and loan growth initiatives represent long-term development plans rather than immediate catalysts for price performance over the coming month.",
+      "fact_ids": [
+       "F1",
+       "F4",
+       "F5"
+      ],
+      "stance": "neutral",
+      "rejection_reason": null
+     },
+     {
+      "text": "High historical volatility and proximity to yearly peak prices suggest that current market sentiment may already be fully reflected in the stock price.",
+      "fact_ids": [
+       "P5",
+       "P6"
+      ],
+      "stance": "neutral",
+      "rejection_reason": null
+     }
+    ],
+    "adjustment_pp": 0.0,
+    "verdict": "The stock is currently driven by long-term strategic goals that are unlikely to produce measurable impacts on its relative performance against the broader market within the next few weeks.",
+    "what_would_change": [
+     "Significant shifts in central bank interest rate policies",
+     "Major changes in quarterly earnings guidance",
+     "Large-scale institutional fund flows into the financial sector"
+    ]
+   },
+   {
+    "key_points": [
+     {
+      "text": "The stock recently outperformed the index by 4.55 percentage points, though historical short-term trends do not guarantee a continuation of this performance over the next 20 trading days.",
+      "fact_ids": [
+       "P3"
+      ],
+      "stance": "neutral",
+      "rejection_reason": null
+     },
+     {
+      "text": "The bank is pursuing long-term growth through new project financing and personal loan initiatives, but these strategic efforts may not immediately impact share price volatility or short-term market performance.",
+      "fact_ids": [
+       "F1",
+       "F4",
+       "F5",
+       "P6"
+      ],
+      "stance": "neutral",
+      "rejection_reason": null
+     },
+     {
+      "text": "Proximity to the yearly peak and potential risks from interest rate changes on consumer loans create uncertainty regarding the stock's ability to maintain its recent momentum against the broader market.",
+      "fact_ids": [
+       "P5",
+       "F2"
+      ],
+      "stance": "neutral",
+      "rejection_reason": null
+     }
+    ],
+    "adjustment_pp": 0.0,
+    "verdict": "The evidence does not provide a clear indication that the bank will consistently outperform the broader market in the near term.",
+    "what_would_change": [
+     "Significant shifts in interest rate policies affecting consumer loan demand",
+     "Unexpected quarterly earnings reports that deviate from current market expectations",
+     "Major changes in the macroeconomic environment impacting the financial services sector"
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "text": "With an annualised volatility of 23.53% over the last 60 trading days, the stock's high price swings could lead to underperformance if market sentiment shifts negatively over the next 20 trading days.",
+    "fact_ids": [
+     "P6"
+    ],
+    "stance": "neutral",
+    "rejection_reason": "number_not_in_source"
+   }
+  ],
+  "warnings": []
+ },
+ "forecast": {
+  "anchor": 0.5,
+  "median_judge_pp": 0.0,
+  "adjustment_pp": 0.0,
+  "final": 0.5,
+  "spread_pp": 0.0,
+  "judge_adjustments_pp": [
+   0.0,
+   0.0
+  ]
+ }
+}

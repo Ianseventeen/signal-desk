@@ -1,0 +1,2824 @@
+{
+ "version": 1,
+ "saved_at": "2026-12-10T04:54:09+00:00",
+ "ticker": "HDFCBANK.NS",
+ "metrics": {
+  "last_close": 863.2999877929688,
+  "ret_1w": 0.15081064883628592,
+  "ret_4w": 7.0295082969526135,
+  "ret_12w": 24.43067209314784,
+  "index_ret_4w": 2.4581175207372574,
+  "excess_4w": 4.571390776215356,
+  "high_52w": 986.9759521484375,
+  "low_52w": 680.2000122070312,
+  "pct_from_high": -12.530798150274315,
+  "vol_annual": 25.30068744476071,
+  "as_of": "2026-12-10"
+ },
+ "history": [
+  [
+   "2025-11-21",
+   981.8114013671875
+  ],
+  [
+   "2025-11-24",
+   982.8934936523438
+  ],
+  [
+   "2025-11-25",
+   973.6956176757812
+  ],
+  [
+   "2025-11-26",
+   987.5662231445312
+  ],
+  [
+   "2025-11-27",
+   993.0750732421875
+  ],
+  [
+   "2025-11-28",
+   991.2059936523438
+  ],
+  [
+   "2025-12-01",
+   985.7954711914062
+  ],
+  [
+   "2025-12-02",
+   973.6956176757812
+  ],
+  [
+   "2025-12-03",
+   984.2214965820312
+  ],
+  [
+   "2025-12-04",
+   980.9752197265625
+  ],
+  [
+   "2025-12-05",
+   986.9759521484375
+  ],
+  [
+   "2025-12-08",
+   986.7791748046875
+  ],
+  [
+   "2025-12-09",
+   980.8768310546875
+  ],
+  [
+   "2025-12-10",
+   973.6956176757812
+  ],
+  [
+   "2025-12-11",
+   984.0247802734375
+  ],
+  [
+   "2025-12-12",
+   985.2052612304688
+  ],
+  [
+   "2025-12-15",
+   979.89306640625
+  ],
+  [
+   "2025-12-16",
+   978.1223754882812
+  ],
+  [
+   "2025-12-17",
+   967.989990234375
+  ],
+  [
+   "2025-12-18",
+   963.7599487304688
+  ],
+  [
+   "2025-12-19",
+   969.465576171875
+  ],
+  [
+   "2025-12-22",
+   971.6298217773438
+  ],
+  [
+   "2025-12-23",
+   980.3849487304688
+  ],
+  [
+   "2025-12-24",
+   980.9752197265625
+  ],
+  [
+   "2025-12-26",
+   975.9581909179688
+  ],
+  [
+   "2025-12-29",
+   975.564697265625
+  ],
+  [
+   "2025-12-30",
+   974.7777709960938
+  ],
+  [
+   "2025-12-31",
+   975.0728759765625
+  ],
+  [
+   "2026-01-01",
+   975.023681640625
+  ],
+  [
+   "2026-01-02",
+   985.3035888671875
+  ],
+  [
+   "2026-01-05",
+   961.5957641601562
+  ],
+  [
+   "2026-01-06",
+   946.544677734375
+  ],
+  [
+   "2026-01-07",
+   933.608642578125
+  ],
+  [
+   "2026-01-08",
+   931.296875
+  ],
+  [
+   "2026-01-09",
+   923.72216796875
+  ],
+  [
+   "2026-01-12",
+   921.7055053710938
+  ],
+  [
+   "2026-01-13",
+   922.0989990234375
+  ],
+  [
+   "2026-01-14",
+   910.3926391601562
+  ],
+  [
+   "2026-01-15",
+   910.3926391601562
+  ],
+  [
+   "2026-01-16",
+   915.95068359375
+  ],
+  [
+   "2026-01-19",
+   912.8027954101562
+  ],
+  [
+   "2026-01-20",
+   916.049072265625
+  ],
+  [
+   "2026-01-21",
+   905.3755493164062
+  ],
+  [
+   "2026-01-22",
+   903.75244140625
+  ],
+  [
+   "2026-01-23",
+   901.1947021484375
+  ],
+  [
+   "2026-01-27",
+   911.3272094726562
+  ],
+  [
+   "2026-01-28",
+   917.524658203125
+  ],
+  [
+   "2026-01-29",
+   920.2791137695312
+  ],
+  [
+   "2026-01-30",
+   914.1307983398438
+  ],
+  [
+   "2026-02-02",
+   912.9994506835938
+  ],
+  [
+   "2026-02-03",
+   933.2643432617188
+  ],
+  [
+   "2026-02-04",
+   937.5927124023438
+  ],
+  [
+   "2026-02-05",
+   934.248046875
+  ],
+  [
+   "2026-02-06",
+   925.7879638671875
+  ],
+  [
+   "2026-02-09",
+   922.0006103515625
+  ],
+  [
+   "2026-02-10",
+   917.2295532226562
+  ],
+  [
+   "2026-02-11",
+   912.0157470703125
+  ],
+  [
+   "2026-02-12",
+   905.6215209960938
+  ],
+  [
+   "2026-02-13",
+   889.1932373046875
+  ],
+  [
+   "2026-02-16",
+   910.7368774414062
+  ],
+  [
+   "2026-02-17",
+   910.6385498046875
+  ],
+  [
+   "2026-02-18",
+   909.6548461914062
+  ],
+  [
+   "2026-02-19",
+   900.702880859375
+  ],
+  [
+   "2026-02-20",
+   897.0138549804688
+  ],
+  [
+   "2026-02-23",
+   908.5726928710938
+  ],
+  [
+   "2026-02-24",
+   895.6858520507812
+  ],
+  [
+   "2026-02-25",
+   892.8330078125
+  ],
+  [
+   "2026-02-26",
+   883.9794311523438
+  ],
+  [
+   "2026-02-27",
+   873.3060302734375
+  ],
+  [
+   "2026-03-02",
+   865.0918579101562
+  ],
+  [
+   "2026-03-04",
+   854.5167846679688
+  ],
+  [
+   "2026-03-05",
+   863.4686889648438
+  ],
+  [
+   "2026-03-06",
+   843.10546875
+  ],
+  [
+   "2026-03-09",
+   827.0215454101562
+  ],
+  [
+   "2026-03-10",
+   835.629150390625
+  ],
+  [
+   "2026-03-11",
+   820.38134765625
+  ],
+  [
+   "2026-03-12",
+   819.2008666992188
+  ],
+  [
+   "2026-03-13",
+   803.7071533203125
+  ],
+  [
+   "2026-03-16",
+   826.9231567382812
+  ],
+  [
+   "2026-03-17",
+   831.5958251953125
+  ],
+  [
+   "2026-03-18",
+   829.333251953125
+  ],
+  [
+   "2026-03-19",
+   785.2130126953125
+  ],
+  [
+   "2026-03-20",
+   767.7518310546875
+  ],
+  [
+   "2026-03-23",
+   732.04248046875
+  ],
+  [
+   "2026-03-24",
+   752.454833984375
+  ],
+  [
+   "2026-03-25",
+   769.5717163085938
+  ],
+  [
+   "2026-03-27",
+   743.8963623046875
+  ],
+  [
+   "2026-03-30",
+   719.6473999023438
+  ],
+  [
+   "2026-04-01",
+   730.17333984375
+  ],
+  [
+   "2026-04-02",
+   738.6826171875
+  ],
+  [
+   "2026-04-06",
+   758.45556640625
+  ],
+  [
+   "2026-04-07",
+   759.4392700195312
+  ],
+  [
+   "2026-04-08",
+   802.82177734375
+  ],
+  [
+   "2026-04-09",
+   784.72119140625
+  ],
+  [
+   "2026-04-10",
+   797.1161499023438
+  ],
+  [
+   "2026-04-13",
+   781.7699584960938
+  ],
+  [
+   "2026-04-15",
+   796.72265625
+  ],
+  [
+   "2026-04-16",
+   782.5077514648438
+  ],
+  [
+   "2026-04-17",
+   786.8853759765625
+  ],
+  [
+   "2026-04-20",
+   782.5077514648438
+  ],
+  [
+   "2026-04-21",
+   798.5425415039062
+  ],
+  [
+   "2026-04-22",
+   786.8853759765625
+  ],
+  [
+   "2026-04-23",
+   771.5883178710938
+  ],
+  [
+   "2026-04-24",
+   772.0802001953125
+  ],
+  [
+   "2026-04-27",
+   776.9496459960938
+  ],
+  [
+   "2026-04-28",
+   769.817626953125
+  ],
+  [
+   "2026-04-29",
+   766.3253784179688
+  ],
+  [
+   "2026-04-30",
+   759.1441650390625
+  ],
+  [
+   "2026-05-04",
+   766.7189331054688
+  ],
+  [
+   "2026-05-05",
+   759.734375
+  ],
+  [
+   "2026-05-06",
+   783.58984375
+  ],
+  [
+   "2026-05-07",
+   783.0979614257812
+  ],
+  [
+   "2026-05-08",
+   768.145263671875
+  ],
+  [
+   "2026-05-11",
+   751.2251586914062
+  ],
+  [
+   "2026-05-12",
+   738.2399291992188
+  ],
+  [
+   "2026-05-13",
+   737.4037475585938
+  ],
+  [
+   "2026-05-14",
+   757.0291748046875
+  ],
+  [
+   "2026-05-15",
+   755.0125122070312
+  ],
+  [
+   "2026-05-18",
+   756.143798828125
+  ],
+  [
+   "2026-05-19",
+   750.044677734375
+  ],
+  [
+   "2026-05-20",
+   747.1427001953125
+  ],
+  [
+   "2026-05-21",
+   746.7984008789062
+  ],
+  [
+   "2026-05-22",
+   754.3239135742188
+  ],
+  [
+   "2026-05-25",
+   774.0476684570312
+  ],
+  [
+   "2026-05-26",
+   766.22705078125
+  ],
+  [
+   "2026-05-27",
+   746.3065185546875
+  ],
+  [
+   "2026-05-29",
+   732.4359130859375
+  ],
+  [
+   "2026-06-01",
+   730.6160278320312
+  ],
+  [
+   "2026-06-02",
+   736.0757446289062
+  ],
+  [
+   "2026-06-03",
+   741.3878784179688
+  ],
+  [
+   "2026-06-04",
+   741.9288940429688
+  ],
+  [
+   "2026-06-05",
+   734.8952026367188
+  ],
+  [
+   "2026-06-08",
+   726.6319580078125
+  ],
+  [
+   "2026-06-09",
+   726.3367919921875
+  ],
+  [
+   "2026-06-10",
+   734.698486328125
+  ],
+  [
+   "2026-06-11",
+   732.485107421875
+  ],
+  [
+   "2026-06-12",
+   759.8819580078125
+  ],
+  [
+   "2026-06-15",
+   764.7022094726562
+  ],
+  [
+   "2026-06-16",
+   772.1294555664062
+  ],
+  [
+   "2026-06-17",
+   774.2935791015625
+  ],
+  [
+   "2026-06-18",
+   786.0
+  ],
+  [
+   "2026-06-19",
+   779.7999877929688
+  ],
+  [
+   "2026-06-22",
+   786.4000244140625
+  ],
+  [
+   "2026-06-23",
+   774.6500244140625
+  ],
+  [
+   "2026-06-24",
+   793.2000122070312
+  ],
+  [
+   "2026-06-25",
+   796.2999877929688
+  ],
+  [
+   "2026-06-29",
+   798.9000244140625
+  ],
+  [
+   "2026-06-30",
+   797.9500122070312
+  ],
+  [
+   "2026-07-01",
+   796.1500244140625
+  ],
+  [
+   "2026-07-02",
+   795.9000244140625
+  ],
+  [
+   "2026-07-03",
+   801.0499877929688
+  ],
+  [
+   "2026-07-06",
+   829.8499755859375
+  ],
+  [
+   "2026-07-07",
+   829.2999877929688
+  ],
+  [
+   "2026-07-08",
+   810.2999877929688
+  ],
+  [
+   "2026-07-09",
+   817.5499877929688
+  ],
+  [
+   "2026-07-10",
+   824.9500122070312
+  ],
+  [
+   "2026-07-13",
+   817.9500122070312
+  ],
+  [
+   "2026-07-14",
+   809.4000244140625
+  ],
+  [
+   "2026-07-15",
+   815.4500122070312
+  ],
+  [
+   "2026-07-16",
+   808.2999877929688
+  ],
+  [
+   "2026-07-17",
+   819.5999755859375
+  ],
+  [
+   "2026-07-20",
+   777.5999755859375
+  ],
+  [
+   "2026-07-21",
+   761.4500122070312
+  ],
+  [
+   "2026-07-22",
+   753.1500244140625
+  ],
+  [
+   "2026-07-23",
+   747.25
+  ],
+  [
+   "2026-07-24",
+   742.7999877929688
+  ],
+  [
+   "2026-07-27",
+   739.5499877929688
+  ],
+  [
+   "2026-07-28",
+   735.4000244140625
+  ],
+  [
+   "2026-07-29",
+   748.2000122070312
+  ],
+  [
+   "2026-07-30",
+   753.9500122070312
+  ],
+  [
+   "2026-07-31",
+   748.1500244140625
+  ],
+  [
+   "2026-08-03",
+   753.0
+  ],
+  [
+   "2026-08-04",
+   742.0
+  ],
+  [
+   "2026-08-05",
+   735.0
+  ],
+  [
+   "2026-08-06",
+   734.2999877929688
+  ],
+  [
+   "2026-08-07",
+   731.0
+  ],
+  [
+   "2026-08-10",
+   731.0
+  ],
+  [
+   "2026-08-11",
+   729.0
+  ],
+  [
+   "2026-08-12",
+   729.0
+  ],
+  [
+   "2026-08-13",
+   725.0
+  ],
+  [
+   "2026-08-14",
+   727.0
+  ],
+  [
+   "2026-08-17",
+   729.0
+  ],
+  [
+   "2026-08-18",
+   723.0
+  ],
+  [
+   "2026-08-19",
+   720.0
+  ],
+  [
+   "2026-08-20",
+   725.0499877929688
+  ],
+  [
+   "2026-08-21",
+   726.9500122070312
+  ],
+  [
+   "2026-08-24",
+   729.0
+  ],
+  [
+   "2026-08-25",
+   727.5
+  ],
+  [
+   "2026-08-26",
+   727.2000122070312
+  ],
+  [
+   "2026-08-27",
+   711.0
+  ],
+  [
+   "2026-08-28",
+   720.2999877929688
+  ],
+  [
+   "2026-08-31",
+   709.0
+  ],
+  [
+   "2026-09-01",
+   711.9000244140625
+  ],
+  [
+   "2026-09-02",
+   700.7999877929688
+  ],
+  [
+   "2026-09-03",
+   706.6500244140625
+  ],
+  [
+   "2026-09-04",
+   712.0999755859375
+  ],
+  [
+   "2026-09-07",
+   710.5
+  ],
+  [
+   "2026-09-08",
+   703.0
+  ],
+  [
+   "2026-09-09",
+   687.0999755859375
+  ],
+  [
+   "2026-09-10",
+   693.7999877929688
+  ],
+  [
+   "2026-09-11",
+   708.25
+  ],
+  [
+   "2026-09-15",
+   716.5499877929688
+  ],
+  [
+   "2026-09-16",
+   721.5
+  ],
+  [
+   "2026-09-17",
+   713.0
+  ],
+  [
+   "2026-09-18",
+   731.0
+  ],
+  [
+   "2026-09-21",
+   739.5
+  ],
+  [
+   "2026-09-22",
+   738.5999755859375
+  ],
+  [
+   "2026-09-23",
+   737.25
+  ],
+  [
+   "2026-09-24",
+   728.9000244140625
+  ],
+  [
+   "2026-09-25",
+   735.5999755859375
+  ],
+  [
+   "2026-09-28",
+   719.0499877929688
+  ],
+  [
+   "2026-09-29",
+   722.7000122070312
+  ],
+  [
+   "2026-09-30",
+   708.7000122070312
+  ],
+  [
+   "2026-10-01",
+   721.2000122070312
+  ],
+  [
+   "2026-10-05",
+   704.7999877929688
+  ],
+  [
+   "2026-10-06",
+   711.4500122070312
+  ],
+  [
+   "2026-10-07",
+   702.75
+  ],
+  [
+   "2026-10-08",
+   692.25
+  ],
+  [
+   "2026-10-09",
+   707.25
+  ],
+  [
+   "2026-10-12",
+   704.9000244140625
+  ],
+  [
+   "2026-10-13",
+   714.0
+  ],
+  [
+   "2026-10-14",
+   710.7000122070312
+  ],
+  [
+   "2026-10-15",
+   726.8499755859375
+  ],
+  [
+   "2026-10-16",
+   728.8499755859375
+  ],
+  [
+   "2026-10-19",
+   712.0
+  ],
+  [
+   "2026-10-21",
+   706.9500122070312
+  ],
+  [
+   "2026-10-22",
+   694.0499877929688
+  ],
+  [
+   "2026-10-23",
+   692.7999877929688
+  ],
+  [
+   "2026-10-26",
+   688.0499877929688
+  ],
+  [
+   "2026-10-27",
+   680.2000122070312
+  ],
+  [
+   "2026-10-28",
+   685.2999877929688
+  ],
+  [
+   "2026-10-29",
+   683.2999877929688
+  ],
+  [
+   "2026-10-30",
+   692.7999877929688
+  ],
+  [
+   "2026-11-02",
+   700.0
+  ],
+  [
+   "2026-11-03",
+   725.5
+  ],
+  [
+   "2026-11-04",
+   736.7000122070312
+  ],
+  [
+   "2026-11-05",
+   760.0
+  ],
+  [
+   "2026-11-06",
+   788.25
+  ],
+  [
+   "2026-11-09",
+   798.1500244140625
+  ],
+  [
+   "2026-11-11",
+   806.5999755859375
+  ],
+  [
+   "2026-11-12",
+   812.2999877929688
+  ],
+  [
+   "2026-11-13",
+   804.0
+  ],
+  [
+   "2026-11-16",
+   816.5
+  ],
+  [
+   "2026-11-17",
+   814.9500122070312
+  ],
+  [
+   "2026-11-18",
+   808.1500244140625
+  ],
+  [
+   "2026-11-19",
+   821.7999877929688
+  ],
+  [
+   "2026-11-20",
+   846.0
+  ],
+  [
+   "2026-11-23",
+   817.7999877929688
+  ],
+  [
+   "2026-11-25",
+   846.2000122070312
+  ],
+  [
+   "2026-11-26",
+   862.0
+  ],
+  [
+   "2026-11-27",
+   857.25
+  ],
+  [
+   "2026-11-30",
+   874.2999877929688
+  ],
+  [
+   "2026-12-01",
+   868.0499877929688
+  ],
+  [
+   "2026-12-02",
+   858.1500244140625
+  ],
+  [
+   "2026-12-03",
+   862.0
+  ],
+  [
+   "2026-12-04",
+   862.0999755859375
+  ],
+  [
+   "2026-12-07",
+   869.0
+  ],
+  [
+   "2026-12-08",
+   870.9000244140625
+  ],
+  [
+   "2026-12-09",
+   866.5
+  ],
+  [
+   "2026-12-10",
+   863.2999877929688
+  ]
+ ],
+ "index_history": [
+  [
+   "2025-11-20",
+   26192.150390625
+  ],
+  [
+   "2025-11-21",
+   26068.150390625
+  ],
+  [
+   "2025-11-24",
+   25959.5
+  ],
+  [
+   "2025-11-25",
+   25884.80078125
+  ],
+  [
+   "2025-11-26",
+   26205.30078125
+  ],
+  [
+   "2025-11-27",
+   26215.55078125
+  ],
+  [
+   "2025-11-28",
+   26202.94921875
+  ],
+  [
+   "2025-12-01",
+   26175.75
+  ],
+  [
+   "2025-12-02",
+   26032.19921875
+  ],
+  [
+   "2025-12-03",
+   25986.0
+  ],
+  [
+   "2025-12-04",
+   26033.75
+  ],
+  [
+   "2025-12-05",
+   26186.44921875
+  ],
+  [
+   "2025-12-08",
+   25960.55078125
+  ],
+  [
+   "2025-12-09",
+   25839.650390625
+  ],
+  [
+   "2025-12-10",
+   25758.0
+  ],
+  [
+   "2025-12-11",
+   25898.55078125
+  ],
+  [
+   "2025-12-12",
+   26046.94921875
+  ],
+  [
+   "2025-12-15",
+   26027.30078125
+  ],
+  [
+   "2025-12-16",
+   25860.099609375
+  ],
+  [
+   "2025-12-17",
+   25818.55078125
+  ],
+  [
+   "2025-12-18",
+   25815.55078125
+  ],
+  [
+   "2025-12-19",
+   25966.400390625
+  ],
+  [
+   "2025-12-22",
+   26172.400390625
+  ],
+  [
+   "2025-12-23",
+   26177.150390625
+  ],
+  [
+   "2025-12-24",
+   26142.099609375
+  ],
+  [
+   "2025-12-26",
+   26042.30078125
+  ],
+  [
+   "2025-12-29",
+   25942.099609375
+  ],
+  [
+   "2025-12-30",
+   25938.849609375
+  ],
+  [
+   "2025-12-31",
+   26129.599609375
+  ],
+  [
+   "2026-01-01",
+   26146.55078125
+  ],
+  [
+   "2026-01-02",
+   26328.55078125
+  ],
+  [
+   "2026-01-05",
+   26250.30078125
+  ],
+  [
+   "2026-01-06",
+   26178.69921875
+  ],
+  [
+   "2026-01-07",
+   26140.75
+  ],
+  [
+   "2026-01-08",
+   25876.849609375
+  ],
+  [
+   "2026-01-09",
+   25683.30078125
+  ],
+  [
+   "2026-01-12",
+   25790.25
+  ],
+  [
+   "2026-01-13",
+   25732.30078125
+  ],
+  [
+   "2026-01-14",
+   25665.599609375
+  ],
+  [
+   "2026-01-16",
+   25694.349609375
+  ],
+  [
+   "2026-01-19",
+   25585.5
+  ],
+  [
+   "2026-01-20",
+   25232.5
+  ],
+  [
+   "2026-01-21",
+   25157.5
+  ],
+  [
+   "2026-01-22",
+   25289.900390625
+  ],
+  [
+   "2026-01-23",
+   25048.650390625
+  ],
+  [
+   "2026-01-27",
+   25175.400390625
+  ],
+  [
+   "2026-01-28",
+   25342.75
+  ],
+  [
+   "2026-01-29",
+   25418.900390625
+  ],
+  [
+   "2026-01-30",
+   25320.650390625
+  ],
+  [
+   "2026-02-02",
+   25088.400390625
+  ],
+  [
+   "2026-02-03",
+   25727.55078125
+  ],
+  [
+   "2026-02-04",
+   25776.0
+  ],
+  [
+   "2026-02-05",
+   25642.80078125
+  ],
+  [
+   "2026-02-06",
+   25693.69921875
+  ],
+  [
+   "2026-02-09",
+   25867.30078125
+  ],
+  [
+   "2026-02-10",
+   25935.150390625
+  ],
+  [
+   "2026-02-11",
+   25953.849609375
+  ],
+  [
+   "2026-02-12",
+   25807.19921875
+  ],
+  [
+   "2026-02-13",
+   25471.099609375
+  ],
+  [
+   "2026-02-16",
+   25682.75
+  ],
+  [
+   "2026-02-17",
+   25725.400390625
+  ],
+  [
+   "2026-02-18",
+   25819.349609375
+  ],
+  [
+   "2026-02-19",
+   25454.349609375
+  ],
+  [
+   "2026-02-20",
+   25571.25
+  ],
+  [
+   "2026-02-23",
+   25713.0
+  ],
+  [
+   "2026-02-24",
+   25424.650390625
+  ],
+  [
+   "2026-02-25",
+   25482.5
+  ],
+  [
+   "2026-02-26",
+   25496.55078125
+  ],
+  [
+   "2026-02-27",
+   25178.650390625
+  ],
+  [
+   "2026-03-02",
+   24865.69921875
+  ],
+  [
+   "2026-03-04",
+   24480.5
+  ],
+  [
+   "2026-03-05",
+   24765.900390625
+  ],
+  [
+   "2026-03-06",
+   24450.44921875
+  ],
+  [
+   "2026-03-09",
+   24028.05078125
+  ],
+  [
+   "2026-03-10",
+   24261.599609375
+  ],
+  [
+   "2026-03-11",
+   23866.849609375
+  ],
+  [
+   "2026-03-12",
+   23639.150390625
+  ],
+  [
+   "2026-03-13",
+   23151.099609375
+  ],
+  [
+   "2026-03-16",
+   23408.80078125
+  ],
+  [
+   "2026-03-17",
+   23581.150390625
+  ],
+  [
+   "2026-03-18",
+   23777.80078125
+  ],
+  [
+   "2026-03-19",
+   23002.150390625
+  ],
+  [
+   "2026-03-20",
+   23114.5
+  ],
+  [
+   "2026-03-23",
+   22512.650390625
+  ],
+  [
+   "2026-03-24",
+   22912.400390625
+  ],
+  [
+   "2026-03-25",
+   23306.44921875
+  ],
+  [
+   "2026-03-27",
+   22819.599609375
+  ],
+  [
+   "2026-03-30",
+   22331.400390625
+  ],
+  [
+   "2026-04-01",
+   22679.400390625
+  ],
+  [
+   "2026-04-02",
+   22713.099609375
+  ],
+  [
+   "2026-04-06",
+   22968.25
+  ],
+  [
+   "2026-04-07",
+   23123.650390625
+  ],
+  [
+   "2026-04-08",
+   23997.349609375
+  ],
+  [
+   "2026-04-09",
+   23775.099609375
+  ],
+  [
+   "2026-04-10",
+   24050.599609375
+  ],
+  [
+   "2026-04-13",
+   23842.650390625
+  ],
+  [
+   "2026-04-15",
+   24231.30078125
+  ],
+  [
+   "2026-04-16",
+   24196.75
+  ],
+  [
+   "2026-04-17",
+   24353.55078125
+  ],
+  [
+   "2026-04-20",
+   24364.849609375
+  ],
+  [
+   "2026-04-21",
+   24576.599609375
+  ],
+  [
+   "2026-04-22",
+   24378.099609375
+  ],
+  [
+   "2026-04-23",
+   24173.05078125
+  ],
+  [
+   "2026-04-24",
+   23897.94921875
+  ],
+  [
+   "2026-04-27",
+   24092.69921875
+  ],
+  [
+   "2026-04-28",
+   23995.69921875
+  ],
+  [
+   "2026-04-29",
+   24177.650390625
+  ],
+  [
+   "2026-04-30",
+   23997.55078125
+  ],
+  [
+   "2026-05-04",
+   24119.30078125
+  ],
+  [
+   "2026-05-05",
+   24032.80078125
+  ],
+  [
+   "2026-05-06",
+   24330.94921875
+  ],
+  [
+   "2026-05-07",
+   24326.650390625
+  ],
+  [
+   "2026-05-08",
+   24176.150390625
+  ],
+  [
+   "2026-05-11",
+   23815.849609375
+  ],
+  [
+   "2026-05-12",
+   23379.55078125
+  ],
+  [
+   "2026-05-13",
+   23412.599609375
+  ],
+  [
+   "2026-05-14",
+   23689.599609375
+  ],
+  [
+   "2026-05-15",
+   23643.5
+  ],
+  [
+   "2026-05-18",
+   23649.94921875
+  ],
+  [
+   "2026-05-19",
+   23618.0
+  ],
+  [
+   "2026-05-20",
+   23659.0
+  ],
+  [
+   "2026-05-21",
+   23654.69921875
+  ],
+  [
+   "2026-05-22",
+   23719.30078125
+  ],
+  [
+   "2026-05-25",
+   24031.69921875
+  ],
+  [
+   "2026-05-26",
+   23913.69921875
+  ],
+  [
+   "2026-05-27",
+   23907.150390625
+  ],
+  [
+   "2026-05-29",
+   23547.75
+  ],
+  [
+   "2026-06-01",
+   23382.599609375
+  ],
+  [
+   "2026-06-02",
+   23483.55078125
+  ],
+  [
+   "2026-06-03",
+   23405.599609375
+  ],
+  [
+   "2026-06-04",
+   23416.55078125
+  ],
+  [
+   "2026-06-05",
+   23366.69921875
+  ],
+  [
+   "2026-06-08",
+   23123.0
+  ],
+  [
+   "2026-06-09",
+   23242.099609375
+  ],
+  [
+   "2026-06-10",
+   23214.94921875
+  ],
+  [
+   "2026-06-11",
+   23161.599609375
+  ],
+  [
+   "2026-06-12",
+   23622.900390625
+  ],
+  [
+   "2026-06-15",
+   23853.900390625
+  ],
+  [
+   "2026-06-16",
+   23989.150390625
+  ],
+  [
+   "2026-06-17",
+   24085.69921875
+  ],
+  [
+   "2026-06-18",
+   24168.0
+  ],
+  [
+   "2026-06-19",
+   24013.099609375
+  ],
+  [
+   "2026-06-22",
+   24102.900390625
+  ],
+  [
+   "2026-06-23",
+   23824.099609375
+  ],
+  [
+   "2026-06-24",
+   24021.650390625
+  ],
+  [
+   "2026-06-25",
+   24056.0
+  ],
+  [
+   "2026-06-29",
+   23946.25
+  ],
+  [
+   "2026-06-30",
+   23865.75
+  ],
+  [
+   "2026-07-01",
+   24005.849609375
+  ],
+  [
+   "2026-07-02",
+   24175.69921875
+  ],
+  [
+   "2026-07-03",
+   24270.849609375
+  ],
+  [
+   "2026-07-06",
+   24430.349609375
+  ],
+  [
+   "2026-07-07",
+   24398.69921875
+  ],
+  [
+   "2026-07-08",
+   23882.05078125
+  ],
+  [
+   "2026-07-09",
+   23962.80078125
+  ],
+  [
+   "2026-07-10",
+   24206.900390625
+  ],
+  [
+   "2026-07-13",
+   24211.0
+  ],
+  [
+   "2026-07-14",
+   24052.05078125
+  ],
+  [
+   "2026-07-15",
+   24078.5
+  ],
+  [
+   "2026-07-16",
+   24072.75
+  ],
+  [
+   "2026-07-17",
+   24334.30078125
+  ],
+  [
+   "2026-07-20",
+   24238.5
+  ],
+  [
+   "2026-07-21",
+   24187.69921875
+  ],
+  [
+   "2026-07-22",
+   23996.25
+  ],
+  [
+   "2026-07-23",
+   23869.599609375
+  ],
+  [
+   "2026-07-24",
+   23767.44921875
+  ],
+  [
+   "2026-07-27",
+   23995.94921875
+  ],
+  [
+   "2026-07-28",
+   23985.349609375
+  ],
+  [
+   "2026-07-29",
+   24250.19921875
+  ],
+  [
+   "2026-07-30",
+   24317.150390625
+  ],
+  [
+   "2026-07-31",
+   24383.599609375
+  ],
+  [
+   "2026-08-03",
+   24774.30078125
+  ],
+  [
+   "2026-08-04",
+   24614.900390625
+  ],
+  [
+   "2026-08-05",
+   24624.650390625
+  ],
+  [
+   "2026-08-06",
+   24636.0
+  ],
+  [
+   "2026-08-07",
+   24570.650390625
+  ],
+  [
+   "2026-08-10",
+   24583.80078125
+  ],
+  [
+   "2026-08-11",
+   24471.69921875
+  ],
+  [
+   "2026-08-12",
+   24435.94921875
+  ],
+  [
+   "2026-08-13",
+   24395.849609375
+  ],
+  [
+   "2026-08-14",
+   24366.0
+  ],
+  [
+   "2026-08-17",
+   24287.650390625
+  ],
+  [
+   "2026-08-18",
+   24154.900390625
+  ],
+  [
+   "2026-08-19",
+   24078.30078125
+  ],
+  [
+   "2026-08-20",
+   24231.849609375
+  ],
+  [
+   "2026-08-21",
+   24252.0
+  ],
+  [
+   "2026-08-24",
+   24219.05078125
+  ],
+  [
+   "2026-08-25",
+   24334.55078125
+  ],
+  [
+   "2026-08-26",
+   24207.75
+  ],
+  [
+   "2026-08-27",
+   24090.849609375
+  ],
+  [
+   "2026-08-28",
+   24175.650390625
+  ],
+  [
+   "2026-08-31",
+   24080.400390625
+  ],
+  [
+   "2026-09-01",
+   24055.80078125
+  ],
+  [
+   "2026-09-02",
+   23914.44921875
+  ],
+  [
+   "2026-09-03",
+   23873.44921875
+  ],
+  [
+   "2026-09-04",
+   23897.69921875
+  ],
+  [
+   "2026-09-07",
+   23779.150390625
+  ],
+  [
+   "2026-09-08",
+   23635.099609375
+  ],
+  [
+   "2026-09-09",
+   23431.5
+  ],
+  [
+   "2026-09-10",
+   23477.80078125
+  ],
+  [
+   "2026-09-11",
+   23398.099609375
+  ],
+  [
+   "2026-09-15",
+   23118.599609375
+  ],
+  [
+   "2026-09-16",
+   23217.599609375
+  ],
+  [
+   "2026-09-17",
+   23270.599609375
+  ],
+  [
+   "2026-09-18",
+   23346.400390625
+  ],
+  [
+   "2026-09-21",
+   23414.30078125
+  ],
+  [
+   "2026-09-22",
+   23329.0
+  ],
+  [
+   "2026-09-23",
+   23446.80078125
+  ],
+  [
+   "2026-09-24",
+   23063.099609375
+  ],
+  [
+   "2026-09-25",
+   23140.5
+  ],
+  [
+   "2026-09-28",
+   22780.25
+  ],
+  [
+   "2026-09-29",
+   22716.19921875
+  ],
+  [
+   "2026-09-30",
+   22620.44921875
+  ],
+  [
+   "2026-10-01",
+   22421.94921875
+  ],
+  [
+   "2026-10-05",
+   22555.75
+  ],
+  [
+   "2026-10-06",
+   22776.099609375
+  ],
+  [
+   "2026-10-07",
+   22603.05078125
+  ],
+  [
+   "2026-10-08",
+   22231.80078125
+  ],
+  [
+   "2026-10-09",
+   22520.44921875
+  ],
+  [
+   "2026-10-12",
+   22363.349609375
+  ],
+  [
+   "2026-10-13",
+   22721.94921875
+  ],
+  [
+   "2026-10-14",
+   22622.69921875
+  ],
+  [
+   "2026-10-15",
+   22997.349609375
+  ],
+  [
+   "2026-10-16",
+   23146.150390625
+  ],
+  [
+   "2026-10-19",
+   22888.94921875
+  ],
+  [
+   "2026-10-21",
+   22811.349609375
+  ],
+  [
+   "2026-10-22",
+   22687.650390625
+  ],
+  [
+   "2026-10-23",
+   22600.0
+  ],
+  [
+   "2026-10-26",
+   22753.19921875
+  ],
+  [
+   "2026-10-27",
+   22749.75
+  ],
+  [
+   "2026-10-28",
+   22698.849609375
+  ],
+  [
+   "2026-10-29",
+   22936.75
+  ],
+  [
+   "2026-10-30",
+   23053.099609375
+  ],
+  [
+   "2026-11-02",
+   23440.80078125
+  ],
+  [
+   "2026-11-03",
+   23810.849609375
+  ],
+  [
+   "2026-11-04",
+   23960.599609375
+  ],
+  [
+   "2026-11-05",
+   24536.599609375
+  ],
+  [
+   "2026-11-06",
+   25030.349609375
+  ],
+  [
+   "2026-11-09",
+   25044.650390625
+  ],
+  [
+   "2026-11-11",
+   25255.05078125
+  ],
+  [
+   "2026-11-12",
+   25299.349609375
+  ],
+  [
+   "2026-11-13",
+   25144.30078125
+  ],
+  [
+   "2026-11-16",
+   25291.099609375
+  ],
+  [
+   "2026-11-17",
+   25387.400390625
+  ],
+  [
+   "2026-11-18",
+   25227.94921875
+  ],
+  [
+   "2026-11-19",
+   25514.30078125
+  ],
+  [
+   "2026-11-20",
+   25800.599609375
+  ],
+  [
+   "2026-11-23",
+   25349.650390625
+  ],
+  [
+   "2026-11-25",
+   25819.25
+  ],
+  [
+   "2026-11-26",
+   25884.5
+  ],
+  [
+   "2026-11-27",
+   25607.19921875
+  ],
+  [
+   "2026-11-30",
+   26150.55078125
+  ],
+  [
+   "2026-12-01",
+   25893.25
+  ],
+  [
+   "2026-12-02",
+   25670.0
+  ],
+  [
+   "2026-12-03",
+   25648.5
+  ],
+  [
+   "2026-12-04",
+   25698.900390625
+  ],
+  [
+   "2026-12-07",
+   25921.19921875
+  ],
+  [
+   "2026-12-08",
+   25935.349609375
+  ],
+  [
+   "2026-12-09",
+   25963.349609375
+  ],
+  [
+   "2026-12-10",
+   25875.849609375
+  ]
+ ],
+ "evidence": [
+  {
+   "id": "P1",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "HDFC Bank (HDFCBANK.NS) closed at INR 863.30 on 2026-12-10.",
+   "url": "https://finance.yahoo.com/quote/HDFCBANK.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "P2",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "HDFC Bank returned 0.15% over the last 1 week (5 trading days).",
+   "url": "https://finance.yahoo.com/quote/HDFCBANK.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "P3",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "Over the last 4 weeks (20 trading days) HDFC Bank returned 7.03% versus 2.46% for the NIFTY 50, a difference of 4.57 percentage points.",
+   "url": "https://finance.yahoo.com/quote/HDFCBANK.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "P4",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "HDFC Bank returned 24.43% over the last 12 weeks (60 trading days).",
+   "url": "https://finance.yahoo.com/quote/HDFCBANK.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "P5",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "Over the last 52 weeks HDFC Bank traded between INR 680.20 and INR 986.98; the latest close is -12.53% from the 52-week high.",
+   "url": "https://finance.yahoo.com/quote/HDFCBANK.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "P6",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "The annualised volatility of HDFC Bank over the last 60 trading days is 25.30%.",
+   "url": "https://finance.yahoo.com/quote/HDFCBANK.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "P7",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "HDFC Bank trades at a trailing P/E ratio of 18.92.",
+   "url": "https://finance.yahoo.com/quote/HDFCBANK.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "P8",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "HDFC Bank is classified in the Financial Services sector.",
+   "url": "https://finance.yahoo.com/quote/HDFCBANK.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "N1",
+   "kind": "news",
+   "source_name": "https://hrtoday.in/",
+   "text": "Nreependra Singh Promoted to Vice President at HDFC Bank",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMUtfQUUyZGRWY3ViX3J0OTFTT0JPNGd3dXEydTdsRGRfNEduN3pOb3g3SnAxUlR5UUtPMmEwTnV3ZWxtRjVCTko0b0V0anEweDh4T3VOWGdhc3Q5d0R1ZVlDY0xENmJDTnRBcm56RjVjWXpwYldMRXpfV0IwbXI5SllR?oc=5",
+   "published_at": "2026-12-10T04:08:21Z",
+   "title": "Nreependra Singh Promoted to Vice President at HDFC Bank"
+  },
+  {
+   "id": "N2",
+   "kind": "news",
+   "source_name": "Hubbis",
+   "text": "HDFC Bank Private Banking Head Rakesh Singh to Step Down",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZEwzYWczRTFLVHlWRC1ob0tBTjF2bVlpYUpFYUZldXBXZjYzelp2V2dreV9QZ3NfUDFlX1o2ZU9DYXU4T1p2UjJNZ3NMVUxFRkJ2S1hNMjU2OEhKN0lmU1U2RS1iQS1zb2pnMVVHeUhScGMyUFRnUWxtTWRNSDVmaHNFRXNrTjRXbWRCSg?oc=5",
+   "published_at": "2026-12-09T22:01:47Z",
+   "title": "HDFC Bank Private Banking Head Rakesh Singh to Step Down"
+  },
+  {
+   "id": "N3",
+   "kind": "news",
+   "source_name": "bfsi.economictimes.indiatimes.com",
+   "text": "HDFC Bank, Times Internet launch entertainment focused Pixel Times credit card",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcFJFX3JpME9WRTR1YzVUNUFrbUUyVjFxdTd3bWQzUDAweXFmUlN4dWdyM3J5V3p5VkpIeUZMS3c4c0pJdFZ2elRqY1QzOG1GTk0tWmpCMzFxUjJYelpPTENtU3VseGJyeDRIV1BQTC1wNGhGb0RfWFVlT1N3XzR5S3dJRzNacTdyMW0xZHJCU09JM0Vhclh1ckRRUVJUc2hYekV0aFdydlZRbjNWcVFVWUpVTEwxYUM2NllUWnBmNE1fVE9iaGVFSTdHRkhVTS01a2RnVNIB2gFBVV95cUxPWVhtYTNNTXItRzY3c0NNYUpBUjFTeXpjNVAxa2F1QTY2dDRXVVM2bURDVHZ2YzU3YnZsaWpYcDFNNkd1NzJDX2hYc0JmQ095YVBLSVNNOXhRT0xDV2tCY0FGdF9KX0lEYVBuSHNvLVpfeW9FYUhrNGJyY0ZXbmJxYmFhV29PTHBnbVFUUzNLblFUQW1LOXdpZnJZZ1h0bk9vc0ExZ0I5MmY2OFpoSVZhSUJndkFpSHRtTHhNWGY2Zm5Nc0hDRkZaSTFjWTZ5U1BxUFlKcE1uRnA3dw?oc=5",
+   "published_at": "2026-12-09T16:36:19Z",
+   "title": "HDFC Bank, Times Internet launch entertainment focused Pixel Times credit card"
+  },
+  {
+   "id": "N4",
+   "kind": "news",
+   "source_name": "CNBC TV18",
+   "text": "HDFC Bank, Times Internet and Mastercard launch India's first entertainment-led credit card",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVTR1REFFTXdvYmlrYmlYTGowb2FSUFY2R1NKQ0lPdU03R3Y2QlhfRmM5QmFoZVVGSWhOdjdqMC1WbGdKc2lHdHUtRy12bnJRc1hFM3p0aUpnWVdOaXlXZ191eXYyRWRPYzlDX1U0bDVMem1xZ0xkWVhNYjBvcVZMOFFjd3VjR1dtN3FBM3p5RjlvNWJJaUE4Q2RSUVVFX3dKMzNwWFVvdC1iWGdaUUZRWlE1cWlyMnhMbXRzNVp6aTlsYWZDcWZGdVgyenRXY2FDRXJDMVVTQmZOR2fSAdsBQVVfeXFMUFU0dURBRU13b2Jpa2JpWExqMG9hUlBWNkdTSkNJT3VNN0d2NkJYX0ZjOUJhaGVVRkloTnY3ajAtVmxnSnNpR3R1LUctdm5yUXNYRTN6dGlKZ1lXTml5V2dfdXl2MkVkT2M5Q19VNGw1THptcWdMZFlYTWIwb3FWTDhRY3d1Y0dXbTdxQTN6eUY5bzViSWlBOENkUlFVRV93SjMzcFhVb3QtYlhnWlFGUVpRNXFpcjJ4TG10czVaemk5bGFmQ3FmRnVYMnp0V2NhQ0VyQzFVU0JmTkdn?oc=5",
+   "published_at": "2026-12-09T16:22:38Z",
+   "title": "HDFC Bank, Times Internet and Mastercard launch India's first entertainment-led credit card"
+  },
+  {
+   "id": "N5",
+   "kind": "news",
+   "source_name": "Business Standard",
+   "text": "HDFC Bank, Times Internet launch credit card with entertainment benefits",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQndmUjVFNXdYdUJQcTM2MmU0cU15amxhMlV5V1Z4RW84dVFTOV90WE5qQWdPSEVVQ2xUU1Y5V0xlaThzUDRoZ0ZuNnozSzhTazRYQU5yZlRnWlp2bGl3VjJlVktrdi1jMDRwRWwxMWs2b1ZuTW5TS0N1OW5OUWRIM0M1b3QyZ3dHblVzXzgzc04zV2lCaGQzVjdZVEFTQTNvcmNRRjZsSFVILVl1cVVPNS1iMUNxbHY5cEctYmhGWm9TcnlScTJhdW9heTlGZE5TYU1samNjNNIB3AFBVV95cUxNendjRDRoc1c4eTJ3MzdlNllidFAxSS1uNHNpYTVDUzY3WEVuTnRQSHZhNVZXR1JnRVliakVzcFZpcFp2MTh6RXdGRlNlU2RmQXRWd0FDV0h3WkdndFlBWnRmMWZFZGZoUlQ1WmwyN0QwQzZZZjFWMVBFTEpJeWN4clNBMlNHVXFuZUY1Y1ZpTXQ0bEFVdTY4V3gyNjFkd0VIZzlBdFl5Wkt4UExNeWQxM1lQNGRnVzN4SkNzMFNiR3VjY3ZUbkRMeVdzUVRYalk1cDR2Vml1NHBEY1Zk?oc=5",
+   "published_at": "2026-12-09T15:28:32Z",
+   "title": "HDFC Bank, Times Internet launch credit card with entertainment benefits"
+  },
+  {
+   "id": "N6",
+   "kind": "news",
+   "source_name": "MarketWatch",
+   "text": "HDFC Bank falls Wednesday, underperforms market",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWDUyU2xKa3Bfbk1BT0xFLVVvZU42V1N0YVNCRzJRVnJrSjdOMjRhMmhYSnc5ellaSDMta2t4M3FxbTFzVThYQU10TEtJcW5VdE1hTkc4X1BrTDU3UzlxcS1pdTR0S21Zcl9tT3FURkRhT3lubEJiQmJkaWVxZHBnRlp2b25LYTZKbXpadEJGSmRjUmx3WWhTV0wzXzNNRGgxdU16cDNHdjNjN2dwdUVOVWdka0lLSkFUVzRyY0w3NUNuZw?oc=5",
+   "published_at": "2026-12-09T10:30:00Z",
+   "title": "HDFC Bank falls Wednesday, underperforms market"
+  },
+  {
+   "id": "N7",
+   "kind": "news",
+   "source_name": "The Economic Times",
+   "text": "Sunil Singhania-backed Abakkus Small Cap Fund increases stake in HDFC Bank and 37 more, exits Urban Compan",
+   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQN0IzbzRZOHZreTg2SFI4cU1yWHd5NHNLT1pfS1hFb1JUeHpheVNLTlRUTE42WEFfRkdBX0cyaHlHWVRMSVo5QklxX1dLT0x6VFlhbXBLcmZneEx4SDlUbFFoc2NGUGVOQzB4RUphUUZNSHprZjRGRDFhY19OelFsQWRFSm9LTUE1a3g0VlkzZFB4VHNkNDVPV0N4Z0l3dUNYWlRMQVFEcXhmQ1JJdzdUa0Z4X0w1bFJIUzQ2R2tXUndmNGhRNmZSOVNXZGF5TnNFYUpfcjVMcTVyVFJpeVpZeldySE1rLS05RDFXZUlQdjgxeEROWkZOU2JRc0M1ZzNKR3Y5NVAzWTJqVjlzemYxUlE3SF82ZjRUaE1IM2VR0gGXAkFVX3lxTE13M0xnMzdRdDB4UWJpX1d4Z01Ld2dvMWx2SFZLQV9tMXlYN2pQS3pjcGczMTNYcWF4UWp5cG1xbFBWVXphU0oxaFpPQ3lfMUtvcHZrX1Utem5mNVNsd09kMWVXWmdFalFzb2wwdTVObWJWTFdBQ09nZHFkdFZ0Y2tva1daYk1idUdjdko3VXM3a0ZZc1FGaXk0d2JjMUhVcmR5SVpJMUFBLU9mMWxzN0tWSkhFWXZDUm9VM21CZGJWazl3QVFkLWdQblczMVVEa2J1TUhubzhmQ1ZLNDRPTjR2VjlwOVJicUpOM3UzSXVjRXlxb0tHaXRzUGJXZ3dPdzVlbjYtbExmRnFneVM4U3ZiWVo0b2lkRQ?oc=5",
+   "published_at": "2026-12-09T09:44:26Z",
+   "title": "Sunil Singhania-backed Abakkus Small Cap Fund increases stake in HDFC Bank and 37 more, exits Urban Compan"
+  },
+  {
+   "id": "N8",
+   "kind": "news",
+   "source_name": "TradingView",
+   "text": "HDFC Bank shares slips 1% as early gains fade",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUDNHWjRKbzlrM3oyc3VkQnpnTUYzMDhPNU5USmF1TUJyckVrM0NoVkxJUWhtMG1Ba2tTa2ZiTXJxOG1Ib042ckJoWFpHYkNHaW9qc3BBWi1JMXIzbUQxT2dSYTJJYmoyWklBWFJhaUlHNzVIRjQzRXNDSjEtNXlrMXNnRFpLai12R1lpWHY5dTdYbVl1RmZyUklYOGxvQ3ZNV19n?oc=5",
+   "published_at": "2026-12-09T07:09:00Z",
+   "title": "HDFC Bank shares slips 1% as early gains fade"
+  },
+  {
+   "id": "N9",
+   "kind": "news",
+   "source_name": "BusinessLine",
+   "text": "HDFC Bank slips 1% as early gains fade",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPejBjbzZWOE0yN3J4bnB3UU9QTWQySFgxejVMWUlIaGdlaXQwaGpnNlJyX0hUUTRnNkxxX0R4VW9DX3lPM3J6SjZEVmY2Y3ZxbHJ4UDZHNm9UdldCcVpDdjBLN2xHdE9hRkVsRkJjUzU2VG94U3d0V0cxMjBCWmp4cnY0Z0pxbV9Wck9aUnJNZmxsVjRYdm5JZmpoY1hjODBGdUZ5WGZQRjM0RVp2Q2ZBdUFCNzB0V1HSAb4BQVVfeXFMTU9CYzZBQTQwTWlFYVQtTkJUdjdIbFFsUXBVS2xPak1IWjZ3ZEg4SEJqTzFjbTI3WlB6RTA4QkZTX0hQMGcxYTNBRkdEdFBvTjRZNnBTVzVqQlJzVUt4eG1FOTVwdmozelZXYXpiTVBRZEcyUVBBMHJpWWpFdmhhY2RYeVZ0WTU4Z0swRmxFMWE4SG9Ma0lLVUplUjF5T1RRS0xiaTVCVnlURUwwUTZ4dGVwVkd6alVmR1VMbVhnUQ?oc=5",
+   "published_at": "2026-12-09T06:36:54Z",
+   "title": "HDFC Bank slips 1% as early gains fade"
+  },
+  {
+   "id": "N10",
+   "kind": "news",
+   "source_name": "Kotak Neo",
+   "text": "HDFC Bank Stock Price Slips as Senior Executive Rakesh Singh Resigns After 15 Years Amid Leadership Changes",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdlN6Nkp2Z2lkdzBRSE55VFlEQVRIRy1EckpJbEtxNE5kSmpTWEl3WjZTenZpbm1GZlBJTXk0Y01JVTJPTWo0SEVrTnNhTVJqQXdSOXo1cGxYOGp3ZGZ1WS1VUDJBNVNoeUpjRGtFZnRiNzcyNkN2MWRlMDRZQ2xiV3BDc0ppR0Z0alpMajNCT0g3WDZsb3FocWhkZHJ5QmluQnNySnVBNVdRdzF1Sl9iRWtzcjNtdUh5aEd0SVRDeURtRHdJemJydmNDZU9OZXVBY2FYVHlTcm94Nndp?oc=5",
+   "published_at": "2026-12-09T05:12:35Z",
+   "title": "HDFC Bank Stock Price Slips as Senior Executive Rakesh Singh Resigns After 15 Years Amid Leadership Changes"
+  },
+  {
+   "id": "N11",
+   "kind": "news",
+   "source_name": "The Shillong Times",
+   "text": "HDFC Bank\u2019s Rakesh Singh resigns, to leave in Feb",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMFowaWVoXzFTUVpGTXAyVGhzZWhOODlVV3J2dktwdDBSNDFTZ01XR0hWREpQQkRkRjhqVW9ra255SnBnTTNyejc5aTJyaF8tcUZ6VmZjMkIxendlNkI2djVobTU2QkhXc3d0dG5lcUNpQThVeXI0ckV3Z3lLN09XVTZfNTAwMWhmUmI1Q0R5U211UQ?oc=5",
+   "published_at": "2026-12-09T01:26:28Z",
+   "title": "HDFC Bank\u2019s Rakesh Singh resigns, to leave in Feb"
+  },
+  {
+   "id": "N12",
+   "kind": "news",
+   "source_name": "Yahoo! Finance Canada",
+   "text": "HDFC Bank Limited (HDB) Stock Price, News, Quote & History",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OR1M3THRtTERvWDhiSGhfemR6Q0xDSUQwMVFpZlNFMWh6LU1FV1RnZGlONW82UTFHVkw3bGtfVkZDRWMtSHVtYzB3QmdXSzJI?oc=5",
+   "published_at": "2026-12-08T21:33:08Z",
+   "title": "HDFC Bank Limited (HDB) Stock Price, News, Quote & History"
+  },
+  {
+   "id": "N13",
+   "kind": "news",
+   "source_name": "bfsi.economictimes.indiatimes.com",
+   "text": "HDFC Bank senior management exec Rakesh Singh resigns",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaTVwd1N5ZjBUZ0toZXl3amdXSTNRalpnQVpEUFBvaERIZF90NGYtNjVHb2J1b0dMU2l2NnZSYUkydUxYWjZaaXItVTVZSklQaVdtMzdXSHUwM2NpTHpuY0x0a1VNalpzYmhldlVicF9KenNrU05GYzd5Unp0d1NRUDAwblktUTNEUk14OEZ1U2lSYzhuYV9SV1NiUHNfdFBPYXlGQkVpeGZ4bE1oR2ZlR1FBRjbSAboBQVVfeXFMT19xWWpmdUwzWnoydXctR0l0WFpZRkxHRDdkZFo5Z1V2OEh5aXJrVWFsbjVLMEYwb3F6c0RITWs3Z3NwczN0Y2dtMFZxRWtaSHFFcHBnclJOVGdwSXZUN1FUWHQ2UC1lWFJzZHlsR1U5QW15TWdOMlQ5TW9Mb0pkWmp0QVJMQnZXN25fQjRtc1V2VFlhaS1lWlZSb2oxNjNpczhJWFJibzF3bXNsOGFCaVVWOHk2MENDbWFB?oc=5",
+   "published_at": "2026-12-08T19:24:31Z",
+   "title": "HDFC Bank senior management exec Rakesh Singh resigns"
+  },
+  {
+   "id": "N14",
+   "kind": "news",
+   "source_name": "Rediff MoneyWiz",
+   "text": "HDFC Bank Private Banking Head Rakesh Singh Resigns",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYnBvenMwRHZlc2QwVGs4NXBsZXlra0pXTmN2cGRaMVRjSmtuR0Zfb2tuYmlEWEdVTWtQVzNhY1RTTWxzVlVpV3dSM20zOGdWZXN3X1NxS0tIZmxQTXUybFBkVmdma3NuaVFHaUlvZUg5cDV4UHJVeENFRWJaUDZ0TU9TcW1kSG5zd3d0ZGpkQ1FiOXloLXEtNUZaeEl0YmdGekpFcnZB0gGrAUFVX3lxTE9kUnd3QlJIbDhGbFNZVC1CdGREVXRBUFpSWXlURmtJRHBqWWwxa3hsZFJ6a092dVdTN3VZTHo3MWlMZldTZjdUZ3JjRkVaR0paWVVncUg3OUtBSy1VeTR3elJLdTdxT3JONU05X1pwZXlOb2NtRk1FMFBqRGtUaHZ4TVlSTW43QnQyazhndmo0VEVXRzFYdXB3bVI3d0FPc294c1k3N0RxUFFzZw?oc=5",
+   "published_at": "2026-12-08T15:29:47Z",
+   "title": "HDFC Bank Private Banking Head Rakesh Singh Resigns"
+  },
+  {
+   "id": "N15",
+   "kind": "news",
+   "source_name": "LinkedIn",
+   "text": "HDFC Bank's first major exit under Anup Bagchi: Rakesh Singh resigns after 15 years - CNBC TV18",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSVJSd2tuZlV6NGhzRkJsMVBwZEJnb3VSR1RwejQ5NmpBNE1RckhvYkwzVkExaGNEYkZFUmdfUUFiM1R3Sm05QUcteEJsajFjOHVSVGZQYjZmLVUzMElTS2EzTjVIblo0Yi1zb1VLN2hEbVJxSzkwTDRmX0VLclRDTTVyREhpNXNhS3FBOEFhOWp1U2tVd1dRRHFCcWdWbDc0NmRWeUNFM2gtZExpUmRZanVOWWRYLTNpcmxMRw?oc=5",
+   "published_at": "2026-12-08T13:33:32Z",
+   "title": "HDFC Bank's first major exit under Anup Bagchi: Rakesh Singh resigns after 15 years - CNBC TV18"
+  }
+ ],
+ "facts": [
+  {
+   "id": "P1",
+   "evidence_id": "P1",
+   "statement": "HDFC Bank (HDFCBANK.NS) closed at INR 863.30 on 2026-12-10.",
+   "quote": "HDFC Bank (HDFCBANK.NS) closed at INR 863.30 on 2026-12-10.",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "P2",
+   "evidence_id": "P2",
+   "statement": "HDFC Bank returned 0.15% over the last 1 week (5 trading days).",
+   "quote": "HDFC Bank returned 0.15% over the last 1 week (5 trading days).",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "P3",
+   "evidence_id": "P3",
+   "statement": "Over the last 4 weeks (20 trading days) HDFC Bank returned 7.03% versus 2.46% for the NIFTY 50, a difference of 4.57 percentage points.",
+   "quote": "Over the last 4 weeks (20 trading days) HDFC Bank returned 7.03% versus 2.46% for the NIFTY 50, a difference of 4.57 percentage points.",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "P4",
+   "evidence_id": "P4",
+   "statement": "HDFC Bank returned 24.43% over the last 12 weeks (60 trading days).",
+   "quote": "HDFC Bank returned 24.43% over the last 12 weeks (60 trading days).",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "P5",
+   "evidence_id": "P5",
+   "statement": "Over the last 52 weeks HDFC Bank traded between INR 680.20 and INR 986.98; the latest close is -12.53% from the 52-week high.",
+   "quote": "Over the last 52 weeks HDFC Bank traded between INR 680.20 and INR 986.98; the latest close is -12.53% from the 52-week high.",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "P6",
+   "evidence_id": "P6",
+   "statement": "The annualised volatility of HDFC Bank over the last 60 trading days is 25.30%.",
+   "quote": "The annualised volatility of HDFC Bank over the last 60 trading days is 25.30%.",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "P7",
+   "evidence_id": "P7",
+   "statement": "HDFC Bank trades at a trailing P/E ratio of 18.92.",
+   "quote": "HDFC Bank trades at a trailing P/E ratio of 18.92.",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "P8",
+   "evidence_id": "P8",
+   "statement": "HDFC Bank is classified in the Financial Services sector.",
+   "quote": "HDFC Bank is classified in the Financial Services sector.",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "F1",
+   "evidence_id": "N1",
+   "statement": "Nreependra Singh was promoted to Vice President at HDFC Bank.",
+   "quote": "Nreependra Singh Promoted to Vice President at HDFC Bank",
+   "sentiment": "positive"
+  },
+  {
+   "id": "F2",
+   "evidence_id": "N2",
+   "statement": "HDFC Bank Private Banking Head Rakesh Singh is stepping down.",
+   "quote": "HDFC Bank Private Banking Head Rakesh Singh to Step Down",
+   "sentiment": "negative"
+  },
+  {
+   "id": "F3",
+   "evidence_id": "N3",
+   "statement": "HDFC Bank and Times Internet launched the Pixel Times credit card focused on entertainment.",
+   "quote": "HDFC Bank, Times Internet launch entertainment focused Pixel Times credit card",
+   "sentiment": "positive"
+  },
+  {
+   "id": "F4",
+   "evidence_id": "N4",
+   "statement": "HDFC Bank, Times Internet, and Mastercard launched an entertainment-led credit card in India.",
+   "quote": "HDFC Bank, Times Internet and Mastercard launch India's first entertainment-led credit card",
+   "sentiment": "positive"
+  },
+  {
+   "id": "F5",
+   "evidence_id": "N5",
+   "statement": "HDFC Bank and Times Internet launched a credit card featuring entertainment benefits.",
+   "quote": "HDFC Bank, Times Internet launch credit card with entertainment benefits",
+   "sentiment": "positive"
+  },
+  {
+   "id": "F6",
+   "evidence_id": "N6",
+   "statement": "HDFC Bank shares fell on Wednesday, underperforming the broader market.",
+   "quote": "HDFC Bank falls Wednesday, underperforms market",
+   "sentiment": "negative"
+  },
+  {
+   "id": "F7",
+   "evidence_id": "N7",
+   "statement": "Abakkus Small Cap Fund, backed by Sunil Singhania, increased its investment stake in HDFC Bank.",
+   "quote": "Sunil Singhania-backed Abakkus Small Cap Fund increases stake in HDFC Bank and 37 more, exits Urban Compan",
+   "sentiment": "positive"
+  },
+  {
+   "id": "F8",
+   "evidence_id": "N8",
+   "statement": "HDFC Bank shares slipped 1% as early gains faded.",
+   "quote": "HDFC Bank shares slips 1% as early gains fade",
+   "sentiment": "negative"
+  },
+  {
+   "id": "F9",
+   "evidence_id": "N9",
+   "statement": "HDFC Bank stock slipped 1% as early gains faded.",
+   "quote": "HDFC Bank slips 1% as early gains fade",
+   "sentiment": "negative"
+  },
+  {
+   "id": "F10",
+   "evidence_id": "N10",
+   "statement": "HDFC Bank stock price slipped following the resignation of senior executive Rakesh Singh after 15 years.",
+   "quote": "HDFC Bank Stock Price Slips as Senior Executive Rakesh Singh Resigns After 15 Years Amid Leadership Changes",
+   "sentiment": "negative"
+  },
+  {
+   "id": "F11",
+   "evidence_id": "N11",
+   "statement": "HDFC Bank's Rakesh Singh has resigned and will leave the company in February.",
+   "quote": "HDFC Bank\u2019s Rakesh Singh resigns, to leave in Feb",
+   "sentiment": "negative"
+  },
+  {
+   "id": "F12",
+   "evidence_id": "N12",
+   "statement": "Yahoo Finance provides stock price, news, and history data for HDFC Bank Limited.",
+   "quote": "HDFC Bank Limited (HDB) Stock Price, News, Quote & History",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "F13",
+   "evidence_id": "N13",
+   "statement": "Rakesh Singh, a senior management executive at HDFC Bank, has resigned.",
+   "quote": "HDFC Bank senior management exec Rakesh Singh resigns",
+   "sentiment": "negative"
+  },
+  {
+   "id": "F14",
+   "evidence_id": "N14",
+   "statement": "HDFC Bank's Private Banking Head, Rakesh Singh, has resigned.",
+   "quote": "HDFC Bank Private Banking Head Rakesh Singh Resigns",
+   "sentiment": "negative"
+  },
+  {
+   "id": "F15",
+   "evidence_id": "N15",
+   "statement": "Rakesh Singh resigned from HDFC Bank after 15 years.",
+   "quote": "HDFC Bank's first major exit under Anup Bagchi: Rakesh Singh resigns after 15 years - CNBC TV18",
+   "sentiment": "negative"
+  }
+ ],
+ "claims": [
+  {
+   "text": "Over the last 4 weeks, HDFC Bank returned 7.03% versus 2.46% for the NIFTY 50, a difference of 4.57 percentage points.",
+   "fact_ids": [
+    "P3"
+   ],
+   "stance": "positive",
+   "rejection_reason": null
+  },
+  {
+   "text": "HDFC Bank closed at INR 863.30 on 2026-12-10, which is -12.53% from its 52-week high of INR 986.98.",
+   "fact_ids": [
+    "P1",
+    "P5"
+   ],
+   "stance": "negative",
+   "rejection_reason": null
+  },
+  {
+   "text": "HDFC Bank is classified in the Financial Services sector and trades at a trailing P/E ratio of 18.92.",
+   "fact_ids": [
+    "P7",
+    "P8"
+   ],
+   "stance": "neutral",
+   "rejection_reason": null
+  },
+  {
+   "text": "HDFC Bank partnered with Times Internet and Mastercard to launch the Pixel Times entertainment-led credit card in India.",
+   "fact_ids": [
+    "F3",
+    "F4"
+   ],
+   "stance": "positive",
+   "rejection_reason": null
+  },
+  {
+   "text": "Private Banking Head Rakesh Singh resigned after 15 years at HDFC Bank and will leave the company in February.",
+   "fact_ids": [
+    "F2",
+    "F11",
+    "F15"
+   ],
+   "stance": "negative",
+   "rejection_reason": null
+  },
+  {
+   "text": "Abakkus Small Cap Fund, backed by Sunil Singhania, increased its investment stake in HDFC Bank.",
+   "fact_ids": [
+    "F7"
+   ],
+   "stance": "positive",
+   "rejection_reason": null
+  },
+  {
+   "text": "Nreependra Singh was promoted to Vice President at HDFC Bank.",
+   "fact_ids": [
+    "F1"
+   ],
+   "stance": "positive",
+   "rejection_reason": null
+  }
+ ],
+ "rejected_claims": [],
+ "rejected_facts": [],
+ "suspicious_ids": [],
+ "warnings": [],
+ "generated_at": "2026-12-10 04:54 UTC",
+ "model": "gemini-3.5-flash",
+ "anchor": {
+  "p": 0.5,
+  "model": "naive",
+  "signals": {
+   "exc_20": 0.04571390776215356,
+   "exc_60": 0.1421656025844762,
+   "vol_20": 0.25164997215282564,
+   "dist_high": -0.12530798150274314
+  },
+  "base_rate": 0.55
+ },
+ "debate": {
+  "openings": {
+   "bull": [
+    {
+     "text": "HDFC Bank demonstrates strong momentum, returning 7.03% over the last 4 weeks compared to 2.46% for the NIFTY 50, outperforming by 4.57 percentage points, alongside a 24.43% return over 12 weeks.",
+     "fact_ids": [
+      "P3",
+      "P4"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "The bank is driving growth through product innovation, having launched an entertainment-focused credit card in India alongside Times Internet and Mastercard.",
+     "fact_ids": [
+      "F3",
+      "F4",
+      "F5"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "Institutional investor sentiment shows confidence in the bank, highlighted by Abakkus Small Cap Fund, backed by Sunil Singhania, increasing its investment stake in HDFC Bank.",
+     "fact_ids": [
+      "F7"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    }
+   ],
+   "bear": [
+    {
+     "text": "Leadership instability can unsettle investors. Private Banking Head Rakesh Singh resigned after 15 years, causing the stock price to slip following the announcement.",
+     "fact_ids": [
+      "F2",
+      "F10",
+      "F15"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "Short-term momentum has slowed down significantly. HDFC Bank returned only 0.15% over the last 1 week, and its shares fell and underperformed the broader market as early gains faded.",
+     "fact_ids": [
+      "P2",
+      "F6",
+      "F8"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "The stock remains -12.53% below its 52-week high of INR 986.98 and faces elevated annualised volatility of 25.30% over the last 60 trading days.",
+     "fact_ids": [
+      "P5",
+      "P6"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    }
+   ],
+   "skeptic": [
+    {
+     "text": "Recent news about internal promotions and new credit card launches provides hype rather than measurable proof of financial impact over the next four weeks.",
+     "fact_ids": [
+      "F1",
+      "F3",
+      "F4",
+      "F5"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "Coverage of executive resignations and single-day stock price dips reflects short-term noise that does not prove long-term underperformance over four weeks.",
+     "fact_ids": [
+      "F2",
+      "F6",
+      "F8",
+      "F10",
+      "F11",
+      "F13",
+      "F14",
+      "F15"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "Short-term historical returns and annualised volatility are past data that do not reliably predict whether the stock will beat the index over the next month.",
+     "fact_ids": [
+      "P2",
+      "P3",
+      "P4",
+      "P6"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    }
+   ]
+  },
+  "rebuttals": {
+   "bull": [
+    {
+     "text": "Executive Rakesh Singh resigning after 15 years caused only a brief 1% stock slip, while internal leadership was reinforced by promoting Nreependra Singh to Vice President.",
+     "fact_ids": [
+      "F1",
+      "F8",
+      "F10",
+      "F15"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "Trading -12.53% below its 52-week high of INR 986.98 provides upside potential, supported by strong 12-week returns of 24.43% and a modest trailing P/E ratio of 18.92.",
+     "fact_ids": [
+      "P4",
+      "P5",
+      "P7"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    }
+   ],
+   "bear": [
+    {
+     "text": "Outperformance is waning as 1-week return dropped to 0.15%, with shares slipping 1% and underperforming the broader market as early gains faded.",
+     "fact_ids": [
+      "P2",
+      "F6",
+      "F8"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "Credit card launches and fund buying cannot override leadership turmoil from Rakesh Singh resigning after 15 years to leave in February, alongside 60-day annualized volatility of 25.30%.",
+     "fact_ids": [
+      "P6",
+      "F3",
+      "F7",
+      "F10",
+      "F11",
+      "F15"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    }
+   ],
+   "skeptic": [
+    {
+     "text": "Announcements of a new credit card product and an increased stake by one fund are promotional highlights that lack immediate financial proof for the next month.",
+     "fact_ids": [
+      "F3",
+      "F4",
+      "F7"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "Executive Rakesh Singh resigning after 15 years and a minor 1% price slip represent short-term news reactions that cannot reliably predict relative performance over 4 weeks.",
+     "fact_ids": [
+      "F8",
+      "F10",
+      "F15"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    }
+   ]
+  },
+  "judges": [
+   {
+    "key_points": [
+     {
+      "text": "HDFC Bank demonstrated recent outperformance against the benchmark index over four and twelve-week periods.",
+      "fact_ids": [
+       "P3",
+       "P4"
+      ],
+      "stance": "neutral",
+      "rejection_reason": null
+     },
+     {
+      "text": "The resignation of private banking head Rakesh Singh triggered a minor single-day stock decline.",
+      "fact_ids": [
+       "F2",
+       "F8",
+       "F10",
+       "F15"
+      ],
+      "stance": "neutral",
+      "rejection_reason": null
+     },
+     {
+      "text": "Product launches like the new co-branded credit card and increased fund buying show ongoing operational activity.",
+      "fact_ids": [
+       "F4",
+       "F5",
+       "F7"
+      ],
+      "stance": "neutral",
+      "rejection_reason": null
+     }
+    ],
+    "adjustment_pp": 0.0,
+    "verdict": "Given mixed signals from short-term momentum and senior leadership departures, the stock remains equally balanced against the broader index over the next four weeks.",
+    "what_would_change": [
+     "A sudden drop in quarterly deposit growth or net interest margins reported by the bank.",
+     "Significant acceleration in card spending data resulting from the new credit card partnership."
+    ]
+   },
+   {
+    "key_points": [
+     {
+      "text": "HDFC Bank outperformed the NIFTY 50 over 4 weeks with a 7.03% return, backed by an institutional fund increasing its stake.",
+      "fact_ids": [
+       "P3",
+       "F7"
+      ],
+      "stance": "neutral",
+      "rejection_reason": null
+     },
+     {
+      "text": "Senior leadership changes, such as the resignation of the private banking head after 15 years, contributed to short-term stock pressure.",
+      "fact_ids": [
+       "F2",
+       "F10",
+       "F15"
+      ],
+      "stance": "neutral",
+      "rejection_reason": null
+     },
+     {
+      "text": "The bank launched a new entertainment credit card with partners, though short-term stock momentum slowed to 0.15% over 1 week.",
+      "fact_ids": [
+       "P2",
+       "F3",
+       "F4"
+      ],
+      "stance": "neutral",
+      "rejection_reason": null
+     }
+    ],
+    "adjustment_pp": 0.0,
+    "verdict": "HDFC Bank is expected to perform in line with the broader benchmark index over the coming month as positive momentum balances out executive departure news.",
+    "what_would_change": [
+     "Sustained market share gains in core retail lending following major card partnerships.",
+     "Unanticipated executive leadership resignations impacting core business segments.",
+     "A sudden sharp rise in default rates or credit costs reported in upcoming quarterly earnings."
+    ]
+   }
+  ],
+  "rejected": [],
+  "warnings": []
+ },
+ "forecast": {
+  "anchor": 0.5,
+  "median_judge_pp": 0.0,
+  "adjustment_pp": 0.0,
+  "final": 0.5,
+  "spread_pp": 0.0,
+  "judge_adjustments_pp": [
+   0.0,
+   0.0
+  ]
+ }
+}

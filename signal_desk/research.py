@@ -18,6 +18,7 @@ from signal_desk.forecast.anchor import anchor_probability
 from signal_desk.forecast.combine import combine_forecast
 from signal_desk.llm import LLMError, generate_json
 from signal_desk.reader import read_news
+from signal_desk.shield import screen
 from signal_desk.universe import Stock
 
 SYSTEM = """You are a careful equity research analyst writing for a first-time investor in India.
@@ -60,6 +61,7 @@ class ResearchResult:
     anchor: dict = field(default_factory=dict)
     debate: DebateResult | None = None
     forecast: dict = field(default_factory=dict)
+    shield_reports: list[dict] = field(default_factory=list)
 
     @property
     def evidence_by_id(self) -> dict[str, Evidence]:
@@ -86,10 +88,16 @@ def run_research(stock: Stock) -> ResearchResult:
     news_facts: list[Fact] = []
     rejected_facts: list[tuple[dict, str]] = []
     suspicious: list[str] = []
+    # Deterministic shield first: only items that pass can ever become facts.
+    screened, shield_reports = screen(news_ev, stock)
     try:
-        reader_out = read_news(stock, news_ev)
+        reader_out = read_news(stock, screened)
         suspicious = [s for s in reader_out.suspicious_ids if s in by_id]
-        raw = [f.model_dump() for f in reader_out.facts if f.evidence_id not in suspicious]
+        for r in shield_reports:
+            if r["id"] in suspicious:
+                r["status"], r["reasons"] = "blocked", ["the isolated reader detected instructions aimed at the AI"]
+        allowed = {e.id for e in screened} - set(suspicious)
+        raw = [f.model_dump() for f in reader_out.facts if f.evidence_id in allowed]
         news_facts, rejected_facts = validate_facts(raw, by_id)
     except LLMError as exc:
         warnings.append(f"News reader unavailable: {exc}")
@@ -125,6 +133,7 @@ def run_research(stock: Stock) -> ResearchResult:
         forecast["judge_adjustments_pp"] = adjustments
 
     return ResearchResult(
+        shield_reports=shield_reports,
         anchor=anchor,
         debate=debate,
         forecast=forecast,

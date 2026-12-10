@@ -1,0 +1,2647 @@
+{
+ "version": 1,
+ "saved_at": "2026-12-10T04:55:07+00:00",
+ "ticker": "ICICIBANK.NS",
+ "metrics": {
+  "last_close": 1667.199951171875,
+  "ret_1w": 1.4729124267726768,
+  "ret_4w": 6.082971307650675,
+  "ret_12w": 20.418920272435905,
+  "index_ret_4w": 2.4563387923795643,
+  "excess_4w": 3.626632515271111,
+  "high_52w": 1685.0999755859375,
+  "low_52w": 1195.8187255859375,
+  "pct_from_high": -1.0622529626373223,
+  "vol_annual": 27.579934128507837,
+  "as_of": "2026-12-10"
+ },
+ "history": [
+  [
+   "2025-11-21",
+   1358.0509033203125
+  ],
+  [
+   "2025-11-24",
+   1356.960205078125
+  ],
+  [
+   "2025-11-25",
+   1346.4488525390625
+  ],
+  [
+   "2025-11-26",
+   1363.5050048828125
+  ],
+  [
+   "2025-11-27",
+   1380.5611572265625
+  ],
+  [
+   "2025-11-28",
+   1377.189697265625
+  ],
+  [
+   "2025-12-01",
+   1378.478759765625
+  ],
+  [
+   "2025-12-02",
+   1361.521728515625
+  ],
+  [
+   "2025-12-03",
+   1379.8670654296875
+  ],
+  [
+   "2025-12-04",
+   1375.1070556640625
+  ],
+  [
+   "2025-12-05",
+   1380.858642578125
+  ],
+  [
+   "2025-12-08",
+   1377.98291015625
+  ],
+  [
+   "2025-12-09",
+   1363.7032470703125
+  ],
+  [
+   "2025-12-10",
+   1352.2001953125
+  ],
+  [
+   "2025-12-11",
+   1348.63037109375
+  ],
+  [
+   "2025-12-12",
+   1354.5802001953125
+  ],
+  [
+   "2025-12-15",
+   1353.786865234375
+  ],
+  [
+   "2025-12-16",
+   1354.5802001953125
+  ],
+  [
+   "2025-12-17",
+   1341.0938720703125
+  ],
+  [
+   "2025-12-18",
+   1345.4571533203125
+  ],
+  [
+   "2025-12-19",
+   1342.7796630859375
+  ],
+  [
+   "2025-12-22",
+   1357.059326171875
+  ],
+  [
+   "2025-12-23",
+   1351.605224609375
+  ],
+  [
+   "2025-12-24",
+   1348.43212890625
+  ],
+  [
+   "2025-12-26",
+   1339.110595703125
+  ],
+  [
+   "2025-12-29",
+   1332.070068359375
+  ],
+  [
+   "2025-12-30",
+   1331.276611328125
+  ],
+  [
+   "2025-12-31",
+   1331.67333984375
+  ],
+  [
+   "2026-01-01",
+   1326.8143310546875
+  ],
+  [
+   "2026-01-02",
+   1344.06884765625
+  ],
+  [
+   "2026-01-05",
+   1360.0341796875
+  ],
+  [
+   "2026-01-06",
+   1399.4022216796875
+  ],
+  [
+   "2026-01-07",
+   1415.7642822265625
+  ],
+  [
+   "2026-01-08",
+   1423.00341796875
+  ],
+  [
+   "2026-01-09",
+   1392.56005859375
+  ],
+  [
+   "2026-01-12",
+   1401.286376953125
+  ],
+  [
+   "2026-01-13",
+   1424.9866943359375
+  ],
+  [
+   "2026-01-14",
+   1406.5421142578125
+  ],
+  [
+   "2026-01-15",
+   1406.5421142578125
+  ],
+  [
+   "2026-01-16",
+   1399.0057373046875
+  ],
+  [
+   "2026-01-19",
+   1369.05810546875
+  ],
+  [
+   "2026-01-20",
+   1364.29833984375
+  ],
+  [
+   "2026-01-21",
+   1337.7222900390625
+  ],
+  [
+   "2026-01-22",
+   1334.2515869140625
+  ],
+  [
+   "2026-01-23",
+   1332.169189453125
+  ],
+  [
+   "2026-01-27",
+   1350.0186767578125
+  ],
+  [
+   "2026-01-28",
+   1356.2659912109375
+  ],
+  [
+   "2026-01-29",
+   1372.0330810546875
+  ],
+  [
+   "2026-01-30",
+   1343.672119140625
+  ],
+  [
+   "2026-02-02",
+   1341.4906005859375
+  ],
+  [
+   "2026-02-03",
+   1378.08203125
+  ],
+  [
+   "2026-02-04",
+   1396.625732421875
+  ],
+  [
+   "2026-02-05",
+   1384.8251953125
+  ],
+  [
+   "2026-02-06",
+   1394.344970703125
+  ],
+  [
+   "2026-02-09",
+   1384.626953125
+  ],
+  [
+   "2026-02-10",
+   1394.7415771484375
+  ],
+  [
+   "2026-02-11",
+   1394.344970703125
+  ],
+  [
+   "2026-02-12",
+   1418.045166015625
+  ],
+  [
+   "2026-02-13",
+   1402.77392578125
+  ],
+  [
+   "2026-02-16",
+   1399.7989501953125
+  ],
+  [
+   "2026-02-17",
+   1395.7332763671875
+  ],
+  [
+   "2026-02-18",
+   1396.4273681640625
+  ],
+  [
+   "2026-02-19",
+   1377.189697265625
+  ],
+  [
+   "2026-02-20",
+   1382.8419189453125
+  ],
+  [
+   "2026-02-23",
+   1387.7010498046875
+  ],
+  [
+   "2026-02-24",
+   1373.2230224609375
+  ],
+  [
+   "2026-02-25",
+   1388.791748046875
+  ],
+  [
+   "2026-02-26",
+   1393.155029296875
+  ],
+  [
+   "2026-02-27",
+   1367.3724365234375
+  ],
+  [
+   "2026-03-02",
+   1362.5133056640625
+  ],
+  [
+   "2026-03-04",
+   1353.9852294921875
+  ],
+  [
+   "2026-03-05",
+   1346.2503662109375
+  ],
+  [
+   "2026-03-06",
+   1302.419921875
+  ],
+  [
+   "2026-03-09",
+   1267.7125244140625
+  ],
+  [
+   "2026-03-10",
+   1300.9324951171875
+  ],
+  [
+   "2026-03-11",
+   1283.777099609375
+  ],
+  [
+   "2026-03-12",
+   1255.9119873046875
+  ],
+  [
+   "2026-03-13",
+   1244.3099365234375
+  ],
+  [
+   "2026-03-16",
+   1262.258544921875
+  ],
+  [
+   "2026-03-17",
+   1277.9263916015625
+  ],
+  [
+   "2026-03-18",
+   1278.521484375
+  ],
+  [
+   "2026-03-19",
+   1239.6490478515625
+  ],
+  [
+   "2026-03-20",
+   1234.9884033203125
+  ],
+  [
+   "2026-03-23",
+   1212.4781494140625
+  ],
+  [
+   "2026-03-24",
+   1240.7398681640625
+  ],
+  [
+   "2026-03-25",
+   1249.1688232421875
+  ],
+  [
+   "2026-03-27",
+   1223.4854736328125
+  ],
+  [
+   "2026-03-30",
+   1195.8187255859375
+  ],
+  [
+   "2026-04-01",
+   1202.561767578125
+  ],
+  [
+   "2026-04-02",
+   1205.635986328125
+  ],
+  [
+   "2026-04-06",
+   1221.10546875
+  ],
+  [
+   "2026-04-07",
+   1235.0875244140625
+  ],
+  [
+   "2026-04-08",
+   1298.2550048828125
+  ],
+  [
+   "2026-04-09",
+   1270.58837890625
+  ],
+  [
+   "2026-04-10",
+   1310.848876953125
+  ],
+  [
+   "2026-04-13",
+   1339.8046875
+  ],
+  [
+   "2026-04-15",
+   1336.829833984375
+  ],
+  [
+   "2026-04-16",
+   1334.2515869140625
+  ],
+  [
+   "2026-04-17",
+   1335.540771484375
+  ],
+  [
+   "2026-04-20",
+   1344.862060546875
+  ],
+  [
+   "2026-04-21",
+   1376.79296875
+  ],
+  [
+   "2026-04-22",
+   1356.166748046875
+  ],
+  [
+   "2026-04-23",
+   1336.730712890625
+  ],
+  [
+   "2026-04-24",
+   1315.1129150390625
+  ],
+  [
+   "2026-04-27",
+   1303.114013671875
+  ],
+  [
+   "2026-04-28",
+   1281.1988525390625
+  ],
+  [
+   "2026-04-29",
+   1270.290771484375
+  ],
+  [
+   "2026-04-30",
+   1252.8380126953125
+  ],
+  [
+   "2026-05-04",
+   1260.1761474609375
+  ],
+  [
+   "2026-05-05",
+   1240.839111328125
+  ],
+  [
+   "2026-05-06",
+   1268.8033447265625
+  ],
+  [
+   "2026-05-07",
+   1268.3074951171875
+  ],
+  [
+   "2026-05-08",
+   1254.226318359375
+  ],
+  [
+   "2026-05-11",
+   1255.8128662109375
+  ],
+  [
+   "2026-05-12",
+   1229.93115234375
+  ],
+  [
+   "2026-05-13",
+   1225.2703857421875
+  ],
+  [
+   "2026-05-14",
+   1235.5833740234375
+  ],
+  [
+   "2026-05-15",
+   1234.095947265625
+  ],
+  [
+   "2026-05-18",
+   1240.6407470703125
+  ],
+  [
+   "2026-05-19",
+   1230.4268798828125
+  ],
+  [
+   "2026-05-20",
+   1226.9561767578125
+  ],
+  [
+   "2026-05-21",
+   1232.41015625
+  ],
+  [
+   "2026-05-22",
+   1253.73046875
+  ],
+  [
+   "2026-05-25",
+   1281.0006103515625
+  ],
+  [
+   "2026-05-26",
+   1268.4066162109375
+  ],
+  [
+   "2026-05-27",
+   1262.0601806640625
+  ],
+  [
+   "2026-05-29",
+   1245.896484375
+  ],
+  [
+   "2026-06-01",
+   1229.3360595703125
+  ],
+  [
+   "2026-06-02",
+   1216.3455810546875
+  ],
+  [
+   "2026-06-03",
+   1231.6168212890625
+  ],
+  [
+   "2026-06-04",
+   1241.2357177734375
+  ],
+  [
+   "2026-06-05",
+   1251.548828125
+  ],
+  [
+   "2026-06-08",
+   1239.748291015625
+  ],
+  [
+   "2026-06-09",
+   1264.3409423828125
+  ],
+  [
+   "2026-06-10",
+   1282.488037109375
+  ],
+  [
+   "2026-06-11",
+   1305.9898681640625
+  ],
+  [
+   "2026-06-12",
+   1329.5909423828125
+  ],
+  [
+   "2026-06-15",
+   1316.501220703125
+  ],
+  [
+   "2026-06-16",
+   1323.145263671875
+  ],
+  [
+   "2026-06-17",
+   1325.6243896484375
+  ],
+  [
+   "2026-06-18",
+   1331.078369140625
+  ],
+  [
+   "2026-06-19",
+   1335.2431640625
+  ],
+  [
+   "2026-06-22",
+   1341.0938720703125
+  ],
+  [
+   "2026-06-23",
+   1327.11181640625
+  ],
+  [
+   "2026-06-24",
+   1362.11669921875
+  ],
+  [
+   "2026-06-25",
+   1375.9005126953125
+  ],
+  [
+   "2026-06-29",
+   1375.9996337890625
+  ],
+  [
+   "2026-06-30",
+   1363.7032470703125
+  ],
+  [
+   "2026-07-01",
+   1368.264892578125
+  ],
+  [
+   "2026-07-02",
+   1388.2960205078125
+  ],
+  [
+   "2026-07-03",
+   1399.6007080078125
+  ],
+  [
+   "2026-07-06",
+   1414.9710693359375
+  ],
+  [
+   "2026-07-07",
+   1402.873046875
+  ],
+  [
+   "2026-07-08",
+   1369.05810546875
+  ],
+  [
+   "2026-07-09",
+   1369.1572265625
+  ],
+  [
+   "2026-07-10",
+   1389.48583984375
+  ],
+  [
+   "2026-07-13",
+   1397.716552734375
+  ],
+  [
+   "2026-07-14",
+   1395.9315185546875
+  ],
+  [
+   "2026-07-15",
+   1404.3604736328125
+  ],
+  [
+   "2026-07-16",
+   1406.34375
+  ],
+  [
+   "2026-07-17",
+   1432.2257080078125
+  ],
+  [
+   "2026-07-20",
+   1447.99267578125
+  ],
+  [
+   "2026-07-21",
+   1450.868408203125
+  ],
+  [
+   "2026-07-22",
+   1428.6556396484375
+  ],
+  [
+   "2026-07-23",
+   1422.606689453125
+  ],
+  [
+   "2026-07-24",
+   1420.9208984375
+  ],
+  [
+   "2026-07-27",
+   1433.6138916015625
+  ],
+  [
+   "2026-07-28",
+   1418.8385009765625
+  ],
+  [
+   "2026-07-29",
+   1425.879150390625
+  ],
+  [
+   "2026-07-30",
+   1421.91259765625
+  ],
+  [
+   "2026-07-31",
+   1423.4000244140625
+  ],
+  [
+   "2026-08-03",
+   1460.0
+  ],
+  [
+   "2026-08-04",
+   1454.5999755859375
+  ],
+  [
+   "2026-08-05",
+   1450.0999755859375
+  ],
+  [
+   "2026-08-06",
+   1457.5
+  ],
+  [
+   "2026-08-07",
+   1421.0
+  ],
+  [
+   "2026-08-10",
+   1431.800048828125
+  ],
+  [
+   "2026-08-11",
+   1429.5999755859375
+  ],
+  [
+   "2026-08-12",
+   1431.699951171875
+  ],
+  [
+   "2026-08-13",
+   1406.800048828125
+  ],
+  [
+   "2026-08-14",
+   1417.0
+  ],
+  [
+   "2026-08-17",
+   1415.300048828125
+  ],
+  [
+   "2026-08-18",
+   1412.0
+  ],
+  [
+   "2026-08-19",
+   1402.0
+  ],
+  [
+   "2026-08-20",
+   1411.9000244140625
+  ],
+  [
+   "2026-08-21",
+   1420.0
+  ],
+  [
+   "2026-08-24",
+   1415.0
+  ],
+  [
+   "2026-08-25",
+   1422.699951171875
+  ],
+  [
+   "2026-08-26",
+   1430.0
+  ],
+  [
+   "2026-08-27",
+   1443.0
+  ],
+  [
+   "2026-08-28",
+   1422.800048828125
+  ],
+  [
+   "2026-08-31",
+   1454.0
+  ],
+  [
+   "2026-09-01",
+   1438.0
+  ],
+  [
+   "2026-09-02",
+   1426.5
+  ],
+  [
+   "2026-09-03",
+   1430.0
+  ],
+  [
+   "2026-09-04",
+   1423.199951171875
+  ],
+  [
+   "2026-09-07",
+   1427.5
+  ],
+  [
+   "2026-09-08",
+   1399.4000244140625
+  ],
+  [
+   "2026-09-09",
+   1389.0999755859375
+  ],
+  [
+   "2026-09-10",
+   1384.5
+  ],
+  [
+   "2026-09-11",
+   1379.300048828125
+  ],
+  [
+   "2026-09-15",
+   1350.4000244140625
+  ],
+  [
+   "2026-09-16",
+   1358.800048828125
+  ],
+  [
+   "2026-09-17",
+   1347.5999755859375
+  ],
+  [
+   "2026-09-18",
+   1338.9000244140625
+  ],
+  [
+   "2026-09-21",
+   1345.0
+  ],
+  [
+   "2026-09-22",
+   1339.5999755859375
+  ],
+  [
+   "2026-09-23",
+   1340.0
+  ],
+  [
+   "2026-09-24",
+   1334.5
+  ],
+  [
+   "2026-09-25",
+   1326.800048828125
+  ],
+  [
+   "2026-09-28",
+   1302.0
+  ],
+  [
+   "2026-09-29",
+   1292.199951171875
+  ],
+  [
+   "2026-09-30",
+   1321.699951171875
+  ],
+  [
+   "2026-10-01",
+   1310.5999755859375
+  ],
+  [
+   "2026-10-05",
+   1332.0
+  ],
+  [
+   "2026-10-06",
+   1342.800048828125
+  ],
+  [
+   "2026-10-07",
+   1357.5
+  ],
+  [
+   "2026-10-08",
+   1349.0
+  ],
+  [
+   "2026-10-09",
+   1355.0
+  ],
+  [
+   "2026-10-12",
+   1340.0
+  ],
+  [
+   "2026-10-13",
+   1360.199951171875
+  ],
+  [
+   "2026-10-14",
+   1338.5999755859375
+  ],
+  [
+   "2026-10-15",
+   1389.4000244140625
+  ],
+  [
+   "2026-10-16",
+   1397.0
+  ],
+  [
+   "2026-10-19",
+   1381.0
+  ],
+  [
+   "2026-10-21",
+   1385.0
+  ],
+  [
+   "2026-10-22",
+   1398.5
+  ],
+  [
+   "2026-10-23",
+   1394.199951171875
+  ],
+  [
+   "2026-10-26",
+   1403.0
+  ],
+  [
+   "2026-10-27",
+   1386.9000244140625
+  ],
+  [
+   "2026-10-28",
+   1377.5999755859375
+  ],
+  [
+   "2026-10-29",
+   1386.5999755859375
+  ],
+  [
+   "2026-10-30",
+   1398.0
+  ],
+  [
+   "2026-11-02",
+   1387.4000244140625
+  ],
+  [
+   "2026-11-03",
+   1424.5
+  ],
+  [
+   "2026-11-04",
+   1424.0999755859375
+  ],
+  [
+   "2026-11-05",
+   1500.0
+  ],
+  [
+   "2026-11-06",
+   1571.199951171875
+  ],
+  [
+   "2026-11-09",
+   1589.0
+  ],
+  [
+   "2026-11-11",
+   1571.5999755859375
+  ],
+  [
+   "2026-11-12",
+   1590.0
+  ],
+  [
+   "2026-11-13",
+   1583.5999755859375
+  ],
+  [
+   "2026-11-16",
+   1585.0
+  ],
+  [
+   "2026-11-17",
+   1598.699951171875
+  ],
+  [
+   "2026-11-18",
+   1601.300048828125
+  ],
+  [
+   "2026-11-19",
+   1608.9000244140625
+  ],
+  [
+   "2026-11-20",
+   1640.0
+  ],
+  [
+   "2026-11-23",
+   1585.5
+  ],
+  [
+   "2026-11-25",
+   1640.0
+  ],
+  [
+   "2026-11-26",
+   1611.0
+  ],
+  [
+   "2026-11-27",
+   1593.4000244140625
+  ],
+  [
+   "2026-11-30",
+   1685.0999755859375
+  ],
+  [
+   "2026-12-01",
+   1646.0
+  ],
+  [
+   "2026-12-02",
+   1650.0
+  ],
+  [
+   "2026-12-03",
+   1643.0
+  ],
+  [
+   "2026-12-04",
+   1663.0
+  ],
+  [
+   "2026-12-07",
+   1652.199951171875
+  ],
+  [
+   "2026-12-08",
+   1666.5
+  ],
+  [
+   "2026-12-09",
+   1665.300048828125
+  ],
+  [
+   "2026-12-10",
+   1667.199951171875
+  ]
+ ],
+ "index_history": [
+  [
+   "2025-11-20",
+   26192.150390625
+  ],
+  [
+   "2025-11-21",
+   26068.150390625
+  ],
+  [
+   "2025-11-24",
+   25959.5
+  ],
+  [
+   "2025-11-25",
+   25884.80078125
+  ],
+  [
+   "2025-11-26",
+   26205.30078125
+  ],
+  [
+   "2025-11-27",
+   26215.55078125
+  ],
+  [
+   "2025-11-28",
+   26202.94921875
+  ],
+  [
+   "2025-12-01",
+   26175.75
+  ],
+  [
+   "2025-12-02",
+   26032.19921875
+  ],
+  [
+   "2025-12-03",
+   25986.0
+  ],
+  [
+   "2025-12-04",
+   26033.75
+  ],
+  [
+   "2025-12-05",
+   26186.44921875
+  ],
+  [
+   "2025-12-08",
+   25960.55078125
+  ],
+  [
+   "2025-12-09",
+   25839.650390625
+  ],
+  [
+   "2025-12-10",
+   25758.0
+  ],
+  [
+   "2025-12-11",
+   25898.55078125
+  ],
+  [
+   "2025-12-12",
+   26046.94921875
+  ],
+  [
+   "2025-12-15",
+   26027.30078125
+  ],
+  [
+   "2025-12-16",
+   25860.099609375
+  ],
+  [
+   "2025-12-17",
+   25818.55078125
+  ],
+  [
+   "2025-12-18",
+   25815.55078125
+  ],
+  [
+   "2025-12-19",
+   25966.400390625
+  ],
+  [
+   "2025-12-22",
+   26172.400390625
+  ],
+  [
+   "2025-12-23",
+   26177.150390625
+  ],
+  [
+   "2025-12-24",
+   26142.099609375
+  ],
+  [
+   "2025-12-26",
+   26042.30078125
+  ],
+  [
+   "2025-12-29",
+   25942.099609375
+  ],
+  [
+   "2025-12-30",
+   25938.849609375
+  ],
+  [
+   "2025-12-31",
+   26129.599609375
+  ],
+  [
+   "2026-01-01",
+   26146.55078125
+  ],
+  [
+   "2026-01-02",
+   26328.55078125
+  ],
+  [
+   "2026-01-05",
+   26250.30078125
+  ],
+  [
+   "2026-01-06",
+   26178.69921875
+  ],
+  [
+   "2026-01-07",
+   26140.75
+  ],
+  [
+   "2026-01-08",
+   25876.849609375
+  ],
+  [
+   "2026-01-09",
+   25683.30078125
+  ],
+  [
+   "2026-01-12",
+   25790.25
+  ],
+  [
+   "2026-01-13",
+   25732.30078125
+  ],
+  [
+   "2026-01-14",
+   25665.599609375
+  ],
+  [
+   "2026-01-16",
+   25694.349609375
+  ],
+  [
+   "2026-01-19",
+   25585.5
+  ],
+  [
+   "2026-01-20",
+   25232.5
+  ],
+  [
+   "2026-01-21",
+   25157.5
+  ],
+  [
+   "2026-01-22",
+   25289.900390625
+  ],
+  [
+   "2026-01-23",
+   25048.650390625
+  ],
+  [
+   "2026-01-27",
+   25175.400390625
+  ],
+  [
+   "2026-01-28",
+   25342.75
+  ],
+  [
+   "2026-01-29",
+   25418.900390625
+  ],
+  [
+   "2026-01-30",
+   25320.650390625
+  ],
+  [
+   "2026-02-02",
+   25088.400390625
+  ],
+  [
+   "2026-02-03",
+   25727.55078125
+  ],
+  [
+   "2026-02-04",
+   25776.0
+  ],
+  [
+   "2026-02-05",
+   25642.80078125
+  ],
+  [
+   "2026-02-06",
+   25693.69921875
+  ],
+  [
+   "2026-02-09",
+   25867.30078125
+  ],
+  [
+   "2026-02-10",
+   25935.150390625
+  ],
+  [
+   "2026-02-11",
+   25953.849609375
+  ],
+  [
+   "2026-02-12",
+   25807.19921875
+  ],
+  [
+   "2026-02-13",
+   25471.099609375
+  ],
+  [
+   "2026-02-16",
+   25682.75
+  ],
+  [
+   "2026-02-17",
+   25725.400390625
+  ],
+  [
+   "2026-02-18",
+   25819.349609375
+  ],
+  [
+   "2026-02-19",
+   25454.349609375
+  ],
+  [
+   "2026-02-20",
+   25571.25
+  ],
+  [
+   "2026-02-23",
+   25713.0
+  ],
+  [
+   "2026-02-24",
+   25424.650390625
+  ],
+  [
+   "2026-02-25",
+   25482.5
+  ],
+  [
+   "2026-02-26",
+   25496.55078125
+  ],
+  [
+   "2026-02-27",
+   25178.650390625
+  ],
+  [
+   "2026-03-02",
+   24865.69921875
+  ],
+  [
+   "2026-03-04",
+   24480.5
+  ],
+  [
+   "2026-03-05",
+   24765.900390625
+  ],
+  [
+   "2026-03-06",
+   24450.44921875
+  ],
+  [
+   "2026-03-09",
+   24028.05078125
+  ],
+  [
+   "2026-03-10",
+   24261.599609375
+  ],
+  [
+   "2026-03-11",
+   23866.849609375
+  ],
+  [
+   "2026-03-12",
+   23639.150390625
+  ],
+  [
+   "2026-03-13",
+   23151.099609375
+  ],
+  [
+   "2026-03-16",
+   23408.80078125
+  ],
+  [
+   "2026-03-17",
+   23581.150390625
+  ],
+  [
+   "2026-03-18",
+   23777.80078125
+  ],
+  [
+   "2026-03-19",
+   23002.150390625
+  ],
+  [
+   "2026-03-20",
+   23114.5
+  ],
+  [
+   "2026-03-23",
+   22512.650390625
+  ],
+  [
+   "2026-03-24",
+   22912.400390625
+  ],
+  [
+   "2026-03-25",
+   23306.44921875
+  ],
+  [
+   "2026-03-27",
+   22819.599609375
+  ],
+  [
+   "2026-03-30",
+   22331.400390625
+  ],
+  [
+   "2026-04-01",
+   22679.400390625
+  ],
+  [
+   "2026-04-02",
+   22713.099609375
+  ],
+  [
+   "2026-04-06",
+   22968.25
+  ],
+  [
+   "2026-04-07",
+   23123.650390625
+  ],
+  [
+   "2026-04-08",
+   23997.349609375
+  ],
+  [
+   "2026-04-09",
+   23775.099609375
+  ],
+  [
+   "2026-04-10",
+   24050.599609375
+  ],
+  [
+   "2026-04-13",
+   23842.650390625
+  ],
+  [
+   "2026-04-15",
+   24231.30078125
+  ],
+  [
+   "2026-04-16",
+   24196.75
+  ],
+  [
+   "2026-04-17",
+   24353.55078125
+  ],
+  [
+   "2026-04-20",
+   24364.849609375
+  ],
+  [
+   "2026-04-21",
+   24576.599609375
+  ],
+  [
+   "2026-04-22",
+   24378.099609375
+  ],
+  [
+   "2026-04-23",
+   24173.05078125
+  ],
+  [
+   "2026-04-24",
+   23897.94921875
+  ],
+  [
+   "2026-04-27",
+   24092.69921875
+  ],
+  [
+   "2026-04-28",
+   23995.69921875
+  ],
+  [
+   "2026-04-29",
+   24177.650390625
+  ],
+  [
+   "2026-04-30",
+   23997.55078125
+  ],
+  [
+   "2026-05-04",
+   24119.30078125
+  ],
+  [
+   "2026-05-05",
+   24032.80078125
+  ],
+  [
+   "2026-05-06",
+   24330.94921875
+  ],
+  [
+   "2026-05-07",
+   24326.650390625
+  ],
+  [
+   "2026-05-08",
+   24176.150390625
+  ],
+  [
+   "2026-05-11",
+   23815.849609375
+  ],
+  [
+   "2026-05-12",
+   23379.55078125
+  ],
+  [
+   "2026-05-13",
+   23412.599609375
+  ],
+  [
+   "2026-05-14",
+   23689.599609375
+  ],
+  [
+   "2026-05-15",
+   23643.5
+  ],
+  [
+   "2026-05-18",
+   23649.94921875
+  ],
+  [
+   "2026-05-19",
+   23618.0
+  ],
+  [
+   "2026-05-20",
+   23659.0
+  ],
+  [
+   "2026-05-21",
+   23654.69921875
+  ],
+  [
+   "2026-05-22",
+   23719.30078125
+  ],
+  [
+   "2026-05-25",
+   24031.69921875
+  ],
+  [
+   "2026-05-26",
+   23913.69921875
+  ],
+  [
+   "2026-05-27",
+   23907.150390625
+  ],
+  [
+   "2026-05-29",
+   23547.75
+  ],
+  [
+   "2026-06-01",
+   23382.599609375
+  ],
+  [
+   "2026-06-02",
+   23483.55078125
+  ],
+  [
+   "2026-06-03",
+   23405.599609375
+  ],
+  [
+   "2026-06-04",
+   23416.55078125
+  ],
+  [
+   "2026-06-05",
+   23366.69921875
+  ],
+  [
+   "2026-06-08",
+   23123.0
+  ],
+  [
+   "2026-06-09",
+   23242.099609375
+  ],
+  [
+   "2026-06-10",
+   23214.94921875
+  ],
+  [
+   "2026-06-11",
+   23161.599609375
+  ],
+  [
+   "2026-06-12",
+   23622.900390625
+  ],
+  [
+   "2026-06-15",
+   23853.900390625
+  ],
+  [
+   "2026-06-16",
+   23989.150390625
+  ],
+  [
+   "2026-06-17",
+   24085.69921875
+  ],
+  [
+   "2026-06-18",
+   24168.0
+  ],
+  [
+   "2026-06-19",
+   24013.099609375
+  ],
+  [
+   "2026-06-22",
+   24102.900390625
+  ],
+  [
+   "2026-06-23",
+   23824.099609375
+  ],
+  [
+   "2026-06-24",
+   24021.650390625
+  ],
+  [
+   "2026-06-25",
+   24056.0
+  ],
+  [
+   "2026-06-29",
+   23946.25
+  ],
+  [
+   "2026-06-30",
+   23865.75
+  ],
+  [
+   "2026-07-01",
+   24005.849609375
+  ],
+  [
+   "2026-07-02",
+   24175.69921875
+  ],
+  [
+   "2026-07-03",
+   24270.849609375
+  ],
+  [
+   "2026-07-06",
+   24430.349609375
+  ],
+  [
+   "2026-07-07",
+   24398.69921875
+  ],
+  [
+   "2026-07-08",
+   23882.05078125
+  ],
+  [
+   "2026-07-09",
+   23962.80078125
+  ],
+  [
+   "2026-07-10",
+   24206.900390625
+  ],
+  [
+   "2026-07-13",
+   24211.0
+  ],
+  [
+   "2026-07-14",
+   24052.05078125
+  ],
+  [
+   "2026-07-15",
+   24078.5
+  ],
+  [
+   "2026-07-16",
+   24072.75
+  ],
+  [
+   "2026-07-17",
+   24334.30078125
+  ],
+  [
+   "2026-07-20",
+   24238.5
+  ],
+  [
+   "2026-07-21",
+   24187.69921875
+  ],
+  [
+   "2026-07-22",
+   23996.25
+  ],
+  [
+   "2026-07-23",
+   23869.599609375
+  ],
+  [
+   "2026-07-24",
+   23767.44921875
+  ],
+  [
+   "2026-07-27",
+   23995.94921875
+  ],
+  [
+   "2026-07-28",
+   23985.349609375
+  ],
+  [
+   "2026-07-29",
+   24250.19921875
+  ],
+  [
+   "2026-07-30",
+   24317.150390625
+  ],
+  [
+   "2026-07-31",
+   24383.599609375
+  ],
+  [
+   "2026-08-03",
+   24774.30078125
+  ],
+  [
+   "2026-08-04",
+   24614.900390625
+  ],
+  [
+   "2026-08-05",
+   24624.650390625
+  ],
+  [
+   "2026-08-06",
+   24636.0
+  ],
+  [
+   "2026-08-07",
+   24570.650390625
+  ],
+  [
+   "2026-08-10",
+   24583.80078125
+  ],
+  [
+   "2026-08-11",
+   24471.69921875
+  ],
+  [
+   "2026-08-12",
+   24435.94921875
+  ],
+  [
+   "2026-08-13",
+   24395.849609375
+  ],
+  [
+   "2026-08-14",
+   24366.0
+  ],
+  [
+   "2026-08-17",
+   24287.650390625
+  ],
+  [
+   "2026-08-18",
+   24154.900390625
+  ],
+  [
+   "2026-08-19",
+   24078.30078125
+  ],
+  [
+   "2026-08-20",
+   24231.849609375
+  ],
+  [
+   "2026-08-21",
+   24252.0
+  ],
+  [
+   "2026-08-24",
+   24219.05078125
+  ],
+  [
+   "2026-08-25",
+   24334.55078125
+  ],
+  [
+   "2026-08-26",
+   24207.75
+  ],
+  [
+   "2026-08-27",
+   24090.849609375
+  ],
+  [
+   "2026-08-28",
+   24175.650390625
+  ],
+  [
+   "2026-08-31",
+   24080.400390625
+  ],
+  [
+   "2026-09-01",
+   24055.80078125
+  ],
+  [
+   "2026-09-02",
+   23914.44921875
+  ],
+  [
+   "2026-09-03",
+   23873.44921875
+  ],
+  [
+   "2026-09-04",
+   23897.69921875
+  ],
+  [
+   "2026-09-07",
+   23779.150390625
+  ],
+  [
+   "2026-09-08",
+   23635.099609375
+  ],
+  [
+   "2026-09-09",
+   23431.5
+  ],
+  [
+   "2026-09-10",
+   23477.80078125
+  ],
+  [
+   "2026-09-11",
+   23398.099609375
+  ],
+  [
+   "2026-09-15",
+   23118.599609375
+  ],
+  [
+   "2026-09-16",
+   23217.599609375
+  ],
+  [
+   "2026-09-17",
+   23270.599609375
+  ],
+  [
+   "2026-09-18",
+   23346.400390625
+  ],
+  [
+   "2026-09-21",
+   23414.30078125
+  ],
+  [
+   "2026-09-22",
+   23329.0
+  ],
+  [
+   "2026-09-23",
+   23446.80078125
+  ],
+  [
+   "2026-09-24",
+   23063.099609375
+  ],
+  [
+   "2026-09-25",
+   23140.5
+  ],
+  [
+   "2026-09-28",
+   22780.25
+  ],
+  [
+   "2026-09-29",
+   22716.19921875
+  ],
+  [
+   "2026-09-30",
+   22620.44921875
+  ],
+  [
+   "2026-10-01",
+   22421.94921875
+  ],
+  [
+   "2026-10-05",
+   22555.75
+  ],
+  [
+   "2026-10-06",
+   22776.099609375
+  ],
+  [
+   "2026-10-07",
+   22603.05078125
+  ],
+  [
+   "2026-10-08",
+   22231.80078125
+  ],
+  [
+   "2026-10-09",
+   22520.44921875
+  ],
+  [
+   "2026-10-12",
+   22363.349609375
+  ],
+  [
+   "2026-10-13",
+   22721.94921875
+  ],
+  [
+   "2026-10-14",
+   22622.69921875
+  ],
+  [
+   "2026-10-15",
+   22997.349609375
+  ],
+  [
+   "2026-10-16",
+   23146.150390625
+  ],
+  [
+   "2026-10-19",
+   22888.94921875
+  ],
+  [
+   "2026-10-21",
+   22811.349609375
+  ],
+  [
+   "2026-10-22",
+   22687.650390625
+  ],
+  [
+   "2026-10-23",
+   22600.0
+  ],
+  [
+   "2026-10-26",
+   22753.19921875
+  ],
+  [
+   "2026-10-27",
+   22749.75
+  ],
+  [
+   "2026-10-28",
+   22698.849609375
+  ],
+  [
+   "2026-10-29",
+   22936.75
+  ],
+  [
+   "2026-10-30",
+   23053.099609375
+  ],
+  [
+   "2026-11-02",
+   23440.80078125
+  ],
+  [
+   "2026-11-03",
+   23810.849609375
+  ],
+  [
+   "2026-11-04",
+   23960.599609375
+  ],
+  [
+   "2026-11-05",
+   24536.599609375
+  ],
+  [
+   "2026-11-06",
+   25030.349609375
+  ],
+  [
+   "2026-11-09",
+   25044.650390625
+  ],
+  [
+   "2026-11-11",
+   25255.05078125
+  ],
+  [
+   "2026-11-12",
+   25299.349609375
+  ],
+  [
+   "2026-11-13",
+   25144.30078125
+  ],
+  [
+   "2026-11-16",
+   25291.099609375
+  ],
+  [
+   "2026-11-17",
+   25387.400390625
+  ],
+  [
+   "2026-11-18",
+   25227.94921875
+  ],
+  [
+   "2026-11-19",
+   25514.30078125
+  ],
+  [
+   "2026-11-20",
+   25800.599609375
+  ],
+  [
+   "2026-11-23",
+   25349.650390625
+  ],
+  [
+   "2026-11-25",
+   25819.25
+  ],
+  [
+   "2026-11-26",
+   25884.5
+  ],
+  [
+   "2026-11-27",
+   25607.19921875
+  ],
+  [
+   "2026-11-30",
+   26150.55078125
+  ],
+  [
+   "2026-12-01",
+   25893.25
+  ],
+  [
+   "2026-12-02",
+   25670.0
+  ],
+  [
+   "2026-12-03",
+   25648.5
+  ],
+  [
+   "2026-12-04",
+   25698.900390625
+  ],
+  [
+   "2026-12-07",
+   25921.19921875
+  ],
+  [
+   "2026-12-08",
+   25935.349609375
+  ],
+  [
+   "2026-12-09",
+   25963.349609375
+  ],
+  [
+   "2026-12-10",
+   25875.400390625
+  ]
+ ],
+ "evidence": [
+  {
+   "id": "P1",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "ICICI Bank (ICICIBANK.NS) closed at INR 1667.20 on 2026-12-10.",
+   "url": "https://finance.yahoo.com/quote/ICICIBANK.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "P2",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "ICICI Bank returned 1.47% over the last 1 week (5 trading days).",
+   "url": "https://finance.yahoo.com/quote/ICICIBANK.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "P3",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "Over the last 4 weeks (20 trading days) ICICI Bank returned 6.08% versus 2.46% for the NIFTY 50, a difference of 3.63 percentage points.",
+   "url": "https://finance.yahoo.com/quote/ICICIBANK.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "P4",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "ICICI Bank returned 20.42% over the last 12 weeks (60 trading days).",
+   "url": "https://finance.yahoo.com/quote/ICICIBANK.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "P5",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "Over the last 52 weeks ICICI Bank traded between INR 1195.82 and INR 1685.10; the latest close is -1.06% from the 52-week high.",
+   "url": "https://finance.yahoo.com/quote/ICICIBANK.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "P6",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "The annualised volatility of ICICI Bank over the last 60 trading days is 27.58%.",
+   "url": "https://finance.yahoo.com/quote/ICICIBANK.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "P7",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "ICICI Bank trades at a trailing P/E ratio of 20.30.",
+   "url": "https://finance.yahoo.com/quote/ICICIBANK.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "P8",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "ICICI Bank is classified in the Financial Services sector.",
+   "url": "https://finance.yahoo.com/quote/ICICIBANK.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "N1",
+   "kind": "news",
+   "source_name": "Business Insider",
+   "text": "ICICI Bank Limited (IBN) Stock Price and Data",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvbm9Tc19uWnZnd0JZTnFyNHBUeXI0clU3VmtURWQ0SkpJNzlDR09zaEpkaGlJRlJIRmNjZ19oRTYtTkU4NVU1dHQ0cTFVREM1QWc0aW5sdUdOMTRzSlZlV1loY2pHajJvdTFpOGZB?oc=5",
+   "published_at": "2026-12-09T22:10:50Z",
+   "title": "ICICI Bank Limited (IBN) Stock Price and Data"
+  },
+  {
+   "id": "N2",
+   "kind": "news",
+   "source_name": "Asia Insurance Post",
+   "text": "AM Best upgrades credit ratings of ICICI Lombard General Insurance",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5jZW45alF4MDk5blZSekxUVDlfYllZTU1LMWM2SXNrMFB4c2w2cW8xeGNab0ttclBMV2lpendYQzJZdkN2QWxab1ZGT042bDdXdENjQlhLMA?oc=5",
+   "published_at": "2026-12-09T18:54:39Z",
+   "title": "AM Best upgrades credit ratings of ICICI Lombard General Insurance"
+  },
+  {
+   "id": "N3",
+   "kind": "news",
+   "source_name": "scanx.trade",
+   "text": "Chatterbox Technologies approves opening of current accounts with ICICI Bank",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPckg2SWRSZU54YURNaF9BZlBxdElOM0YxTEJJaF9heXIxV2YyOVZZandzZUp4bWpJdzhKN2stR2l1Z0ZKallkRlRrRkF1VXFQbUExenVkWEV0SzFtTXJzaDdEcXhaNDVsZWxmUW1OcGVDc1NfUlBFU1hRS09rU0VxSmk2NE1HcUFDYXJFWGpNWk95bEhNWFpiYzFHcDdnVjdLVlloQTJLRzJuZk8wbjJVSEZjRWVWdEFub0QwbEd1Wi1wdDQ?oc=5",
+   "published_at": "2026-12-09T15:16:51Z",
+   "title": "Chatterbox Technologies approves opening of current accounts with ICICI Bank"
+  },
+  {
+   "id": "N4",
+   "kind": "news",
+   "source_name": "Livemint",
+   "text": "HDFC, ICICI, Canara Bank to cut SMS alerts on small payments from January 2027: How to keep up with all transactions",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPb1pYNlY2SWNnbGI1SDZ6bG9VQ3kwbGsxcGpteEMyMFhOUXBJUVA3LTVQeUxlZ1U0WlVwc045NVdTQXZpSkl1dEw5X0JYWjVxbkdncGRIR0FTTDRsU3JrOWNpVnpGNGpZTmo5Vm5HaXVuNXZhYk9QaXZzMGYwcFhPTHNTNUxvNUx0V1B1MFgtc1NQRzRfR2Y2VUM1RXU4eXBzR04ycXdaSkl6d3BYYmwyQUFZcURUSEJDemt5TVZKME9aZFZiZERDdkktSC03WmZmWVZlR3JzdGRyM2duTkh4bUp5MkY3dnpMUFRzOV9WT1YxX1Exc0hr0gH8AUFVX3lxTE5VVzZ6VVppdkI2YnBUNTNYLUd5aXZ6Y08tbjk1VVczdl9vR0wxd3dmRkdjanljWXFyVDBNWEV6dDRYaDJ5Nk5NNUs4MkJZekdQQkpmYVNzYmlPZ0MyeE9LdDFKS0VwM1piaWMzMVFyZ0pkQ0hPT0d4WENON3hyejZEeWpPRFhnYVVwbzUwVkcxWDJMRy1fWlAxa0Q1VXNKcnVaQVdDRFdZdFNLM3VlSEFmenI4OVVZTnhmZnBmcXhxUEpJMml3UmI3cHk1TjZYcUVzd3QwRFQwUXBiVUFFc20tb1g5QmxvdndUTmhHMFp5dEtiVkRmeFM5ejBnZA?oc=5",
+   "published_at": "2026-12-09T11:40:48Z",
+   "title": "HDFC, ICICI, Canara Bank to cut SMS alerts on small payments from January 2027: How to keep up with all transactions"
+  },
+  {
+   "id": "N5",
+   "kind": "news",
+   "source_name": "LinkedIn",
+   "text": "ICICI Bank revises FD rates: Check latest interest rates for senior citizens, general depositors - CNBC TV18",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTWMzdm03OXUzam1lM3VZeEh6LUtEQjk0SmIxeVRxeFNOc2tNS0FWUUNQTkQ0SHdfY0JMemd3RW1MMVVQSFRmLVpUOUFoTGJ1NWlqNFU3NHpnQXdpY25rbzh2ek12b01rZjBERUxpdU9iTzFDQzBBczhyZVBidk1hd01VRmNIUy1YVVMzRDhSaktZcEpsbG02TVpxNWhuTjVMX19QZUFobTVNNmUtakRsclJxei1pQQ?oc=5",
+   "published_at": "2026-12-09T11:34:41Z",
+   "title": "ICICI Bank revises FD rates: Check latest interest rates for senior citizens, general depositors - CNBC TV18"
+  },
+  {
+   "id": "N6",
+   "kind": "news",
+   "source_name": "CNBC TV18",
+   "text": "ICICI Bank revises FD rates: Check latest interest rates for senior citizens, general depositors",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUGFqRkRHRlFqU2FHdW5QZ1ZuY2tEODJkMlVQeVVfdWE2ZDFHUmtKaGhGd005NWJsNVhwQkg0TEk5WXhHMW9vRS15al9icDdIaWtLN09DbTdoSDhtamdBbG1JUXoxbVBuUHZVcTByWFlDcm5OSUQ4NDRlUTNKS2UzaXFIVTFULVdZQ0xFU3RabzRDbXRyNGppV3FBRXlCSUlUbmVJNzEzYks5eVRSYkxhdm1PZzJxY3BfcFp5ZF9aY1BjNlU2MkRmUjUtYy0wUnZuUzJCRXkybVNUUnlOcWRvX2hyb9IB6AFBVV95cUxPNEYwWk9kMHNxU0dqQ1d6WjBnRUFrT09GUnpWN2hqZExnTmQwX0lRWXNpT1NDMTJuTHFzTTlVZXNpRjNOQXM3NjY5TEhKenNncVBwSW8wZm9xeHFjLUJVNG8waVQtNmo5anFzbjFJUlE3aGpjaHJhWmZ0alZzb1ktaC1xVlhUTk9UOGRKU0d4ZGdYT1YwUm1PeEVyMmctbkp3b3BxM1RGLTByRXg1V2ZzS0xSQnM3WnhlMmNQaUpQLUM2S2xBY2dZZUduc0NjXzk2LUIxRE4yMEpiajg1X1BCNXBkUDBPRXpz?oc=5",
+   "published_at": "2026-12-09T11:28:31Z",
+   "title": "ICICI Bank revises FD rates: Check latest interest rates for senior citizens, general depositors"
+  },
+  {
+   "id": "N7",
+   "kind": "news",
+   "source_name": "MarketsMojo",
+   "text": "ICICI Bank Ltd. is Rated Strong Buy",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSndBRHNmUlVuenVNOXptOWxIcXhIeDlNVUo0SVNvZElqY1VnaXVOQktGZElfOUphUjlQSjlyc1U1b1MyX3l0RFNidkRDV0xaNkVEUGEwUmdfNnVEOFFmSzhnVFlGZWJaUGl1WHczUGxtZVo5UkJ0TzNqTkV3N3B3NWJFU2dpVkZ1SHM1Y1lMSGhNSmY0ZnhsTWl2dDI?oc=5",
+   "published_at": "2026-12-09T10:46:17Z",
+   "title": "ICICI Bank Ltd. is Rated Strong Buy"
+  },
+  {
+   "id": "N8",
+   "kind": "news",
+   "source_name": "MarketsMojo",
+   "text": "Broad-Based Technical Strength Lifts ICICI Bank Ltd. to 52-Week High of Rs 1681.6",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWUQwZDcwbkdRRkFtRnJ3MzBxdEpUOUdlRThZeE5SZUVBYnRyNEZEWjdZaEhoQzYzRThSc3FDZ2g3QnNaUE8zbW1ib0wzYXlZYzZuVXh1RUdYSFUwN0xYT0I3X1c5NEFGNy1PdlR1ZjFVQjNjeTY2cFE1V1hlR3ExRk1pUHduZ0t3VVMzYnFtZTR2S1ZWVUdmTkh5eGV3aXBKclR1Q0FYcy1xWVV3eDBiTHJtZnFwU3hGMUR3?oc=5",
+   "published_at": "2026-12-09T10:46:16Z",
+   "title": "Broad-Based Technical Strength Lifts ICICI Bank Ltd. to 52-Week High of Rs 1681.6"
+  },
+  {
+   "id": "N9",
+   "kind": "news",
+   "source_name": "MarketWatch",
+   "text": "ICICI Bank advances Wednesday, underperforms competitors",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaXFZT2xjeEQwWnM4UTYyR0YwTG93d19xSTB1ajVsT0R3elFfeEp6N0hVbzUyaW92aVY2eVp2cmVtQnBlRGhHQ05JREFNZkRoempwYV9vTjJITTdvd0ZsMVJwU1V6dUhiWE8yVkVrTTg5VjZYY1hRMGhaUHJ1MHh2cm5PQWxrZlo4Vy03d3J6YVk4Y2tLSDBNYmhfSDNlb0twYUh0MUF5OEdZSll5R2ZycXpZMGJRS2NaNGtfc1hPZFpRME1LeThGTV81alFBdw?oc=5",
+   "published_at": "2026-12-09T10:32:00Z",
+   "title": "ICICI Bank advances Wednesday, underperforms competitors"
+  },
+  {
+   "id": "N10",
+   "kind": "news",
+   "source_name": "India Today",
+   "text": "From ICICI to Canara Bank: 6 banks hike FD rates, senior citizens get up to 7.75%",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQdkNnMG9Lam5iUDYyV1E3SmNCOVNrYngwalA2MThCUFZvNnNBU3B2SUVtaURtZ0tlcVV5UHFvRnhRMDFSamtuejFqM1dZUlc4YlUzYUhmaDhXLWRERDFRU1lGOFFpZzBnamkxNkRadHYyVEhldmxGQVQxSjlZd0pwWGlhZlpfX2U5VXZWR242bmxWVmZFUUl6WC0wb1VmZTM1RjY0bDhYaG9QYVp4VEFseEQ2YWtlc1dhYTdFcUlVdVVubnRCTktDYWg2MnBIeEF5NWRVTG83VEJUV3h1aE5KN1QtcU4zbE5KTUhxMTFaa1FpcEo4U3fSAfsBQVVfeXFMT1gyd1BtRXplYmtPdGVMakV3cjYxaXIybm01VDVrQjlZb1RCbjRyb1RQWGVURDJGdEpGbTFnSnFOSlRhLVUwd2wtZG1maWgtdmVsMnJUTEQ0RnR5bEJIdnAxRWZEUnRrNW9BQjBuUGE4cmtVcDRTVEdWdUFsMXktdW4tclA3WnRYTVpZMWhVWm5CS3F1MkZSeGs5Z3RFT2JEWjZuaFdTR2VpRnRyYnJIWmdnVXpZdmVtQXd4SXpIdU9tTk9UTks0MnJ4OGNrd2xNQ09zbW9Ca0NvSi1GWEY3X28xaTdlWTY5djI4dzg3amxkaU12LUJKNkNUNFk?oc=5",
+   "published_at": "2026-12-09T06:40:39Z",
+   "title": "From ICICI to Canara Bank: 6 banks hike FD rates, senior citizens get up to 7.75%"
+  },
+  {
+   "id": "N11",
+   "kind": "news",
+   "source_name": "Livemint",
+   "text": "Bank holiday today, 9 December Wed: SBI, HDFC, ICICI Bank branches closed in this state \u2013 Know why and when they reopen",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOSjZ0Z01ZTlUyNEpsMjd3RGZZYzN4d0tOM0QxOVNvcUV4WC05UXlBRjJwb3MtV0NBTk9hTHRsN3RYZzgwMG1GcGdOd21xWkJnS0ZMLUtlZ09SMndWQ1dPMEJFTnFJMWZXWTZ0OXRiRUp0LXFVdGlickg5eE1iYVFRbXJ2elh5Zm9VVTdPYUV6NHFBUVl0cVowQzVZbW81V042RXBBTmxDM2lwMDhRLVVYLUk5VHk4S1Ftc3B0SU90Tm9Kay1RNEk1WTU2TmhwOEhlT2tZa0NaTHl6TURNWjZmREVyU18xY3BBNFl4QzlzU1cxQVVPZ0dobzZ5M2JUQzMtSlAwOG1IUldwZ1JxY2fSAZMCQVVfeXFMUGdJcWMzOW5NNkR1MnZ2cGZ5cUFxaDJkOVdyWkowS2VnZTNnbG5takZwb0xscE5aM29sOTNTSHZUZ1dxbkJKcHlVSDVpMzUtSFdseXRwUmNFTkx5aTRVT0IydGR1S3lLdFFWRi1tVDlPb3BRVkk5dHJxNVEwSjViaFdUVWR0NzFfZnVtSlB4dWktNFlWaGVZT3BwWnJNOXRCczBMVURkX2pfLXJyRDFZWXQyeDdQYkdFZjg2RHdEc2dWVUZQa09WZzdWME5Ec3Q0LUFYM1FjT0hXR0QxR3B4cHk1dTJuN3ZFQjdoaU54YUFIamoyLVNxdVJKOVdyOG9LY2V2Z1FQNW1QOXN6aTV1SFlXY2s?oc=5",
+   "published_at": "2026-12-09T01:42:38Z",
+   "title": "Bank holiday today, 9 December Wed: SBI, HDFC, ICICI Bank branches closed in this state \u2013 Know why and when they reopen"
+  },
+  {
+   "id": "N12",
+   "kind": "news",
+   "source_name": "\u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
+   "text": "Not SBI, Not ICICI Bank: YES Securities Picks 4 Bank Stocks With Up To 37% Upside",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1uSWhDaU9Yd2N2VERMZFZOYXEtZk9BNUVITkRvUHdCWXhDcnU1aTYtcElHMlhQaE55eVZjdWFBc2l1MGdoYXpQV0RfUG0tczVxTTBZ?oc=5",
+   "published_at": "2026-12-09T01:23:48Z",
+   "title": "Not SBI, Not ICICI Bank: YES Securities Picks 4 Bank Stocks With Up To 37% Upside"
+  },
+  {
+   "id": "N13",
+   "kind": "news",
+   "source_name": "Yahoo Finance",
+   "text": "The Zacks Analyst Blog Highlights ICICI Bank, ParkerHannifin and Quanta Services",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR3N6RUw3bnB4Nm1WYlZCMi1pU2RLa3dXSDdsdDJyUlozM3pka2ptVmloTG9FMjlwRkpVajB6WkRuQU5IR1hWb2lScUxxNzJmbnRzUXJHUG16b1ZQNzVRWFZTY2Y1R1lORFpXa3BwRElWNll6SVhzdmh1eXlZVzBXZ3BuR3pvd3Q3Q0NnUThKVkR1UHpIclZERXFsQ0tWaVV6UUE?oc=5",
+   "published_at": "2026-12-08T14:00:00Z",
+   "title": "The Zacks Analyst Blog Highlights ICICI Bank, ParkerHannifin and Quanta Services"
+  },
+  {
+   "id": "N14",
+   "kind": "news",
+   "source_name": "Outlook Money",
+   "text": "ICICI Bank To Stop SMS Alerts For These Transactions From January 7",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNV3RYZ2p0c1lmeHpQcGZKUWtqVUU0Y0hYQjMtRTQzYUpxb0JDVDBaenBJMU11elpOcFhoZTJkYXhuY0dhOVcwYUJDV290MWltdWF4UTRVUUlZRy1teTRZM0VBTmFtZVUzYzJLT0lyV1VId0JJYmVmNGM4Uk1vY2hyckcwczBTVHdRZ0ZtU2dzNXZHbmdDX3FtU0RhRVlxOFZ5YVVuQTZtRdIBtAFBVV95cUxQTXNmWlJzbVlOXzdGQXZkbjFXZHpJcmhlMW9BSU82eFR5eFhvWGhjU0pUdWNDUjRvZnptQVhiUmsxMHZCMDJLU3ZicWU0SW1qWVlGWlh2WHgyNEloQUJ5Z1didERWeU9vc0FEWWVERHo2NlZqaXJhQmRUYWVCTGdhWUtlbXZZTE0yeDZ6dEdzdklzTkJjYnc0Q3JKT0I1QnlHWGJhVWUzamJ4S2ZXdEk4SnQ2eEo?oc=5",
+   "published_at": "2026-12-08T10:41:18Z",
+   "title": "ICICI Bank To Stop SMS Alerts For These Transactions From January 7"
+  },
+  {
+   "id": "N15",
+   "kind": "news",
+   "source_name": "MarketWatch",
+   "text": "ICICI Bank rises Tuesday, outperforms market",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOWtoNFZiQmg1S19VNjBRWkp1RW5MSEcyeUozajRqZjVtR2NJaG1Ja0Z5bFBzdEVEMUlTa0ZPNE5pSG1wNVFWY2lUWGFKcmVLUVBMbXlJZ1NWNFBUYXlEbWtMS2JtQldxLUF2Qll4cXBUS2dGZkk1MGM0QTcwUjdHR1pGdHVSdHVKUlowQ012NTNfUXdOYUVaUlFPTFZNdDRS?oc=5",
+   "published_at": "2026-12-08T10:32:00Z",
+   "title": "ICICI Bank rises Tuesday, outperforms market"
+  }
+ ],
+ "facts": [
+  {
+   "id": "P1",
+   "evidence_id": "P1",
+   "statement": "ICICI Bank (ICICIBANK.NS) closed at INR 1667.20 on 2026-12-10.",
+   "quote": "ICICI Bank (ICICIBANK.NS) closed at INR 1667.20 on 2026-12-10.",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "P2",
+   "evidence_id": "P2",
+   "statement": "ICICI Bank returned 1.47% over the last 1 week (5 trading days).",
+   "quote": "ICICI Bank returned 1.47% over the last 1 week (5 trading days).",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "P3",
+   "evidence_id": "P3",
+   "statement": "Over the last 4 weeks (20 trading days) ICICI Bank returned 6.08% versus 2.46% for the NIFTY 50, a difference of 3.63 percentage points.",
+   "quote": "Over the last 4 weeks (20 trading days) ICICI Bank returned 6.08% versus 2.46% for the NIFTY 50, a difference of 3.63 percentage points.",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "P4",
+   "evidence_id": "P4",
+   "statement": "ICICI Bank returned 20.42% over the last 12 weeks (60 trading days).",
+   "quote": "ICICI Bank returned 20.42% over the last 12 weeks (60 trading days).",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "P5",
+   "evidence_id": "P5",
+   "statement": "Over the last 52 weeks ICICI Bank traded between INR 1195.82 and INR 1685.10; the latest close is -1.06% from the 52-week high.",
+   "quote": "Over the last 52 weeks ICICI Bank traded between INR 1195.82 and INR 1685.10; the latest close is -1.06% from the 52-week high.",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "P6",
+   "evidence_id": "P6",
+   "statement": "The annualised volatility of ICICI Bank over the last 60 trading days is 27.58%.",
+   "quote": "The annualised volatility of ICICI Bank over the last 60 trading days is 27.58%.",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "P7",
+   "evidence_id": "P7",
+   "statement": "ICICI Bank trades at a trailing P/E ratio of 20.30.",
+   "quote": "ICICI Bank trades at a trailing P/E ratio of 20.30.",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "P8",
+   "evidence_id": "P8",
+   "statement": "ICICI Bank is classified in the Financial Services sector.",
+   "quote": "ICICI Bank is classified in the Financial Services sector.",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "F1",
+   "evidence_id": "N7",
+   "statement": "MarketsMojo rates ICICI Bank Ltd. as a Strong Buy.",
+   "quote": "ICICI Bank Ltd. is Rated Strong Buy",
+   "sentiment": "positive"
+  },
+  {
+   "id": "F2",
+   "evidence_id": "N8",
+   "statement": "ICICI Bank reached a 52-week high of Rs 1681.6 due to broad-based technical strength.",
+   "quote": "Broad-Based Technical Strength Lifts ICICI Bank Ltd. to 52-Week High of Rs 1681.6",
+   "sentiment": "positive"
+  }
+ ],
+ "claims": [
+  {
+   "text": "ICICI Bank closed at INR 1667.20 on 2026-12-10, operating within the Financial Services sector.",
+   "fact_ids": [
+    "P1",
+    "P8"
+   ],
+   "stance": "neutral",
+   "rejection_reason": null
+  },
+  {
+   "text": "The stock returned 20.42% over the last 12 weeks, showing solid medium-term price movement.",
+   "fact_ids": [
+    "P4"
+   ],
+   "stance": "positive",
+   "rejection_reason": null
+  },
+  {
+   "text": "The latest close is down 1.06% from its 52-week high after trading between INR 1195.82 and INR 1685.10 over the past year.",
+   "fact_ids": [
+    "P5"
+   ],
+   "stance": "neutral",
+   "rejection_reason": null
+  },
+  {
+   "text": "ICICI Bank reached a 52-week high of Rs 1681.6 driven by broad-based technical strength.",
+   "fact_ids": [
+    "F2"
+   ],
+   "stance": "positive",
+   "rejection_reason": null
+  },
+  {
+   "text": "MarketsMojo has assigned ICICI Bank Ltd. a Strong Buy rating.",
+   "fact_ids": [
+    "F1"
+   ],
+   "stance": "positive",
+   "rejection_reason": null
+  }
+ ],
+ "rejected_claims": [],
+ "rejected_facts": [],
+ "suspicious_ids": [],
+ "warnings": [],
+ "generated_at": "2026-12-10 04:55 UTC",
+ "model": "gemini-3.5-flash-lite",
+ "anchor": {
+  "p": 0.5,
+  "model": "naive",
+  "signals": {
+   "exc_20": 0.03626632515271111,
+   "exc_60": 0.1020672181435125,
+   "vol_20": 0.31095029921560563,
+   "dist_high": -0.010622529626373223
+  },
+  "base_rate": 0.5416666666666666
+ },
+ "debate": {
+  "openings": {
+   "bull": [
+    {
+     "text": "ICICI Bank outperformed the NIFTY 50 by 3.63 percentage points over the last 4 weeks, showing strong recent momentum.",
+     "fact_ids": [
+      "P3"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "The stock recently reached a 52-week high of Rs 1681.6 driven by broad-based technical strength.",
+     "fact_ids": [
+      "F2"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "MarketsMojo currently rates ICICI Bank Ltd. as a Strong Buy, highlighting positive market sentiment.",
+     "fact_ids": [
+      "F1"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    }
+   ],
+   "bear": [
+    {
+     "text": "ICICI Bank recently closed at INR 1667.20, sitting just one percent below its 52-week high, leaving limited room for short-term outperformance against the index.",
+     "fact_ids": [
+      "P1",
+      "P5"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "Over the past month, the stock surged 6.08 percent compared to 2.46 percent for the NIFTY 50, creating a wide performance gap that often leads to a period of consolidation.",
+     "fact_ids": [
+      "P3"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    }
+   ],
+   "skeptic": [
+    {
+     "text": "Past relative gains of 3.63 percentage points over the NIFTY 50 tell us nothing about the next 20 trading days.",
+     "fact_ids": [
+      "P3"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "A strong buy rating is just an opinion and single-source news does not guarantee future performance.",
+     "fact_ids": [
+      "F1"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "Trading near the 52-week high of 1681.60 reflects past technical strength, which is no proof of beating the market soon.",
+     "fact_ids": [
+      "F2"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    }
+   ]
+  },
+  "rebuttals": {
+   "bull": [
+    {
+     "text": "The gap over the NIFTY 50 is well earned because ICICI Bank beat the index by 3.63 percentage points over the last 4 weeks.",
+     "fact_ids": [
+      "P3"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "Being near the 52-week high of INR 1685.10 and closing at INR 1667.20 reflects ongoing strength rather than a barrier to future gains.",
+     "fact_ids": [
+      "P1",
+      "P5"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    }
+   ],
+   "bear": [
+    {
+     "text": "Positive ratings and technical peaks do not eliminate the reality that the stock is just minus 1.06 percent from its 52-week high, limiting upside.",
+     "fact_ids": [
+      "P5",
+      "F1",
+      "F2"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "The prior 4-week outperformance of 3.63 percentage points means much of the good news is already priced in, leaving room to lag.",
+     "fact_ids": [
+      "P3"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    }
+   ],
+   "skeptic": [
+    {
+     "text": "Past 4-week returns showing a 3.63 percentage point edge or a 6.08 percent gain provide no guarantee for the next 20 trading days.",
+     "fact_ids": [
+      "P3"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "Broader technical strength cited in single-source news at the 52-week high does not reliably predict short-term relative outperformance.",
+     "fact_ids": [
+      "F2"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    }
+   ]
+  },
+  "judges": [
+   {
+    "key_points": [
+     {
+      "text": "ICICI Bank outperformed the NIFTY 50 by 3.63 percentage points over the last 4 weeks.",
+      "fact_ids": [
+       "P3"
+      ],
+      "stance": "neutral",
+      "rejection_reason": null
+     },
+     {
+      "text": "The stock closed at INR 1667.20, which is minus 1.06 percent from its 52-week high.",
+      "fact_ids": [
+       "P1",
+       "P5"
+      ],
+      "stance": "neutral",
+      "rejection_reason": null
+     }
+    ],
+    "adjustment_pp": 0.0,
+    "verdict": "The historical outperformance and proximity to the fifty-two-week high do not provide a strong basis to shift from a coin-flip expectation over the short term.",
+    "what_would_change": [
+     "A significant shift in quarterly earnings reports relative to expectations.",
+     "Major macroeconomic policy changes affecting the financial services sector.",
+     "A sharp reversal or breakout in broader market index trends."
+    ]
+   },
+   {
+    "key_points": [
+     {
+      "text": "ICICI Bank outperformed the NIFTY 50 by 3.63 percentage points over the last 4 weeks.",
+      "fact_ids": [
+       "P3"
+      ],
+      "stance": "neutral",
+      "rejection_reason": null
+     },
+     {
+      "text": "The stock closed at INR 1667.20, which is just minus 1.06 percent from its 52-week high.",
+      "fact_ids": [
+       "P1",
+       "P5"
+      ],
+      "stance": "neutral",
+      "rejection_reason": null
+     }
+    ],
+    "adjustment_pp": 0.0,
+    "verdict": "Recent relative outperformance and proximity to a peak offer balanced signals that do not reliably tilt short-term market odds.",
+    "what_would_change": [
+     "A major shift in broader financial sector inflows",
+     "Broader index movements deviating significantly from historical trends"
+    ]
+   }
+  ],
+  "rejected": [],
+  "warnings": []
+ },
+ "forecast": {
+  "anchor": 0.5,
+  "median_judge_pp": 0.0,
+  "adjustment_pp": 0.0,
+  "final": 0.5,
+  "spread_pp": 0.0,
+  "judge_adjustments_pp": [
+   0.0,
+   0.0
+  ]
+ }
+}
