@@ -8,6 +8,8 @@ only on data whose labels were fully known before that year started.
 
 from __future__ import annotations
 
+import inspect
+
 import numpy as np
 import pandas as pd
 from sklearn.linear_model import LogisticRegression
@@ -48,9 +50,19 @@ def build_dataset(closes: dict[str, pd.Series], index: pd.Series) -> pd.DataFram
     return pd.concat(frames).sort_index()
 
 
-def _fit_logistic(train: pd.DataFrame):
+REGULARISATION_C = 0.3  # strong L2 shrinkage: with ~800 noisy samples, a small model generalises better
+
+
+def _logistic() -> LogisticRegression:
+    """scikit-learn >= 1.10 renamed C to alpha (= 1/C); support both without deprecation warnings."""
+    if "alpha" in inspect.signature(LogisticRegression).parameters:
+        return LogisticRegression(alpha=1 / REGULARISATION_C, max_iter=1000)
+    return LogisticRegression(C=REGULARISATION_C, max_iter=1000)
+
+
+def _fit_logistic(train: pd.DataFrame) -> tuple[StandardScaler, LogisticRegression]:
     scaler = StandardScaler().fit(train[FEATURES])
-    model = LogisticRegression(C=0.3, max_iter=1000).fit(scaler.transform(train[FEATURES]), train["target"])
+    model = _logistic().fit(scaler.transform(train[FEATURES]), train["target"])
     return scaler, model
 
 
