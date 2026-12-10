@@ -11,9 +11,20 @@
 - [x] Repositório público no GitHub: https://github.com/Ianseventeen/signal-desk
 - [ ] Criar o arquivo `.env` (copie `.env.example`) e colar a `GEMINI_API_KEY` **nele** — nunca no chat
 
+- [x] Criar o arquivo `.env` com a `GEMINI_API_KEY`
+
+## 🔴 Deploy no Streamlit Community Cloud (~5 min) — libera o "link publicado"
+1. Acesse https://share.streamlit.io e entre com a sua conta **GitHub** (Ianseventeen).
+2. Clique em **Create app** → **Deploy a public app from GitHub**.
+3. Preencha: Repository `Ianseventeen/signal-desk` · Branch `main` · Main file path `app.py`.
+4. Em **Advanced settings**: Python **3.12** e, em **Secrets**, cole (com a sua chave):
+   ```
+   GEMINI_API_KEY = "sua-chave-aqui"
+   ```
+5. Clique em **Deploy** e me mande o link do app (o link não é segredo).
+
 ## 🟡 Durante a manhã
 - [ ] Ficar de olho no WhatsApp: **rodada surpresa** será anunciada hoje
-- [ ] Criar conta no serviço de deploy (Claude recomenda no `/plan`)
 - [ ] Ter o link do seu perfil do LinkedIn à mão (campo da Hack2Skill)
 
 ## 🟢 Final (~9h–10h30)

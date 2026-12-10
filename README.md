@@ -23,23 +23,64 @@ Judges can **add an item to the feed and re-run the analysis live**.
 
 ## Status
 
-🚧 In progress during the hackathon (9–10 Dec 2026). See the product requirements in [`.claude/prds/signal-desk.prd.md`](.claude/prds/signal-desk.prd.md).
+| Milestone | Status |
+|---|---|
+| 1. Cited research | ✅ Done |
+| 2. Debate & probabilistic forecast | 🚧 Next |
+| 3. Manipulation shield & live feed | ⏳ |
+| 4. Risk-managed paper portfolio | ⏳ |
+| 5. Plain-language explainer & delivery | ⏳ |
+
+Product requirements: [`.claude/prds/signal-desk.prd.md`](.claude/prds/signal-desk.prd.md) · Research behind the design: [`docs/research-notes.md`](docs/research-notes.md)
+
+## How it stays right, sourced and hard to fool
+
+```
+yfinance prices ──► metrics computed by code (never by the AI) ──► price evidence  [P1..Pn]
+Google News RSS ─┐
+Yahoo news ──────┴► relevance filter + dedupe ──► news evidence [N1..Nn]
+                                                     │  (untrusted text)
+                                                     ▼
+                                   Isolated reader (Gemini) — sees raw text, treats it as data,
+                                   returns facts with verbatim quotes, flags injected instructions
+                                                     │
+                                   Code check: every quote must exist in its source  ──► facts [F1..Fn]
+                                                     │  (no raw external text beyond this point)
+                                                     ▼
+                                   Researcher (Gemini) — writes claims citing fact IDs
+                                                     │
+                                   Code check: cited facts exist; every number in a claim
+                                   appears in the cited source passage  ──► verified claims
+```
+
+- **Citations are enforced by code, not by trust.** A claim is shown only if it cites existing facts and every number in it appears in the cited passage. Everything else is rejected and counted in the UI.
+- **Dual-LLM separation** (inspired by the CaMeL / Dual LLM pattern): only the isolated reader ever sees raw news text; external text is fenced and the task is restated after it (spotlighting + sandwich).
 
 ## Getting started
 
-> Setup steps will be finalised once the stack is built.
+Requires [uv](https://docs.astral.sh/uv/) and a Google Gemini API key.
 
 ```bash
 git clone https://github.com/Ianseventeen/signal-desk.git
 cd signal-desk
-cp .env.example .env   # then fill in GEMINI_API_KEY
+cp .env.example .env        # then fill in GEMINI_API_KEY
+uv sync
+uv run streamlit run app.py # opens http://localhost:8501
+```
+
+Tests and lint:
+
+```bash
+uv run pytest -q
+uv run ruff check .
 ```
 
 ## Data sources
 
 | Source | Used for | Notes |
 |---|---|---|
-| [yfinance](https://github.com/ranaroussi/yfinance) | NSE prices, volumes, company news | Free, no API key. Tickers end in `.NS`. Data from Yahoo Finance, subject to its terms. |
+| [yfinance](https://github.com/ranaroussi/yfinance) | NSE prices, NIFTY 50 index, sector and P/E, company news | Free, no API key. Tickers end in `.NS`. Data from Yahoo Finance, subject to its terms. |
+| [Google News RSS](https://news.google.com/) (India edition) | Recent company news (last 14 days) | Free. Headlines and links to the original publishers, which are cited per claim. |
 
 ## AI models and tools used
 

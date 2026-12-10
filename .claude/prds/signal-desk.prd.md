@@ -82,7 +82,7 @@ We'll know we're right when **100% das afirmações exibidas têm fonte clicáve
 
 | # | Milestone | Outcome | Status | Plan |
 |---|---|---|---|---|
-| 1 | Pesquisa citada | O usuário escolhe uma ação e vê um resumo com preços e notícias reais, cada afirmação com link para a fonte | pending | — |
+| 1 | Pesquisa citada | O usuário escolhe uma ação e vê um resumo com preços e notícias reais, cada afirmação com link para a fonte | complete (deploy pendente: passo do Ian) | `.claude/plans/signal-desk-m1-pesquisa-citada.plan.md` |
 | 2 | Debate e previsão | 3 agentes discordam, um juiz decide e a tela mostra a previsão com probabilidade e o raciocínio | pending | — |
 | 3 | Escudo anti-manipulação + feed ao vivo | Boatos e prompt injection são marcados e ignorados; o juiz adiciona um item ao feed e a análise roda de novo. **Primeiro envio na Hack2Skill aqui** | pending | — |
 | 4 | Carteira com risco | Uma carteira simulada é montada dentro dos limites de posição, setor e drawdown, com um cenário de choque | pending | — |

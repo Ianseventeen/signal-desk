@@ -1,0 +1,33 @@
+[project]
+name = "signal-desk"
+version = "0.1.0"
+description = "Autonomous multi-agent AI research desk for first-time Indian investors: cited, calibrated and manipulation-resistant."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = [
+    "streamlit>=1.40",
+    "yfinance>=0.2.50",
+    "feedparser>=6.0",
+    "google-genai>=1.0",
+    "python-dotenv>=1.0",
+    "pandas>=2.2",
+    "pydantic>=2.7",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 130
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
