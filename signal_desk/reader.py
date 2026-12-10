@@ -33,6 +33,7 @@ Rules:
 
 
 class ReaderFact(BaseModel):
+    """One fact extracted from a document, with a verbatim quote."""
     evidence_id: str
     statement: str
     quote: str
@@ -40,6 +41,7 @@ class ReaderFact(BaseModel):
 
 
 class ReaderOutput(BaseModel):
+    """Structured output of the isolated reader: facts plus ids of documents that tried to instruct it."""
     facts: list[ReaderFact] = Field(default_factory=list)
     suspicious_ids: list[str] = Field(default_factory=list)
 
@@ -58,6 +60,7 @@ def _attr(text: str) -> str:
 
 
 def build_prompt(stock: Stock, news: list[Evidence]) -> str:
+    """Fence each untrusted document and restate the task after them (spotlighting + sandwich)."""
     docs = "\n".join(
         f'<document id="{e.id}" source="{_attr(e.source_name)}" date="{_attr(e.published_at or "unknown")}">\n'
         f"{_fence(e.text)}\n</document>"
@@ -73,6 +76,7 @@ def build_prompt(stock: Stock, news: list[Evidence]) -> str:
 
 
 def read_news(stock: Stock, news: list[Evidence]) -> ReaderOutput:
+    """Run the isolated reader over screened news; returns no facts when there is no news."""
     if not news:
         return ReaderOutput()
     return generate_json(build_prompt(stock, news), ReaderOutput, SYSTEM, temperature=0.0)

@@ -25,6 +25,7 @@ from signal_desk.universe import INDEX_NAME
 
 @dataclass
 class FeedItem:
+    """An item a judge adds to the live feed (headline, text, claimed source, type)."""
     title: str
     text: str
     source: str
@@ -32,6 +33,7 @@ class FeedItem:
 
 
 class UpdateOut(BaseModel):
+    """Structured output of the updater model."""
     claims: list[Argument] = Field(default_factory=list)
     adjustment_change_pp: float = 0.0
     explanation: str = ""
@@ -39,6 +41,7 @@ class UpdateOut(BaseModel):
 
 @dataclass
 class LiveUpdate:
+    """What a feed item changed: shield verdicts, new facts and claims, forecast before/after and why."""
     items: list[Evidence]
     reports: list[dict]
     new_facts: list[Fact] = field(default_factory=list)
@@ -86,6 +89,7 @@ def _feed_evidence(items: list[FeedItem], start: int) -> list[Evidence]:
 
 
 def apply_feed(base: ResearchResult, items: list[FeedItem], start_id: int = 1) -> LiveUpdate:
+    """Screen new feed items, then update the saved analysis incrementally (0-2 AI calls)."""
     stock = base.stock
     new_ev = _feed_evidence(items, start_id)
     existing_news = [e for e in base.evidence if e.kind == "news"]

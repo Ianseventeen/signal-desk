@@ -12,24 +12,29 @@ import inspect
 
 import numpy as np
 import pandas as pd
+from numpy.typing import ArrayLike
 from sklearn.linear_model import LogisticRegression
 from sklearn.preprocessing import StandardScaler
 
 from signal_desk.forecast.features import FEATURES, HORIZON, build_features
 
 
-def brier(p, y) -> float:
+def brier(p: ArrayLike, y: ArrayLike) -> float:
+    """Mean squared error between probabilities and 0/1 outcomes (lower is better)."""
     p, y = np.asarray(p, dtype=float), np.asarray(y, dtype=float)
     return float(np.mean((p - y) ** 2))
 
 
-def log_loss(p, y) -> float:
-    p = np.clip(np.asarray(p, dtype=float), 1e-6, 1 - 1e-6)
-    y = np.asarray(y, dtype=float)
-    return float(-np.mean(y * np.log(p) + (1 - y) * np.log(1 - p)))
+def log_loss(p: ArrayLike, y: ArrayLike) -> float:
+    """Mean negative log-likelihood of the outcomes under the probabilities."""
+    pa = np.clip(np.asarray(p, dtype=float), 1e-6, 1 - 1e-6)
+    ya = np.asarray(y, dtype=float)
+    return float(-np.mean(ya * np.log(pa) + (1 - ya) * np.log(1 - pa)))
 
 
-def calibration_table(p, y, bins=(0, 0.4, 0.45, 0.5, 0.55, 0.6, 1.0)) -> list[dict]:
+def calibration_table(p: ArrayLike, y: ArrayLike,
+                      bins: tuple[float, ...] = (0, 0.4, 0.45, 0.5, 0.55, 0.6, 1.0)) -> list[dict]:
+    """Group forecasts into probability bins and compare average prediction with observed frequency."""
     p, y = np.asarray(p, dtype=float), np.asarray(y, dtype=float)
     rows = []
     for lo, hi in zip(bins[:-1], bins[1:], strict=True):
@@ -41,6 +46,7 @@ def calibration_table(p, y, bins=(0, 0.4, 0.45, 0.5, 0.55, 0.6, 1.0)) -> list[di
 
 
 def build_dataset(closes: dict[str, pd.Series], index: pd.Series) -> pd.DataFrame:
+    """Build non-overlapping feature/target samples (one every HORIZON days) for all stocks."""
     frames = []
     for ticker, series in closes.items():
         f = build_features(series, index).dropna(subset=FEATURES)
@@ -67,11 +73,13 @@ def _fit_logistic(train: pd.DataFrame) -> tuple[StandardScaler, LogisticRegressi
 
 
 def walk_forward(closes: dict[str, pd.Series], index: pd.Series, first_test_year: int) -> dict:
+    """Compare naive, base-rate and logistic anchors year by year, training only on fully known past labels."""
     data = build_dataset(closes, index)
     labelled = data.dropna(subset=["target"])
     last_year = int(labelled.index.max().year)
-    preds = {"naive": [], "base_rate": [], "logistic": []}
-    ys, folds = [], []
+    preds: dict[str, list[float]] = {"naive": [], "base_rate": [], "logistic": []}
+    ys: list[float] = []
+    folds: list[dict] = []
     for year in range(first_test_year, last_year + 1):
         test_start = pd.Timestamp(f"{year}-01-01")
         # A label needs HORIZON future days; keep a gap so no training label peeks into the test year.

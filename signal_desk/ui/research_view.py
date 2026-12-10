@@ -63,9 +63,11 @@ def cached_research(ticker: str, nonce: int = 0) -> ResearchResult:
 
 @st.cache_data(show_spinner=False)
 def backtest_summary() -> dict | None:
+    """Cached backtest results for the forecast explainer."""
     return load_backtest()
 
 def render_explainer(r: ResearchResult) -> None:
+    """Render the plain-language summary, read-aloud buttons and glossary."""
     lang = L()
     lines = plain_summary(r.stock.name, r.metrics, r.forecast, lang)
     with st.container(border=True):
@@ -78,6 +80,7 @@ def render_explainer(r: ResearchResult) -> None:
             st.markdown(f"**{md_escape(term)}** — {md_escape(meaning)}")
 
 def render_claim(claim: Claim) -> None:
+    """Render one verified claim with its citation chips and exact source passages."""
     icon, _ = STANCE.get(claim.stance, STANCE["neutral"])
     chips = " ".join(citation_chip(ev) for _, ev in claim.citations)
     st.markdown(f"{icon} {md_escape(claim.text)}  \n<small>Sources: {chips}</small>", unsafe_allow_html=True)
@@ -88,12 +91,14 @@ def render_claim(claim: Claim) -> None:
             st.markdown(f"> {md_escape(fact.quote)}")
 
 def render_metrics(r: ResearchResult) -> None:
+    """Render price metrics and the 12-month chart with a text description."""
     m = r.metrics
     if not m:
         st.error("Price data is unavailable right now. Please try again in a minute.")
         return
 
-    def pct(v):
+    def pct(v: float | None) -> str:
+        """Format a percentage with sign, or 'n/a'."""
         return "n/a" if v is None else f"{v:+.2f}%"
 
     c1, c2, c3 = st.columns(3)
@@ -127,6 +132,7 @@ def render_metrics(r: ResearchResult) -> None:
                      last=format_inr(df["close"].iloc[-1])))
 
 def render_forecast(r: ResearchResult) -> None:
+    """Render the probability, its anchor/adjustment breakdown, the backtest and the ledger download."""
     f, a = r.forecast, r.anchor
     if not f:
         return
@@ -159,6 +165,7 @@ def render_forecast(r: ResearchResult) -> None:
                             "so anyone can compute our Brier score once the 4 weeks have passed.")
 
 def render_debate(r: ResearchResult) -> None:
+    """Render bull, bear and skeptic arguments and the judges' verdicts."""
     d = r.debate
     if not d or not d.openings:
         return
@@ -191,12 +198,14 @@ def render_debate(r: ResearchResult) -> None:
                     st.caption("What would change this view: " + "; ".join(md_escape(w) for w in j["what_would_change"]))
 
 def shield_reports(r: ResearchResult) -> list[dict]:
+    """Shield verdicts for the analysis (recomputed for older saved analyses)."""
     if r.shield_reports:
         return r.shield_reports
     _, reports = screen([e for e in r.evidence if e.kind == "news"], r.stock)  # older saved analyses
     return reports
 
 def render_shield(r: ResearchResult) -> None:
+    """Render the manipulation-shield report table."""
     reports = shield_reports(r)
     held = [x for x in reports if x["status"] not in ("ok", "verified")]
     label = f"🛡️ Manipulation shield — {len(reports)} news items screened, {len(held)} held back"
@@ -208,6 +217,7 @@ def render_shield(r: ResearchResult) -> None:
         st.dataframe(rows, hide_index=True, use_container_width=True)
 
 def render_live_feed(r: ResearchResult) -> None:
+    """Render the live feed form, Market Shock presets and update history."""
     st.subheader("🧪 Live feed — add an item and re-run the analysis")
     st.caption("Judges can add any news, social post or document. It goes through the manipulation shield, then the "
                "desk updates its view and explains what changed. Or try one of the Market Shock simulations:")
@@ -246,9 +256,10 @@ def render_live_feed(r: ResearchResult) -> None:
         render_update(up)
 
 def render_update(up: LiveUpdate) -> None:
+    """Render one live update: verdict, before/after forecast and explanation."""
     with st.container(border=True):
         rep = up.reports[0] if up.reports else {}
-        st.markdown(f"**{STATUS_BADGE.get(rep.get('status'), '')}** · {md_escape(rep.get('title', ''))} "
+        st.markdown(f"**{STATUS_BADGE.get(str(rep.get('status', '')), '')}** · {md_escape(rep.get('title', ''))} "
                     f"<small>({md_escape(rep.get('source', ''))})</small>", unsafe_allow_html=True)
         if rep.get("reasons"):
             st.caption("Shield: " + "; ".join(md_escape(x) for x in rep["reasons"]))
@@ -266,6 +277,7 @@ def render_update(up: LiveUpdate) -> None:
             st.warning(md_escape(w))
 
 def render_trust_bar(r: ResearchResult) -> None:
+    """Render counts of verified claims, rejections, sources and held-back items."""
     sources = {e.source_name for e in r.evidence if e.kind == "news"}
     cols = st.columns(4)
     cols[0].metric("Verified", len(r.claims), help="Claims shown, each backed by a source passage")

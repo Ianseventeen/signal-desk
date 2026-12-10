@@ -11,6 +11,7 @@ FEATURES = ["exc_20", "exc_60", "vol_20", "dist_high"]
 
 
 def build_features(stock: pd.Series, index: pd.Series) -> pd.DataFrame:
+    """Compute price signals known at date t and the next-HORIZON-days outperformance target."""
     df = pd.concat({"s": stock, "i": index}, axis=1).dropna()
     s, i = df["s"], df["i"]
     f = pd.DataFrame(index=df.index)

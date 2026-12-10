@@ -12,6 +12,7 @@ def _fmt(x: float) -> str:
 
 
 def plain_summary(name: str, metrics: dict, forecast: dict, lang: str = "en") -> list[str]:
+    """Build the beginner summary sentences from verified numbers in the chosen language."""
     out: list[str] = []
     r4, i4 = metrics.get("ret_4w"), metrics.get("index_ret_4w")
     if r4 is not None and i4 is not None:

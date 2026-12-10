@@ -36,17 +36,20 @@ Rules:
 
 
 class ResearchClaim(BaseModel):
+    """One claim drafted by the researcher."""
     text: str
     fact_ids: list[str]
     stance: str = "neutral"
 
 
 class ResearchOutput(BaseModel):
+    """Structured output of the researcher."""
     claims: list[ResearchClaim] = Field(default_factory=list)
 
 
 @dataclass
 class ResearchResult:
+    """Everything the desk produced for one stock: evidence, facts, claims, debate, forecast, shield reports."""
     stock: Stock
     metrics: dict
     evidence: list[Evidence]
@@ -65,6 +68,7 @@ class ResearchResult:
 
     @property
     def evidence_by_id(self) -> dict[str, Evidence]:
+        """Evidence indexed by id."""
         return {e.id: e for e in self.evidence}
 
 
@@ -78,6 +82,7 @@ def _fact_list(facts: list[Fact], evidence: dict[str, Evidence]) -> str:
 
 
 def run_research(stock: Stock) -> ResearchResult:
+    """Full pipeline for one stock: evidence, shield, isolated reader, researcher, debate and forecast."""
     warnings: list[str] = []
     price_ev, metrics, w1 = price_evidence_for(stock)
     news_ev, w2 = news_evidence_for(stock)

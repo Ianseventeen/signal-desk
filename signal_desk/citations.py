@@ -20,10 +20,12 @@ _QUOTES = str.maketrans({"‘": "'", "’": "'", "“": '"', "”": '"', "–": 
 
 
 def normalize(text: str) -> str:
+    """Lower-case text and fold whitespace and curly quotes so quotes match their source."""
     return re.sub(r"\s+", " ", (text or "").translate(_QUOTES)).strip().lower()
 
 
 def numbers_in(text: str) -> list[float]:
+    """Extract every number in the text as floats (thousand separators removed)."""
     out = []
     for tok in _NUM.findall(text or ""):
         try:
@@ -59,6 +61,7 @@ def _statement_is_safe(statement: str, source_text: str) -> bool:
 
 
 def validate_facts(raw_facts: list[dict], evidence: dict[str, Evidence]) -> tuple[list[Fact], list[tuple[dict, str]]]:
+    """Keep reader facts whose quote is verbatim in their evidence and whose statement is safe; reject the rest with a reason."""
     facts: list[Fact] = []
     rejected: list[tuple[dict, str]] = []
     for raw in raw_facts:
@@ -92,6 +95,7 @@ def price_facts(price_evidence: list[Evidence]) -> list[Fact]:
 def validate_claims(
     claims: list[Claim], facts: dict[str, Fact], evidence: dict[str, Evidence]
 ) -> tuple[list[Claim], list[Claim]]:
+    """Keep claims that cite existing facts and use only numbers found in those facts' quotes; reject the rest."""
     valid: list[Claim] = []
     rejected: list[Claim] = []
     for claim in claims:

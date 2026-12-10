@@ -33,7 +33,8 @@ def _series_to(s: pd.Series | None) -> list | None:
     if s is None:
         return None
     s = s.iloc[-260:]
-    return [[str(i.date()), float(v)] for i, v in s.items()]
+    dates = pd.DatetimeIndex(s.index)
+    return [[str(d.date()), float(v)] for d, v in zip(dates, s.to_numpy(), strict=True)]
 
 
 def _series_from(rows: list | None) -> pd.Series | None:
@@ -43,6 +44,7 @@ def _series_from(rows: list | None) -> pd.Series | None:
 
 
 def to_dict(r: ResearchResult) -> dict:
+    """Serialise a full analysis to JSON-safe primitives."""
     metrics = {k: v for k, v in r.metrics.items() if k not in ("history", "index_history")}
     debate = None
     if r.debate:
@@ -77,6 +79,7 @@ def to_dict(r: ResearchResult) -> dict:
 
 
 def from_dict(d: dict) -> ResearchResult:
+    """Rebuild a full analysis (with resolved citations) from its JSON form."""
     ev = {e["id"]: Evidence(**e) for e in d["evidence"]}
     facts = {f["id"]: Fact(**f) for f in d["facts"]}
     metrics = dict(d["metrics"])
@@ -112,10 +115,12 @@ def from_dict(d: dict) -> ResearchResult:
 
 
 def path_for(ticker: str) -> Path:
+    """File path of a ticker's saved analysis."""
     return SNAPSHOT_DIR / f"{ticker.replace('.', '_').replace('^', '')}.json"
 
 
 def save(r: ResearchResult) -> Path:
+    """Write a ticker's analysis to disk and return the path."""
     SNAPSHOT_DIR.mkdir(exist_ok=True)
     p = path_for(r.stock.ticker)
     p.write_text(json.dumps(to_dict(r), indent=1, default=str), encoding="utf-8")
@@ -123,6 +128,7 @@ def save(r: ResearchResult) -> Path:
 
 
 def load(ticker: str) -> ResearchResult | None:
+    """Load a ticker's saved analysis, or None if missing or unreadable."""
     p = path_for(ticker)
     if not p.exists():
         return None

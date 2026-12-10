@@ -8,6 +8,10 @@ from __future__ import annotations
 
 import html
 import re
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
 from calendar import timegm
 from datetime import UTC, datetime
 
@@ -25,13 +29,14 @@ def _strip_html(text: str) -> str:
     return re.sub(r"\s+", " ", html.unescape(_TAG.sub(" ", text or ""))).strip()
 
 
-def _iso(struct_time) -> str | None:
+def _iso(struct_time: time.struct_time | None) -> str | None:
     if not struct_time:
         return None
     return datetime.fromtimestamp(timegm(struct_time), tz=UTC).isoformat().replace("+00:00", "Z")
 
 
 def parse_google_news(xml: str) -> list[dict]:
+    """Parse a Google News RSS document into headline dicts (title, summary, date, url, source)."""
     feed = feedparser.parse(xml)
     items = []
     for e in feed.entries:
@@ -57,6 +62,7 @@ def parse_google_news(xml: str) -> list[dict]:
 
 
 def normalize_yfinance_item(raw: dict) -> dict:
+    """Flatten one yfinance news item into the same dict shape as Google News items."""
     c = raw.get("content", raw)
     url = c.get("canonicalUrl")
     url = url.get("url") if isinstance(url, dict) else c.get("link")
@@ -72,6 +78,7 @@ def normalize_yfinance_item(raw: dict) -> dict:
 
 
 def is_relevant(title: str, stock: Stock) -> bool:
+    """True when a headline names the company as a whole word (avoids 'ITC' matching 'Switch')."""
     low = title.lower()
     return any(re.search(rf"\b{re.escape(k)}\b", low) for k in stock.keywords)
 
@@ -81,6 +88,7 @@ def _key(title: str) -> str:
 
 
 def dedupe(items: list[dict]) -> list[dict]:
+    """Drop repeated headlines, ignoring case and punctuation."""
     seen, out = set(), []
     for it in items:
         k = _key(it["title"])
@@ -91,6 +99,7 @@ def dedupe(items: list[dict]) -> list[dict]:
 
 
 def build_news_evidence(items: list[dict], limit: int = 15) -> list[Evidence]:
+    """Turn news dicts into Evidence items N1..Nn, newest first, capped at `limit`."""
     ordered = sorted(items, key=lambda it: it.get("published_at") or "", reverse=True)[:limit]
     evidence = []
     for n, it in enumerate(ordered, start=1):
@@ -111,9 +120,6 @@ def build_news_evidence(items: list[dict], limit: int = 15) -> list[Evidence]:
 
 def fetch_google_news(query: str, days: int = 14, timeout: int = 15, retries: int = 3) -> list[dict]:
     """Google News rate-limits bursts (HTTP 429 seen in testing), so back off and retry."""
-    import time
-    import urllib.error
-
     url = GOOGLE_NEWS.format(q=urllib.parse.quote(f"{query} when:{days}d"))
     if not url.startswith("https://news.google.com/"):  # fixed host and scheme; never a user-supplied URL
         raise ValueError("unexpected news URL")
@@ -130,6 +136,7 @@ def fetch_google_news(query: str, days: int = 14, timeout: int = 15, retries: in
 
 
 def fetch_yfinance_news(ticker: str) -> list[dict]:
+    """Fetch and normalise Yahoo Finance news for a ticker."""
     import yfinance as yf
 
     return [normalize_yfinance_item(r) for r in (yf.Ticker(ticker).news or [])]

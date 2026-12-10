@@ -124,11 +124,13 @@ def detect_injection(text: str, _depth: int = 0) -> list[str]:
 
 
 def detect_hype(text: str) -> list[str]:
+    """Pump-and-dump signals found in the text (empty list = none)."""
     low = (text or "").lower()
     return [label for label, pattern in HYPE_PATTERNS.items() if re.search(pattern, low)]
 
 
 def high_impact_terms(text: str) -> list[str]:
+    """Market-moving claim terms (allegations, macro, corporate) found in the text."""
     low = (text or "").lower()
     return [t for t in HIGH_IMPACT if re.search(rf"\b{re.escape(t)}", low)]
 

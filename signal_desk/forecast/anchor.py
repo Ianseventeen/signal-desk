@@ -14,12 +14,14 @@ BACKTEST_FILE = Path(__file__).resolve().parents[2] / "docs" / "backtest.json"
 
 
 def load_backtest() -> dict | None:
+    """Load the saved backtest results (docs/backtest.json), or None if missing."""
     if not BACKTEST_FILE.exists():
         return None
     return json.loads(BACKTEST_FILE.read_text(encoding="utf-8"))
 
 
 def apply_logistic(model: dict, values: dict) -> float:
+    """Score one observation with the exported logistic model (standardise, dot product, sigmoid)."""
     z = model["intercept"]
     for name, mean, scale, coef in zip(model["features"], model["mean"], model["scale"], model["coef"], strict=True):
         z += coef * ((values[name] - mean) / (scale or 1.0))

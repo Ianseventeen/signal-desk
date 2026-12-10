@@ -21,5 +21,7 @@ jobs:
         run: uv sync --frozen
       - name: Lint
         run: uv run ruff check .
+      - name: Type check
+        run: uv run mypy signal_desk
       - name: Tests (offline, no API key needed)
         run: uv run pytest -q --cov=signal_desk --cov-report=term --cov-fail-under=85

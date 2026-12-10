@@ -15,6 +15,7 @@ FIELDS = ["generated_at", "ticker", "question", "probability", "anchor", "ai_adj
 
 
 def ledger_rows(results: list[ResearchResult]) -> list[dict]:
+    """One scorable row per saved forecast: probability, price and index at the time, resolution date."""
     rows = []
     for r in results:
         if not r.forecast or not r.metrics:
@@ -36,6 +37,7 @@ def ledger_rows(results: list[ResearchResult]) -> list[dict]:
 
 
 def to_csv(rows: list[dict]) -> str:
+    """Serialise ledger rows as CSV text with a fixed column order."""
     buf = io.StringIO()
     writer = csv.DictWriter(buf, fieldnames=FIELDS)
     writer.writeheader()

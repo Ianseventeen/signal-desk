@@ -8,17 +8,20 @@ from __future__ import annotations
 
 import threading
 import time
-from typing import TypeVar
+from typing import TYPE_CHECKING, TypeVar
 
 from pydantic import BaseModel
 
 from signal_desk.config import gemini_api_key, gemini_models
 
+if TYPE_CHECKING:  # imported lazily at runtime: the SDK is heavy and only needed for live calls
+    from google import genai
+
 T = TypeVar("T", bound=BaseModel)
 
 
 class LLMError(RuntimeError):
-    pass
+    """Raised when no Gemini model could produce a valid structured answer."""
 
 
 _client = None
@@ -27,7 +30,7 @@ _lock = threading.Lock()
 last_model_used: str | None = None
 
 
-def _get_client():
+def _get_client() -> genai.Client:
     global _client
     if _client is None:
         key = gemini_api_key()
@@ -45,6 +48,7 @@ def _is_quota_error(exc: Exception) -> bool:
 
 
 def generate_json(prompt: str, schema: type[T], system: str, temperature: float = 0.2, retries: int = 2) -> T:
+    """Call Gemini for JSON matching `schema`, retrying and falling back across models on quota errors."""
     global last_model_used
     from google.genai import types
 

@@ -15,6 +15,7 @@ def md_escape(text: str) -> str:
     return _MD.sub(r"\\\1", text or "")
 
 def short_date(iso: str | None) -> str:
+    """Format an ISO date as '10 Dec 2026' (or 'n/a')."""
     if not iso:
         return "n/a"
     try:
@@ -29,9 +30,11 @@ def safe_url(url: str | None) -> str | None:
     return urllib.parse.quote(url, safe=":/?&=#%~+.,-_")
 
 def citation_chip(ev: Evidence) -> str:
+    """Markdown link 'N3 · Source · date' to the evidence, escaped and limited to http(s)."""
     label = f"{ev.id} · {md_escape(ev.source_name)} · {short_date(ev.published_at)}"
     url = safe_url(ev.url)
     return f"[{label}]({url})" if url else label
 
 def chips(claim: Claim) -> str:
+    """All citation chips of a claim, space-separated."""
     return " ".join(citation_chip(ev) for _, ev in claim.citations)

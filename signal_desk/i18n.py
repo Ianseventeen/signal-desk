@@ -174,7 +174,8 @@ GLOSSARY["ta"] = [
 ]
 
 
-def t(key: str, lang: str = "en", **kwargs) -> str:
+def t(key: str, lang: str = "en", **kwargs: object) -> str:
+    """Translate a text key into the language, falling back to English, and fill in placeholders."""
     entry = T[key]
     text = entry.get(lang) or entry["en"]
     return text.format(**kwargs) if kwargs else text
@@ -186,7 +187,7 @@ def format_inr(value: float, decimals: int = 0) -> str:
     whole, _, frac = f"{abs(value):.{decimals}f}".partition(".")
     if len(whole) > 3:
         head, tail = whole[:-3], whole[-3:]
-        groups = []
+        groups: list[str] = []
         while len(head) > 2:
             groups.insert(0, head[-2:])
             head = head[:-2]

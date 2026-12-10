@@ -14,6 +14,7 @@ FLOOR, CEIL = 0.05, 0.95
 
 
 def combine_forecast(anchor: float, judge_adjustments_pp: list[float]) -> dict:
+    """Combine the anchor with the judges' median adjustment, capped at ±10 points and halved."""
     if not judge_adjustments_pp:
         return {"anchor": anchor, "median_judge_pp": 0.0, "adjustment_pp": 0.0, "final": anchor, "spread_pp": 0.0}
     med = statistics.median(judge_adjustments_pp)

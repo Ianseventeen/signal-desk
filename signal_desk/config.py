@@ -18,6 +18,7 @@ DEFAULT_MODELS = (
 
 
 def get_setting(name: str, default: str | None = None) -> str | None:
+    """Read a setting from the environment (.env) or Streamlit secrets, else return the default."""
     value = os.getenv(name)
     if value:
         return value
@@ -32,10 +33,12 @@ def get_setting(name: str, default: str | None = None) -> str | None:
 
 
 def gemini_api_key() -> str | None:
+    """Return the Gemini API key, or None when it is not configured."""
     return get_setting("GEMINI_API_KEY")
 
 
 def gemini_models() -> list[str]:
+    """Return the model fallback chain, with the preferred model (if any) first."""
     preferred = get_setting("GEMINI_MODEL")
     chain = [m.strip() for m in (get_setting("GEMINI_MODELS", DEFAULT_MODELS) or DEFAULT_MODELS).split(",") if m.strip()]
     if preferred and preferred in chain:
@@ -44,4 +47,5 @@ def gemini_models() -> list[str]:
 
 
 def gemini_model() -> str:
+    """Return the first model of the fallback chain."""
     return gemini_models()[0]

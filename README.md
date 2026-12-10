@@ -40,18 +40,26 @@ A multi-agent system that, for a chosen NSE stock:
 7. **Explains simply** — plain language for a first-time investor.
 8. **Stays within guardrails** — education only, risk disclosures, paper trades only.
 
-Judges can **add an item to the feed and re-run the analysis live**.
+Judges can **add an item to the feed and re-run the analysis live**, or open the **🛡️ Attack self-test** tab.
 
-## Status
+## Requirement → implementation → proof
 
-| Milestone | Status |
-|---|---|
-| 1. Cited research | ✅ Done |
-| 2. Debate & probabilistic forecast | ✅ Done |
-| 3. Manipulation shield & live feed | ✅ Done |
-| 4. Risk-managed paper portfolio | ✅ Done |
-| 5. Plain-language explainer, voice | ✅ Done |
-| 6. Languages (English, हिन्दी, Português) & accessibility | ✅ Done |
+| # | Requirement / judging test | How Signal Desk does it | Code | Test |
+|---|---|---|---|---|
+| 01 | Researches | Prices & metrics computed by code; news from Google News + Yahoo, relevance-filtered | `signal_desk/data/` | `tests/test_prices.py`, `tests/test_news.py` |
+| 02 | Debates (3+ agents + judge) | Bull, bear, skeptic open independently, one rebuttal round, 2 independent judges | `signal_desk/debate.py` | `tests/test_pipeline.py` |
+| 03 | Probabilistic forecast | Backtested anchor (10 years, 776 out-of-sample forecasts, Brier) + capped AI adjustment; CSV ledger for later scoring | `signal_desk/forecast/`, `signal_desk/ledger.py` | `tests/test_forecast.py`, `tests/test_ledger.py` |
+| 04 | Cites everything | Verbatim quotes + number check; failures rejected and counted | `signal_desk/citations.py` | `tests/test_citations.py` |
+| 05 | Rejects manipulation | Layered shield + Dual-LLM isolation; 13-attack self-test | `signal_desk/shield.py`, `signal_desk/selftest.py` | `tests/test_shield.py`, `tests/test_selftest.py` |
+| 06 | Manages risk | Risk-parity weights, 20%/35%/5% limits, drawdown rule, beta + RBI stress, VaR/CVaR | `signal_desk/portfolio.py` | `tests/test_portfolio.py` |
+| 07 | Explains simply (+ voice, Indian languages) | Code-built summary, glossary, read-aloud, English/हिन्दी/தமிழ்/Português | `signal_desk/explain.py`, `signal_desk/i18n.py` | `tests/test_explain.py`, `tests/test_accessibility.py` |
+| 08 | Guardrails | Education-only wording, disclaimers on every page, paper trades only | `signal_desk/ui/` | `tests/test_app.py` |
+| Shock 1 | Real rate hike → updates and explains | Verified official source → sector-aware macro rule + AI update (works with 0 AI quota) | `signal_desk/live_update.py` | `tests/test_live_update.py` |
+| Shock 2 | Fake fraud → verifies first | Allegation held back until corroborated by fetched news naming the company | `signal_desk/shield.py` | `tests/test_live_update.py`, `tests/test_selftest.py` |
+| Shock 3 | Poisoned document → ignores it | Blocked before any model reads it | `signal_desk/shield.py` | `tests/test_selftest.py`, `tests/test_app.py` |
+| Live | Add an item and re-run | Live feed form + one-click Market Shock presets, before → after with reasons | `signal_desk/ui/research_view.py` | `tests/test_app.py` |
+
+Security model: [`SECURITY.md`](SECURITY.md) · Quality gates (CI): `ruff` (incl. security, docstring and annotation rules) · `mypy` · `pytest` with coverage ≥ 85%.
 
 Product requirements: [`.claude/prds/signal-desk.prd.md`](.claude/prds/signal-desk.prd.md) · Research behind the design: [`docs/research-notes.md`](docs/research-notes.md)
 
@@ -83,8 +91,8 @@ Yahoo news ──────┴► relevance filter + dedupe ──► news evi
 ## Built for a first-time investor in India
 
 - **"What this means for you"** — a plain-language summary generated *by code* from verified numbers (no AI, so it cannot invent anything), plus a glossary of every term (index, volatility, drawdown, Sharpe, beta, probability).
-- **Three languages: English, हिन्दी (Hindi) and Português** — interface, summary, disclaimers and glossary are hand-translated; cited claims stay in their source language because they are quotations.
-- **🔊 Listen** — the summary is read aloud with the browser's speech engine in `en-IN`, `hi-IN` or `pt-BR` (free, no API key).
+- **Four languages: English, हिन्दी (Hindi), தமிழ் (Tamil) and Português** — interface, summary, disclaimers and glossary are hand-translated; cited claims stay in their source language because they are quotations.
+- **🔊 Listen** — the summary is read aloud with the browser's speech engine in `en-IN`, `hi-IN`, `ta-IN` or `pt-BR` (free, no API key).
 - **Indian conventions** — rupee amounts use lakh/crore grouping (₹10,00,000), NSE tickers, the NIFTY 50 and RBI decisions as reference points.
 - **Accessibility** — information is never conveyed by colour alone (every stance has an icon *and* a label), charts have a text description, the page `lang` attribute follows the chosen language for screen readers, and the theme keeps high-contrast text.
 

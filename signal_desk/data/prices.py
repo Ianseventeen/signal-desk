@@ -24,6 +24,7 @@ def _ret(series: pd.Series, n: int) -> float | None:
 
 
 def compute_metrics(stock_close: pd.Series, index_close: pd.Series) -> dict:
+    """Compute returns, excess return vs the index, 52-week range and volatility from closing prices."""
     s = stock_close.dropna()
     i = index_close.dropna()
     last = float(s.iloc[-1])
@@ -48,6 +49,7 @@ def compute_metrics(stock_close: pd.Series, index_close: pd.Series) -> dict:
 
 
 def build_price_evidence(stock: Stock, m: dict, as_of: str, fundamentals: dict | None = None) -> list[Evidence]:
+    """Turn computed metrics into citable price Evidence P1..Pn (numbers written by code, never by the AI)."""
     name, t = stock.name, stock.ticker
     texts: list[str] = [f"{name} ({t}) closed at INR {m['last_close']:.2f} on {as_of}."]
     if m.get("ret_1w") is not None:
@@ -80,6 +82,7 @@ def build_price_evidence(stock: Stock, m: dict, as_of: str, fundamentals: dict |
 
 
 def fetch_close(ticker: str, period: str = "2y") -> pd.Series:
+    """Download auto-adjusted daily closing prices (timezone-naive index)."""
     import yfinance as yf
 
     hist = yf.Ticker(ticker).history(period=period, auto_adjust=True)
@@ -89,6 +92,7 @@ def fetch_close(ticker: str, period: str = "2y") -> pd.Series:
 
 
 def fetch_fundamentals(ticker: str) -> dict:
+    """Fetch sector and trailing P/E; returns an empty dict when unavailable."""
     import yfinance as yf
 
     try:

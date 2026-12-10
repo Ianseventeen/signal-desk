@@ -36,3 +36,16 @@ document.getElementById("say").onclick = () => {{ speechSynthesis.cancel();
   speechSynthesis.speak(u); }};
 document.getElementById("hush").onclick = () => speechSynthesis.cancel();
 </script>""", height=52)
+
+
+def _luminance(hex_colour: str) -> float:
+    """WCAG relative luminance of a #RRGGBB colour."""
+    rgb = [int(hex_colour.lstrip("#")[i:i + 2], 16) / 255 for i in (0, 2, 4)]
+    lin = [c / 12.92 if c <= 0.03928 else ((c + 0.055) / 1.055) ** 2.4 for c in rgb]  # noqa: PLR2004 - WCAG constants
+    return 0.2126 * lin[0] + 0.7152 * lin[1] + 0.0722 * lin[2]
+
+
+def contrast_ratio(foreground: str, background: str) -> float:
+    """WCAG 2.2 contrast ratio between two colours (4.5 is the AA minimum for normal text)."""
+    light, dark = sorted((_luminance(foreground), _luminance(background)), reverse=True)
+    return (light + 0.05) / (dark + 0.05)

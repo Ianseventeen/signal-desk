@@ -18,6 +18,8 @@ dependencies = [
 
 [dependency-groups]
 dev = [
+    "mypy>=2.4.1",
+    "pandas-stubs>=3.1.2.261202",
     "pytest>=8.0",
     "pytest-cov>=7.1.0",
     "ruff>=0.6",
@@ -32,11 +34,21 @@ line-length = 130
 target-version = "py311"
 
 [tool.ruff.lint]
-select = ["E", "F", "I", "B", "UP", "S", "SIM", "C90", "RET", "PIE", "PLE"]
+select = ["E", "F", "I", "B", "UP", "S", "SIM", "C90", "RET", "PIE", "PLE", "D1", "ANN"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
 
 [tool.ruff.lint.mccabe]
 max-complexity = 12
 
 [tool.ruff.lint.per-file-ignores]
 "signal_desk/i18n.py" = ["E501"]
-"tests/*" = ["S101"]  # assert is how pytest checks  # hand-written translations read better unwrapped
+"tests/*" = ["S101", "D1", "ANN"]  # assert is how pytest checks; test names document themselves
+"scripts/*" = ["D1", "ANN"]  # hand-written translations read better unwrapped
+
+[tool.mypy]
+python_version = "3.12"
+ignore_missing_imports = true
+warn_unused_ignores = true
+no_implicit_optional = true

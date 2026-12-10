@@ -11,8 +11,10 @@ Agents only ever see verified facts (ids + statements), never raw external text.
 from __future__ import annotations
 
 import re
+from collections.abc import Callable
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
+from typing import TypeVar
 
 from pydantic import BaseModel, Field
 
@@ -20,6 +22,9 @@ from signal_desk.citations import validate_claims
 from signal_desk.evidence import Claim, Evidence, Fact
 from signal_desk.llm import LLMError, generate_json
 from signal_desk.universe import INDEX_NAME, Stock
+
+_In = TypeVar("_In")
+_Out = TypeVar("_Out")
 
 ROLES = {
     "bull": "the BULL analyst. Make the strongest honest case that the stock will BEAT the index over the next 4 weeks.",
@@ -38,21 +43,25 @@ COMMON_RULES = """Rules:
 
 
 class Argument(BaseModel):
+    """One debate argument and the fact ids it cites."""
     text: str
     fact_ids: list[str]
 
 
 class AgentTurn(BaseModel):
+    """Structured output of one analyst's turn."""
     arguments: list[Argument] = Field(default_factory=list)
 
 
 class Rebuttals(BaseModel):
+    """Structured output of the single rebuttal round, one list per role."""
     bull: list[Argument] = Field(default_factory=list)
     bear: list[Argument] = Field(default_factory=list)
     skeptic: list[Argument] = Field(default_factory=list)
 
 
 class JudgeVerdict(BaseModel):
+    """Structured output of one independent judge."""
     key_points: list[Argument] = Field(default_factory=list)
     adjustment_pp: float = 0.0
     verdict: str = ""
@@ -61,6 +70,7 @@ class JudgeVerdict(BaseModel):
 
 @dataclass
 class DebateResult:
+    """Validated openings, rebuttals and judges' verdicts, plus rejected arguments and warnings."""
     openings: dict[str, list[Claim]] = field(default_factory=dict)
     rebuttals: dict[str, list[Claim]] = field(default_factory=dict)
     judges: list[dict] = field(default_factory=list)
@@ -92,17 +102,20 @@ def _validate(args: list[Argument], facts: dict[str, Fact], evidence: dict[str, 
     return valid
 
 
-def _parallel(fn, items):
+def _parallel(fn: Callable[[_In], _Out], items: list[_In]) -> list[_Out]:
+    """Run `fn` over `items` concurrently, preserving order."""
     with ThreadPoolExecutor(max_workers=len(items)) as pool:
         return list(pool.map(fn, items))
 
 
 def run_debate(stock: Stock, facts: list[Fact], evidence: dict[str, Evidence], anchor: dict, n_judges: int = 2) -> DebateResult:
+    """Run independent openings, one rebuttal round and independent judges over verified facts only."""
     out = DebateResult()
     facts_by_id = {f.id: f for f in facts}
     ctx = _context(stock, _facts_block(facts, evidence), anchor)
 
     def opening(role: str) -> AgentTurn:
+        """Ask one role for its independent opening arguments."""
         return generate_json(f"{ctx}\n\nWrite your opening arguments.", AgentTurn,
                              f"You are {ROLES[role]}\n{COMMON_RULES}", temperature=0.4)
 
@@ -115,6 +128,7 @@ def run_debate(stock: Stock, facts: list[Fact], evidence: dict[str, Evidence], a
         out.openings[role] = _validate(turn.arguments, facts_by_id, evidence, out.rejected)
 
     def transcript(exclude: str | None = None) -> str:
+        """Render the validated openings as text, optionally excluding one role."""
         parts = []
         for role, claims in out.openings.items():
             if role != exclude:
@@ -147,6 +161,7 @@ def run_debate(stock: Stock, facts: list[Fact], evidence: dict[str, Evidence], a
     )
 
     def judge(i: int) -> JudgeVerdict:
+        """Ask one independent judge for key points, a capped adjustment and what would change the view."""
         return generate_json(f"{ctx}\n\nDebate transcript:\n{full}\n\nGive your judgement.", JudgeVerdict,
                              judge_system, temperature=0.7)
 

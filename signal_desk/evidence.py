@@ -7,6 +7,7 @@ from dataclasses import dataclass, field
 
 @dataclass(frozen=True)
 class Evidence:
+    """A citable source item: computed price data (P*), fetched news (N*) or a feed item (U*)."""
     id: str  # "P1" for price data computed by us, "N1" for news
     kind: str  # "price" | "news"
     source_name: str
@@ -29,6 +30,7 @@ class Fact:
 
 @dataclass
 class Claim:
+    """A statement shown to the user, the facts it cites and, once validated, its resolved citations."""
     text: str
     fact_ids: list[str]
     stance: str = "neutral"  # positive | negative | neutral
@@ -37,4 +39,5 @@ class Claim:
 
 
 def number_ids(prefix: str, count: int) -> list[str]:
+    """Return sequential ids such as P1..Pn."""
     return [f"{prefix}{i}" for i in range(1, count + 1)]

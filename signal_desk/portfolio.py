@@ -26,12 +26,14 @@ RATE_HIKE_SHOCK = {"Financial Services": -0.06, "_other": -0.03}
 def target_weights(vols: dict[str, float], probs: dict[str, float], sectors: dict[str, str],
                    max_position: float = MAX_POSITION, max_sector: float = MAX_SECTOR,
                    min_cash: float = MIN_CASH) -> dict[str, float]:
+    """Inverse-volatility weights tilted by each forecast, capped per stock and sector, with a cash floor."""
     raw = {t: (1 / max(v, 1e-6)) * max(0.0, 1 + 2 * (probs.get(t, 0.5) - 0.5)) for t, v in vols.items()}
     budget = 1 - min_cash
     total = sum(raw.values()) or 1.0
     w = {t: raw[t] / total * budget for t in raw}
 
     def sector_total(s: str) -> float:
+        """Current total weight of one sector."""
         return sum(w[t] for t in w if sectors[t] == s)
 
     for _ in range(100):
@@ -56,6 +58,7 @@ def target_weights(vols: dict[str, float], probs: dict[str, float], sectors: dic
 
 
 def perf_metrics(daily: pd.Series, risk_free: float = RISK_FREE) -> dict:
+    """Total return, CAGR, annualised volatility, Sharpe ratio and maximum drawdown of daily returns."""
     daily = daily.dropna()
     equity = (1 + daily).cumprod()
     years = len(daily) / TRADING_DAYS
@@ -95,6 +98,7 @@ def backtest(prices: pd.DataFrame, weights: dict[str, float], risk_free: float =
 
 
 def betas(prices: pd.DataFrame, index: pd.Series) -> dict[str, float]:
+    """Each stock's beta to the index from daily returns."""
     rets = prices.pct_change().dropna()
     ir = index.pct_change().reindex(rets.index).dropna()
     rets = rets.loc[ir.index]
@@ -103,6 +107,7 @@ def betas(prices: pd.DataFrame, index: pd.Series) -> dict[str, float]:
 
 
 def stress_scenarios(weights: dict[str, float], beta: dict[str, float], sectors: dict[str, str]) -> dict[str, float]:
+    """Estimated portfolio loss for market falls (via beta) and an RBI rate-hike shock (via sector)."""
     stocks = {t: w for t, w in weights.items() if t != "CASH"}
     out = {}
     for fall in (0.10, 0.20):
@@ -114,11 +119,13 @@ def stress_scenarios(weights: dict[str, float], beta: dict[str, float], sectors:
 
 
 def worst_window(daily: pd.Series, days: int = 20) -> float:
+    """Worst cumulative return over any `days`-long window."""
     equity = (1 + daily).cumprod()
     return float((equity / equity.shift(days) - 1).min())
 
 
 def paper_positions(weights: dict[str, float], last_prices: dict[str, float], capital: float = 1_000_000) -> list[dict]:
+    """Whole-share paper positions for a capital amount at the latest prices."""
     rows = []
     for t, w in weights.items():
         if t == "CASH":

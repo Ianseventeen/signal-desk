@@ -10,6 +10,7 @@ INDEX_NAME = "NIFTY 50"
 
 @dataclass(frozen=True)
 class Stock:
+    """A covered NSE stock: ticker, name, sector, news query and relevance keywords."""
     ticker: str
     name: str
     sector: str

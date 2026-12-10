@@ -7,28 +7,35 @@ import streamlit as st
 from signal_desk import portfolio as P
 from signal_desk import snapshot
 from signal_desk.i18n import format_inr
+from signal_desk.research import ResearchResult
 from signal_desk.universe import BY_TICKER, INDEX_NAME, UNIVERSE
+
+MIN_STOCKS = 3  # fewer saved analyses than this cannot make a diversified portfolio
 
 
 @st.cache_data(ttl=3600, show_spinner=False)
 def portfolio_view() -> dict | None:
+    """Build the paper portfolio, its illustrative backtest and stress tests from saved analyses."""
     import pandas as pd
 
-    results = {s.ticker: snapshot.load(s.ticker) for s in UNIVERSE}
-    results = {t: r for t, r in results.items() if r is not None and r.metrics.get("history") is not None}
-    if len(results) < 3:
+    loaded = {s.ticker: snapshot.load(s.ticker) for s in UNIVERSE}
+    results: dict[str, ResearchResult] = {
+        t: r for t, r in loaded.items() if r is not None and r.metrics.get("history") is not None
+    }
+    if len(results) < MIN_STOCKS:
         return None
-    prices = pd.DataFrame({t: r.metrics["history"] for t, r in results.items()}).dropna()
+    tickers = list(results)
+    prices = pd.DataFrame({t: results[t].metrics["history"] for t in tickers}).dropna()
     index = next(iter(results.values())).metrics["index_history"].reindex(prices.index).ffill()
-    vols = {t: float(prices[t].pct_change().std() * 252 ** 0.5) for t in prices}
+    vols = {t: float(prices[t].pct_change().std() * 252 ** 0.5) for t in tickers}
     probs = {t: r.forecast.get("final", 0.5) for t, r in results.items()}
-    sectors = {t: BY_TICKER[t].sector for t in prices}
+    sectors = {t: BY_TICKER[t].sector for t in tickers}
     w = P.target_weights(vols, probs, sectors)
-    equal = {**{t: (1 - P.MIN_CASH) / len(prices) for t in prices}, "CASH": P.MIN_CASH}
+    equal = {**{t: (1 - P.MIN_CASH) / len(tickers) for t in tickers}, "CASH": P.MIN_CASH}
     ours = P.backtest(prices, w)
     return {
         "weights": w, "vols": vols, "probs": probs, "sectors": sectors,
-        "positions": P.paper_positions(w, {t: float(prices[t].iloc[-1]) for t in prices}),
+        "positions": P.paper_positions(w, {t: float(prices[t].iloc[-1]) for t in tickers}),
         "perf": {
             "Signal Desk portfolio (with drawdown rule)": P.perf_metrics(ours),
             "Same weights, no drawdown rule": P.perf_metrics(P.backtest(prices, w, drawdown_rule=False)),
@@ -40,10 +47,11 @@ def portfolio_view() -> dict | None:
         "stress": {**P.stress_scenarios(w, P.betas(prices, index), sectors),
                    "Worst 20 trading days in the last year": P.worst_window(ours)},
         "var": P.var_cvar(ours, 0.95),
-        "start": str(prices.index[0].date()), "end": str(prices.index[-1].date()),
+        "start": str(pd.Timestamp(prices.index[0]).date()), "end": str(pd.Timestamp(prices.index[-1]).date()),
     }
 
 def render_portfolio() -> None:
+    """Render the paper-portfolio tab."""
     st.header("📒 Paper portfolio — risk-managed, simulated money only")
     st.info("A **simulated** ₹10,00,000 portfolio for learning. No real money, no broker connection, not advice.", icon="🧾")
     v = portfolio_view()
