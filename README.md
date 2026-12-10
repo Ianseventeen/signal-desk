@@ -59,7 +59,7 @@ Judges can **add an item to the feed and re-run the analysis live**, or open the
 | Shock 3 | Poisoned document → ignores it | Blocked before any model reads it | `signal_desk/shield.py` | `tests/test_selftest.py`, `tests/test_app.py` |
 | Live | Add an item and re-run | Live feed form + one-click Market Shock presets, before → after with reasons | `signal_desk/ui/research_view.py` | `tests/test_app.py` |
 
-Security model: [`SECURITY.md`](SECURITY.md) · Quality gates (CI): `ruff` (incl. security, docstring and annotation rules) · `mypy` · `pytest` with coverage ≥ 85%.
+Security model: [`SECURITY.md`](SECURITY.md) · Quality gates (CI): `ruff` (incl. security, docstring and annotation rules) · `mypy` · `pytest` with coverage ≥ 95% (currently 96%, 120 offline tests).
 
 Product requirements: [`.claude/prds/signal-desk.prd.md`](.claude/prds/signal-desk.prd.md) · Research behind the design: [`docs/research-notes.md`](docs/research-notes.md)
 

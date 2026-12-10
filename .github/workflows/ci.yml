@@ -24,4 +24,4 @@ jobs:
       - name: Type check
         run: uv run mypy signal_desk
       - name: Tests (offline, no API key needed)
-        run: uv run pytest -q --cov=signal_desk --cov-report=term --cov-fail-under=85
+        run: uv run pytest -q --cov=signal_desk --cov-report=term --cov-fail-under=95

@@ -87,7 +87,8 @@ def fetch_close(ticker: str, period: str = "2y") -> pd.Series:
 
     hist = yf.Ticker(ticker).history(period=period, auto_adjust=True)
     close = hist["Close"].dropna()
-    close.index = close.index.tz_localize(None) if close.index.tz is not None else close.index
+    if getattr(close.index, "tz", None) is not None:  # empty results come back with a RangeIndex
+        close.index = close.index.tz_localize(None)
     return close
 
 

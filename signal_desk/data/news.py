@@ -132,7 +132,7 @@ def fetch_google_news(query: str, days: int = 14, timeout: int = 15, retries: in
             if exc.code != 429 or attempt == retries - 1:
                 raise
             time.sleep(2 * (attempt + 1))
-    return []
+    raise RuntimeError("unreachable: the last attempt either returns or raises")  # pragma: no cover
 
 
 def fetch_yfinance_news(ticker: str) -> list[dict]:
