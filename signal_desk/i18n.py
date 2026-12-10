@@ -51,6 +51,8 @@ T: dict[str, dict[str, str]] = {
                     "pt": "🧭 O que isso significa para você"},
     "listen": {"en": "🔊 Listen", "hi": "🔊 सुनें", "pt": "🔊 Ouvir"},
     "stop": {"en": "⏹ Stop", "hi": "⏹ रोकें", "pt": "⏹ Parar"},
+    "listen_ai": {"en": "🎧 Listen with an Indian AI voice (Gnani)", "hi": "🎧 भारतीय AI आवाज़ में सुनें (Gnani)",
+                  "ta": "🎧 இந்திய AI குரலில் கேளுங்கள் (Gnani)", "pt": "🎧 Ouvir com voz indiana de IA (Gnani)"},
     "glossary_title": {"en": "📖 Glossary — words in plain language", "hi": "📖 शब्दावली — आसान भाषा में",
                        "pt": "📖 Glossário — termos em linguagem simples"},
     "sources_note": {"en": "Claims below quote their sources in the original language (English).",

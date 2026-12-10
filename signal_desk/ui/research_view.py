@@ -19,6 +19,7 @@ from signal_desk.shield import ScreenReport, screen
 from signal_desk.ui.accessibility import L, speak_button
 from signal_desk.ui.formatting import chips, citation_chip, md_escape, short_date
 from signal_desk.universe import BY_TICKER, INDEX_NAME, UNIVERSE
+from signal_desk.voice import gnani_available, synthesize
 
 FEED_COOLDOWN_S = 20  # seconds between live-feed items per session
 UNKNOWN_SOURCE = "unknown source"
@@ -64,6 +65,12 @@ def cached_research(ticker: str, nonce: int = 0) -> ResearchResult:
             snapshot.save(result)
     return result
 
+@st.cache_data(show_spinner="Generating the Indian AI voice…", max_entries=64)
+def cached_voice(text: str, lang: str) -> bytes | None:
+    """Gnani text-to-speech, cached so replaying a summary costs no extra credits."""
+    return synthesize(text, lang)
+
+
 @st.cache_data(show_spinner=False)
 def backtest_summary() -> dict | None:
     """Cached backtest results for the forecast explainer."""
@@ -77,7 +84,14 @@ def render_explainer(r: ResearchResult) -> None:
         st.subheader(t("means_title", lang))
         for line in lines:
             st.markdown(f"- {md_escape(line)}")
-        speak_button(" ".join(lines), lang)
+        spoken = " ".join(lines)
+        if gnani_available(lang) and st.button(t("listen_ai", lang), key=f"gnani_{r.stock.ticker}_{lang}"):
+            audio = cached_voice(spoken, lang)
+            if audio:
+                st.audio(audio, format="audio/wav", autoplay=True)
+            else:
+                st.caption("Indian AI voice unavailable right now; the browser voice below still works.")
+        speak_button(spoken, lang)
     with st.expander(t("glossary_title", lang)):
         for term, meaning in GLOSSARY[lang]:
             st.markdown(f"**{md_escape(term)}** — {md_escape(meaning)}")

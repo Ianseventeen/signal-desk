@@ -92,7 +92,7 @@ Yahoo news ──────┴► relevance filter + dedupe ──► news evi
 
 - **"What this means for you"** — a plain-language summary generated *by code* from verified numbers (no AI, so it cannot invent anything), plus a glossary of every term (index, volatility, drawdown, Sharpe, beta, probability).
 - **Four languages: English, हिन्दी (Hindi), தமிழ் (Tamil) and Português** — interface, summary, disclaimers and glossary are hand-translated; cited claims stay in their source language because they are quotations.
-- **🔊 Listen** — the summary is read aloud with the browser's speech engine in `en-IN`, `hi-IN`, `ta-IN` or `pt-BR` (free, no API key).
+- **🎧 Indian AI voice** — the summary is read aloud in Hindi, Tamil or Indian English by **Gnani's Timbre** text-to-speech (sponsor credits, cached per summary); **🔊 Listen** falls back to the browser's speech engine in `en-IN`, `hi-IN`, `ta-IN` or `pt-BR` (free, no API key).
 - **Indian conventions** — rupee amounts use lakh/crore grouping (₹10,00,000), NSE tickers, the NIFTY 50 and RBI decisions as reference points.
 - **Accessibility** — information is never conveyed by colour alone (every stance has an icon *and* a label), charts have a text description, the page `lang` attribute follows the chosen language for screen readers, and the theme keeps high-contrast text.
 
@@ -121,6 +121,7 @@ uv run ruff check .
 |---|---|---|
 | [yfinance](https://github.com/ranaroussi/yfinance) | NSE prices, NIFTY 50 index, sector and P/E, company news | Free, no API key. Tickers end in `.NS`. Data from Yahoo Finance, subject to its terms. |
 | [Google News RSS](https://news.google.com/) (India edition) | Recent company news (last 14 days) | Free. Headlines and links to the original publishers, which are cited per claim. |
+| [Gnani Timbre TTS](https://docs.gnani.ai/) | Indian-language read-aloud voice | Sponsor credits; key in `.env` / Streamlit secrets as `GNANI_API_KEY`; optional (browser voice fallback). |
 
 ## AI models and tools used
 
