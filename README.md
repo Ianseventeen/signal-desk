@@ -31,7 +31,8 @@ Judges can **add an item to the feed and re-run the analysis live**.
 | 2. Debate & probabilistic forecast | ✅ Done |
 | 3. Manipulation shield & live feed | ✅ Done |
 | 4. Risk-managed paper portfolio | ✅ Done |
-| 5. Plain-language explainer & delivery | 🚧 Next |
+| 5. Plain-language explainer, voice | ✅ Done |
+| 6. Languages (English, हिन्दी, Português) & accessibility | ✅ Done |
 
 Product requirements: [`.claude/prds/signal-desk.prd.md`](.claude/prds/signal-desk.prd.md) · Research behind the design: [`docs/research-notes.md`](docs/research-notes.md)
 
@@ -59,6 +60,14 @@ Yahoo news ──────┴► relevance filter + dedupe ──► news evi
 - **Forecasts are anchored, not guessed.** The question is always *"will the stock beat the NIFTY 50 over the next 20 trading days?"*. A 10-year walk-forward backtest ([`docs/backtest.md`](docs/backtest.md), 776 out-of-sample forecasts) compared a 50% coin flip, each stock's historical base rate and a logistic model on price signals — **none beat the coin flip**, so the anchor is 50% and we say so. Independent AI judges may move it only from verified facts: median of the judges, capped at ±10 points, then halved.
 - **Debate without groupthink.** Bull, bear and skeptic write their openings independently and in parallel, answer each other once, and every argument must pass the same citation check. Two judges rule independently; their disagreement is shown as uncertainty.
 - **Dual-LLM separation** (inspired by the CaMeL / Dual LLM pattern): only the isolated reader ever sees raw news text; external text is fenced and the task is restated after it (spotlighting + sandwich).
+
+## Built for a first-time investor in India
+
+- **"What this means for you"** — a plain-language summary generated *by code* from verified numbers (no AI, so it cannot invent anything), plus a glossary of every term (index, volatility, drawdown, Sharpe, beta, probability).
+- **Three languages: English, हिन्दी (Hindi) and Português** — interface, summary, disclaimers and glossary are hand-translated; cited claims stay in their source language because they are quotations.
+- **🔊 Listen** — the summary is read aloud with the browser's speech engine in `en-IN`, `hi-IN` or `pt-BR` (free, no API key).
+- **Indian conventions** — rupee amounts use lakh/crore grouping (₹10,00,000), NSE tickers, the NIFTY 50 and RBI decisions as reference points.
+- **Accessibility** — information is never conveyed by colour alone (every stance has an icon *and* a label), charts have a text description, the page `lang` attribute follows the chosen language for screen readers, and the theme keeps high-contrast text.
 
 ## Getting started
 

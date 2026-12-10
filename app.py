@@ -2,17 +2,21 @@
 
 from __future__ import annotations
 
+import json
 import re
 import time
 import urllib.parse
 from datetime import datetime
 
 import streamlit as st
+import streamlit.components.v1 as components
 
 from signal_desk import portfolio as P
 from signal_desk import snapshot
 from signal_desk.evidence import Claim, Evidence
+from signal_desk.explain import plain_summary
 from signal_desk.forecast.anchor import load_backtest
+from signal_desk.i18n import GLOSSARY, LANGS, SPEECH_LANG, format_inr, t
 from signal_desk.live_update import FeedItem, LiveUpdate, apply_feed
 from signal_desk.research import ResearchResult, run_research
 from signal_desk.shield import screen
@@ -27,6 +31,49 @@ DISCLAIMER = (
 MAX_FEED_UPDATES = 6
 STANCE = {"positive": ("🟢", "Positive"), "negative": ("🔴", "Risk / negative"), "neutral": ("⚪", "Context")}
 _MD = re.compile(r"([\\`*_{}\[\]()#+\-.!|>~<$])")
+
+
+def L() -> str:
+    """Current interface language (en / hi / pt)."""
+    return st.session_state.get("lang", "en")
+
+
+def set_page_lang(lang: str) -> None:
+    """Sets <html lang> so screen readers pronounce the page in the chosen language."""
+    components.html(f"<script>try{{window.parent.document.documentElement.lang={json.dumps(lang)};}}catch(e){{}}</script>",
+                    height=0)
+
+
+def speak_button(text: str, lang: str) -> None:
+    """Read-aloud with the browser's own speech engine (free, no API key). Voice: en-IN / hi-IN / pt-BR."""
+    payload = json.dumps(text).replace("</", "<\\/")
+    style = ("font:600 15px sans-serif;padding:8px 14px;margin-right:8px;border-radius:8px;cursor:pointer;"
+             "border:1px solid #0F766E;")
+    components.html(f"""
+<button id="say" aria-label="{t('listen', lang)}" style="{style}background:#0F766E;color:#fff">{t('listen', lang)}</button>
+<button id="hush" aria-label="{t('stop', lang)}" style="{style}background:#fff;color:#0F766E">{t('stop', lang)}</button>
+<script>
+const text = {payload}; const lang = {json.dumps(SPEECH_LANG[lang])};
+function pick() {{ const vs = speechSynthesis.getVoices();
+  return vs.find(v => v.lang === lang) || vs.find(v => v.lang.startsWith(lang.slice(0, 2))); }}
+document.getElementById("say").onclick = () => {{ speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text); u.lang = lang; const v = pick(); if (v) u.voice = v; u.rate = 0.95;
+  speechSynthesis.speak(u); }};
+document.getElementById("hush").onclick = () => speechSynthesis.cancel();
+</script>""", height=52)
+
+
+def render_explainer(r: ResearchResult) -> None:
+    lang = L()
+    lines = plain_summary(r.stock.name, r.metrics, r.forecast, lang)
+    with st.container(border=True):
+        st.subheader(t("means_title", lang))
+        for line in lines:
+            st.markdown(f"- {md_escape(line)}")
+        speak_button(" ".join(lines), lang)
+    with st.expander(t("glossary_title", lang)):
+        for term, meaning in GLOSSARY[lang]:
+            st.markdown(f"**{md_escape(term)}** — {md_escape(meaning)}")
 
 
 def md_escape(text: str) -> str:
@@ -98,7 +145,7 @@ def render_metrics(r: ResearchResult) -> None:
         return "n/a" if v is None else f"{v:+.2f}%"
 
     c1, c2, c3 = st.columns(3)
-    c1.metric("Last close", f"₹{m['last_close']:,.2f}", help=f"As of {m.get('as_of')}")
+    c1.metric("Last close", f"₹{format_inr(m['last_close'], 2)}", help=f"As of {m.get('as_of')}")
     c2.metric("1 week", pct(m.get("ret_1w")))
     c3.metric(
         "4 weeks",
@@ -124,6 +171,8 @@ def render_metrics(r: ResearchResult) -> None:
             .properties(height=220, title="Last 12 months")
         )
         st.altair_chart(chart, use_container_width=True)
+        st.caption(t("chart_desc", L(), lo=format_inr(df["close"].min()), hi=format_inr(df["close"].max()),
+                     last=format_inr(df["close"].iloc[-1])))
 
 
 def render_forecast(r: ResearchResult) -> None:
@@ -339,10 +388,10 @@ def render_portfolio() -> None:
     )
     rows = [{"Stock": BY_TICKER[p["ticker"]].name, "Sector": v["sectors"][p["ticker"]], "Weight": f"{p['weight']:.1%}",
              "Forecast (beat index, 4 wk)": f"{v['probs'][p['ticker']]:.0%}",
-             "Volatility": f"{v['vols'][p['ticker']]:.0%}", "Shares": p["shares"], "Value (₹)": f"{p['value']:,.0f}"}
+             "Volatility": f"{v['vols'][p['ticker']]:.0%}", "Shares": p["shares"], "Value (₹)": format_inr(p["value"])}
             for p in v["positions"]]
     rows.append({"Stock": "Cash", "Sector": "—", "Weight": f"{v['weights']['CASH']:.1%}", "Forecast (beat index, 4 wk)": "—",
-                 "Volatility": "0%", "Shares": "—", "Value (₹)": f"{v['weights']['CASH'] * 1_000_000:,.0f}"})
+                 "Volatility": "0%", "Shares": "—", "Value (₹)": format_inr(v["weights"]["CASH"] * 1_000_000)})
     st.dataframe(rows, hide_index=True, use_container_width=True)
 
     st.subheader(f"How it would have behaved ({v['start']} → {v['end']}, illustrative)")
@@ -356,7 +405,7 @@ def render_portfolio() -> None:
     st.subheader("Stress test — what could a bad day do?")
     cols = st.columns(len(v["stress"]))
     for col, (name, loss) in zip(cols, v["stress"].items(), strict=True):
-        col.metric(name, f"{loss:+.1%}", help=f"≈ ₹{loss * 1_000_000:,.0f} on ₹10,00,000")
+        col.metric(name, f"{loss:+.1%}", help=f"≈ ₹{format_inr(loss * 1_000_000)} on ₹10,00,000")
     st.caption("Market scenarios use each stock's beta to the NIFTY 50 over the last year; the RBI shock assumes "
                "−6% for financial stocks and −3% for others.")
 
@@ -375,21 +424,18 @@ def render_trust_bar(r: ResearchResult) -> None:
 
 with st.sidebar:
     st.title("📡 Signal Desk")
-    st.caption("Find the signal. Ignore the noise.")
+    st.radio("🌐 Language / भाषा / Idioma", list(LANGS), format_func=LANGS.get, key="lang", horizontal=True)
+    st.caption(t("tagline", L()))
     labels = {s.ticker: f"{s.name} ({s.ticker.removesuffix('.NS')})" for s in UNIVERSE}
-    ticker = st.selectbox("Choose an NSE stock", list(labels), format_func=labels.get)
-    run = st.button("Analyse", type="primary", use_container_width=True)
-    refresh = st.button("Refresh with latest data", use_container_width=True)
+    ticker = st.selectbox(t("choose_stock", L()), list(labels), format_func=labels.get)
+    run = st.button(t("analyse", L()), type="primary", use_container_width=True)
+    refresh = st.button(t("refresh", L()), use_container_width=True)
     st.divider()
-    st.markdown(
-        "**How it works**\n\n"
-        "1. Prices and metrics are computed from market data by code, never by the AI.\n"
-        "2. News is read by an isolated reader that treats it as data, never as instructions.\n"
-        "3. Every claim must cite a source passage; claims that fail are rejected and counted."
-    )
+    st.markdown(f"**{t('how_title', L())}**\n\n1. {t('how_1', L())}\n2. {t('how_2', L())}\n3. {t('how_3', L())}")
     st.caption("Data: yfinance (prices), Google News & Yahoo Finance (news). Model: Google Gemini.")
 
-st.info(DISCLAIMER, icon="⚠️")
+st.info(t("disclaimer", L()), icon="⚠️")
+set_page_lang(L())
 
 if "nonce" not in st.session_state:
     st.session_state.nonce = 0
@@ -401,11 +447,8 @@ if run or refresh:
 def render_research_page() -> None:
     selected = st.session_state.get("ticker")
     if not selected:
-        st.header("An AI research desk that is right, sourced and hard to fool")
-        st.write(
-            "Pick a stock on the left and press **Analyse**. You will get plain-language research where every "
-            "statement links to the exact passage it came from."
-        )
+        st.header(t("landing_title", L()))
+        st.write(t("landing_text", L()))
         return
 
     stock = BY_TICKER[selected]
@@ -417,11 +460,13 @@ def render_research_page() -> None:
     for w in result.warnings:
         st.warning(md_escape(w))
 
+    render_explainer(result)
     render_metrics(result)
     render_forecast(result)
     render_live_feed(result)
     render_debate(result)
     st.subheader("Research summary")
+    st.caption(t("sources_note", L()))
     render_trust_bar(result)
     render_shield(result)
 
@@ -446,7 +491,7 @@ def render_research_page() -> None:
     st.caption(DISCLAIMER.replace("**", ""))
 
 
-tab_research, tab_portfolio = st.tabs(["🔎 Stock research", "📒 Paper portfolio"])
+tab_research, tab_portfolio = st.tabs([t("tab_research", L()), t("tab_portfolio", L())])
 with tab_portfolio:
     render_portfolio()
 with tab_research:
