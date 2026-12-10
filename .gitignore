@@ -3,6 +3,9 @@
 .env.*
 !.env.example
 
+# Private hackathon log written by the hourly scheduled check (contains email/WhatsApp notes)
+hackathon-updates.md
+
 # Claude Code local settings
 .claude/settings.local.json
 
@@ -32,3 +35,4 @@ cache/
 Thumbs.db
 .vscode/
 .idea/
+wake-ian.ps1

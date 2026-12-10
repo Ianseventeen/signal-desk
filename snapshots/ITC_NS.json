@@ -1,0 +1,2756 @@
+{
+ "version": 1,
+ "saved_at": "2026-12-10T04:48:59+00:00",
+ "ticker": "ITC.NS",
+ "metrics": {
+  "last_close": 302.1000061035156,
+  "ret_1w": 1.0367913389684347,
+  "ret_4w": 6.000002141584426,
+  "ret_12w": 16.505985470666285,
+  "index_ret_4w": 2.5238454003553956,
+  "excess_4w": 3.4761567412290306,
+  "high_52w": 388.40667724609375,
+  "low_52w": 255.0,
+  "pct_from_high": -22.220697067958582,
+  "vol_annual": 26.405152532447048,
+  "as_of": "2026-12-10"
+ },
+ "history": [
+  [
+   "2025-11-21",
+   388.8834228515625
+  ],
+  [
+   "2025-11-24",
+   384.78338623046875
+  ],
+  [
+   "2025-11-25",
+   382.1612548828125
+  ],
+  [
+   "2025-11-26",
+   383.5915222167969
+  ],
+  [
+   "2025-11-27",
+   385.4985046386719
+  ],
+  [
+   "2025-11-28",
+   385.4508361816406
+  ],
+  [
+   "2025-12-01",
+   385.4508361816406
+  ],
+  [
+   "2025-12-02",
+   382.3043212890625
+  ],
+  [
+   "2025-12-03",
+   381.875244140625
+  ],
+  [
+   "2025-12-04",
+   384.3066101074219
+  ],
+  [
+   "2025-12-05",
+   386.1182861328125
+  ],
+  [
+   "2025-12-08",
+   383.5915222167969
+  ],
+  [
+   "2025-12-09",
+   382.399658203125
+  ],
+  [
+   "2025-12-10",
+   384.4019775390625
+  ],
+  [
+   "2025-12-11",
+   384.1636047363281
+  ],
+  [
+   "2025-12-12",
+   381.49383544921875
+  ],
+  [
+   "2025-12-15",
+   383.5915222167969
+  ],
+  [
+   "2025-12-16",
+   383.0194091796875
+  ],
+  [
+   "2025-12-17",
+   381.2077941894531
+  ],
+  [
+   "2025-12-18",
+   381.7798767089844
+  ],
+  [
+   "2025-12-19",
+   382.399658203125
+  ],
+  [
+   "2025-12-22",
+   383.9729309082031
+  ],
+  [
+   "2025-12-23",
+   388.40667724609375
+  ],
+  [
+   "2025-12-24",
+   387.6915588378906
+  ],
+  [
+   "2025-12-26",
+   385.3554992675781
+  ],
+  [
+   "2025-12-29",
+   383.8775634765625
+  ],
+  [
+   "2025-12-30",
+   381.9705810546875
+  ],
+  [
+   "2025-12-31",
+   384.25897216796875
+  ],
+  [
+   "2026-01-01",
+   346.9295959472656
+  ],
+  [
+   "2026-01-02",
+   333.77130126953125
+  ],
+  [
+   "2026-01-05",
+   333.4376220703125
+  ],
+  [
+   "2026-01-06",
+   326.5248107910156
+  ],
+  [
+   "2026-01-07",
+   325.3805847167969
+  ],
+  [
+   "2026-01-08",
+   325.0468444824219
+  ],
+  [
+   "2026-01-09",
+   321.47125244140625
+  ],
+  [
+   "2026-01-12",
+   322.6631164550781
+  ],
+  [
+   "2026-01-13",
+   319.13519287109375
+  ],
+  [
+   "2026-01-14",
+   319.182861328125
+  ],
+  [
+   "2026-01-15",
+   319.182861328125
+  ],
+  [
+   "2026-01-16",
+   313.8909606933594
+  ],
+  [
+   "2026-01-19",
+   317.7049255371094
+  ],
+  [
+   "2026-01-20",
+   311.12579345703125
+  ],
+  [
+   "2026-01-21",
+   309.64788818359375
+  ],
+  [
+   "2026-01-22",
+   309.7432556152344
+  ],
+  [
+   "2026-01-23",
+   308.36065673828125
+  ],
+  [
+   "2026-01-27",
+   303.83154296875
+  ],
+  [
+   "2026-01-28",
+   306.2153015136719
+  ],
+  [
+   "2026-01-29",
+   303.7839050292969
+  ],
+  [
+   "2026-01-30",
+   307.1687927246094
+  ],
+  [
+   "2026-02-02",
+   300.06524658203125
+  ],
+  [
+   "2026-02-03",
+   301.924560546875
+  ],
+  [
+   "2026-02-04",
+   305.5264587402344
+  ],
+  [
+   "2026-02-05",
+   301.9732666015625
+  ],
+  [
+   "2026-02-06",
+   317.1595153808594
+  ],
+  [
+   "2026-02-09",
+   314.23907470703125
+  ],
+  [
+   "2026-02-10",
+   312.876220703125
+  ],
+  [
+   "2026-02-11",
+   309.80975341796875
+  ],
+  [
+   "2026-02-12",
+   309.0309753417969
+  ],
+  [
+   "2026-02-13",
+   305.4291076660156
+  ],
+  [
+   "2026-02-16",
+   309.5177307128906
+  ],
+  [
+   "2026-02-17",
+   316.8188171386719
+  ],
+  [
+   "2026-02-18",
+   323.6331787109375
+  ],
+  [
+   "2026-02-19",
+   317.3542175292969
+  ],
+  [
+   "2026-02-20",
+   318.32769775390625
+  ],
+  [
+   "2026-02-23",
+   316.7701416015625
+  ],
+  [
+   "2026-02-24",
+   314.9205322265625
+  ],
+  [
+   "2026-02-25",
+   311.2699890136719
+  ],
+  [
+   "2026-02-26",
+   309.8584289550781
+  ],
+  [
+   "2026-02-27",
+   305.2830810546875
+  ],
+  [
+   "2026-03-02",
+   306.548583984375
+  ],
+  [
+   "2026-03-04",
+   303.6768493652344
+  ],
+  [
+   "2026-03-05",
+   303.23876953125
+  ],
+  [
+   "2026-03-06",
+   301.48651123046875
+  ],
+  [
+   "2026-03-09",
+   297.8846435546875
+  ],
+  [
+   "2026-03-10",
+   300.8537292480469
+  ],
+  [
+   "2026-03-11",
+   300.8050842285156
+  ],
+  [
+   "2026-03-12",
+   296.0350341796875
+  ],
+  [
+   "2026-03-13",
+   293.455322265625
+  ],
+  [
+   "2026-03-16",
+   300.0749816894531
+  ],
+  [
+   "2026-03-17",
+   296.76513671875
+  ],
+  [
+   "2026-03-18",
+   295.986328125
+  ],
+  [
+   "2026-03-19",
+   290.0968017578125
+  ],
+  [
+   "2026-03-20",
+   291.9950866699219
+  ],
+  [
+   "2026-03-23",
+   282.7470397949219
+  ],
+  [
+   "2026-03-24",
+   283.52581787109375
+  ],
+  [
+   "2026-03-25",
+   287.8578186035156
+  ],
+  [
+   "2026-03-27",
+   286.88433837890625
+  ],
+  [
+   "2026-03-30",
+   280.0699768066406
+  ],
+  [
+   "2026-04-01",
+   283.9638977050781
+  ],
+  [
+   "2026-04-02",
+   285.0834045410156
+  ],
+  [
+   "2026-04-06",
+   287.0303649902344
+  ],
+  [
+   "2026-04-07",
+   290.5348815917969
+  ],
+  [
+   "2026-04-08",
+   294.4288024902344
+  ],
+  [
+   "2026-04-09",
+   294.9642028808594
+  ],
+  [
+   "2026-04-10",
+   296.1810607910156
+  ],
+  [
+   "2026-04-13",
+   290.72955322265625
+  ],
+  [
+   "2026-04-15",
+   294.0393981933594
+  ],
+  [
+   "2026-04-16",
+   295.35357666015625
+  ],
+  [
+   "2026-04-17",
+   298.6634216308594
+  ],
+  [
+   "2026-04-20",
+   296.9111633300781
+  ],
+  [
+   "2026-04-21",
+   301.4378356933594
+  ],
+  [
+   "2026-04-22",
+   297.39788818359375
+  ],
+  [
+   "2026-04-23",
+   297.20318603515625
+  ],
+  [
+   "2026-04-24",
+   293.6013488769531
+  ],
+  [
+   "2026-04-27",
+   295.7916564941406
+  ],
+  [
+   "2026-04-28",
+   296.3757629394531
+  ],
+  [
+   "2026-04-29",
+   307.86279296875
+  ],
+  [
+   "2026-04-30",
+   306.548583984375
+  ],
+  [
+   "2026-05-04",
+   302.8493957519531
+  ],
+  [
+   "2026-05-05",
+   303.19012451171875
+  ],
+  [
+   "2026-05-06",
+   302.4599914550781
+  ],
+  [
+   "2026-05-07",
+   299.24749755859375
+  ],
+  [
+   "2026-05-08",
+   299.29620361328125
+  ],
+  [
+   "2026-05-11",
+   297.7386169433594
+  ],
+  [
+   "2026-05-12",
+   292.7252197265625
+  ],
+  [
+   "2026-05-13",
+   296.3757629394531
+  ],
+  [
+   "2026-05-14",
+   299.0528259277344
+  ],
+  [
+   "2026-05-15",
+   301.2431640625
+  ],
+  [
+   "2026-05-18",
+   301.924560546875
+  ],
+  [
+   "2026-05-19",
+   302.0705871582031
+  ],
+  [
+   "2026-05-20",
+   299.3935241699219
+  ],
+  [
+   "2026-05-21",
+   299.8802490234375
+  ],
+  [
+   "2026-05-22",
+   293.6986999511719
+  ],
+  [
+   "2026-05-25",
+   295.8890075683594
+  ],
+  [
+   "2026-05-26",
+   293.6499938964844
+  ],
+  [
+   "2026-05-27",
+   291.95001220703125
+  ],
+  [
+   "2026-05-29",
+   286.8999938964844
+  ],
+  [
+   "2026-06-01",
+   279.6499938964844
+  ],
+  [
+   "2026-06-02",
+   283.25
+  ],
+  [
+   "2026-06-03",
+   277.0
+  ],
+  [
+   "2026-06-04",
+   280.29998779296875
+  ],
+  [
+   "2026-06-05",
+   280.70001220703125
+  ],
+  [
+   "2026-06-08",
+   279.45001220703125
+  ],
+  [
+   "2026-06-09",
+   280.0
+  ],
+  [
+   "2026-06-10",
+   283.6499938964844
+  ],
+  [
+   "2026-06-11",
+   282.3999938964844
+  ],
+  [
+   "2026-06-12",
+   285.1000061035156
+  ],
+  [
+   "2026-06-15",
+   287.8999938964844
+  ],
+  [
+   "2026-06-16",
+   291.6499938964844
+  ],
+  [
+   "2026-06-17",
+   290.75
+  ],
+  [
+   "2026-06-18",
+   291.1499938964844
+  ],
+  [
+   "2026-06-19",
+   292.5
+  ],
+  [
+   "2026-06-22",
+   291.25
+  ],
+  [
+   "2026-06-23",
+   290.0
+  ],
+  [
+   "2026-06-24",
+   290.3500061035156
+  ],
+  [
+   "2026-06-25",
+   290.0
+  ],
+  [
+   "2026-06-29",
+   290.70001220703125
+  ],
+  [
+   "2026-06-30",
+   286.95001220703125
+  ],
+  [
+   "2026-07-01",
+   290.29998779296875
+  ],
+  [
+   "2026-07-02",
+   289.8999938964844
+  ],
+  [
+   "2026-07-03",
+   289.95001220703125
+  ],
+  [
+   "2026-07-06",
+   288.25
+  ],
+  [
+   "2026-07-07",
+   288.75
+  ],
+  [
+   "2026-07-08",
+   280.6499938964844
+  ],
+  [
+   "2026-07-09",
+   282.04998779296875
+  ],
+  [
+   "2026-07-10",
+   281.75
+  ],
+  [
+   "2026-07-13",
+   279.6499938964844
+  ],
+  [
+   "2026-07-14",
+   275.54998779296875
+  ],
+  [
+   "2026-07-15",
+   276.6499938964844
+  ],
+  [
+   "2026-07-16",
+   279.3500061035156
+  ],
+  [
+   "2026-07-17",
+   280.70001220703125
+  ],
+  [
+   "2026-07-20",
+   282.70001220703125
+  ],
+  [
+   "2026-07-21",
+   281.0
+  ],
+  [
+   "2026-07-22",
+   280.79998779296875
+  ],
+  [
+   "2026-07-23",
+   281.29998779296875
+  ],
+  [
+   "2026-07-24",
+   283.45001220703125
+  ],
+  [
+   "2026-07-27",
+   285.8500061035156
+  ],
+  [
+   "2026-07-28",
+   284.6499938964844
+  ],
+  [
+   "2026-07-29",
+   286.25
+  ],
+  [
+   "2026-07-30",
+   285.04998779296875
+  ],
+  [
+   "2026-07-31",
+   281.0
+  ],
+  [
+   "2026-08-03",
+   287.0
+  ],
+  [
+   "2026-08-04",
+   289.0
+  ],
+  [
+   "2026-08-05",
+   286.95001220703125
+  ],
+  [
+   "2026-08-06",
+   285.8999938964844
+  ],
+  [
+   "2026-08-07",
+   286.1000061035156
+  ],
+  [
+   "2026-08-10",
+   282.6499938964844
+  ],
+  [
+   "2026-08-11",
+   279.0
+  ],
+  [
+   "2026-08-12",
+   276.1499938964844
+  ],
+  [
+   "2026-08-13",
+   278.5
+  ],
+  [
+   "2026-08-14",
+   278.20001220703125
+  ],
+  [
+   "2026-08-17",
+   273.04998779296875
+  ],
+  [
+   "2026-08-18",
+   270.0
+  ],
+  [
+   "2026-08-19",
+   267.04998779296875
+  ],
+  [
+   "2026-08-20",
+   271.6499938964844
+  ],
+  [
+   "2026-08-21",
+   269.3999938964844
+  ],
+  [
+   "2026-08-24",
+   269.70001220703125
+  ],
+  [
+   "2026-08-25",
+   271.3999938964844
+  ],
+  [
+   "2026-08-26",
+   270.25
+  ],
+  [
+   "2026-08-27",
+   269.0
+  ],
+  [
+   "2026-08-28",
+   266.0
+  ],
+  [
+   "2026-08-31",
+   255.5
+  ],
+  [
+   "2026-09-01",
+   266.6000061035156
+  ],
+  [
+   "2026-09-02",
+   266.29998779296875
+  ],
+  [
+   "2026-09-03",
+   263.0
+  ],
+  [
+   "2026-09-04",
+   264.1000061035156
+  ],
+  [
+   "2026-09-07",
+   263.5
+  ],
+  [
+   "2026-09-08",
+   263.5
+  ],
+  [
+   "2026-09-09",
+   260.79998779296875
+  ],
+  [
+   "2026-09-10",
+   259.29998779296875
+  ],
+  [
+   "2026-09-11",
+   259.8500061035156
+  ],
+  [
+   "2026-09-15",
+   258.0
+  ],
+  [
+   "2026-09-16",
+   264.1499938964844
+  ],
+  [
+   "2026-09-17",
+   266.20001220703125
+  ],
+  [
+   "2026-09-18",
+   262.29998779296875
+  ],
+  [
+   "2026-09-21",
+   267.0
+  ],
+  [
+   "2026-09-22",
+   265.79998779296875
+  ],
+  [
+   "2026-09-23",
+   270.1499938964844
+  ],
+  [
+   "2026-09-24",
+   268.0
+  ],
+  [
+   "2026-09-25",
+   269.0
+  ],
+  [
+   "2026-09-28",
+   265.20001220703125
+  ],
+  [
+   "2026-09-29",
+   265.1000061035156
+  ],
+  [
+   "2026-09-30",
+   262.75
+  ],
+  [
+   "2026-10-01",
+   255.89999389648438
+  ],
+  [
+   "2026-10-05",
+   268.8999938964844
+  ],
+  [
+   "2026-10-06",
+   266.70001220703125
+  ],
+  [
+   "2026-10-07",
+   265.70001220703125
+  ],
+  [
+   "2026-10-08",
+   255.0
+  ],
+  [
+   "2026-10-09",
+   266.0
+  ],
+  [
+   "2026-10-12",
+   257.8999938964844
+  ],
+  [
+   "2026-10-13",
+   261.0
+  ],
+  [
+   "2026-10-14",
+   261.5
+  ],
+  [
+   "2026-10-15",
+   263.8999938964844
+  ],
+  [
+   "2026-10-16",
+   263.5
+  ],
+  [
+   "2026-10-19",
+   260.79998779296875
+  ],
+  [
+   "2026-10-21",
+   262.0
+  ],
+  [
+   "2026-10-22",
+   258.8999938964844
+  ],
+  [
+   "2026-10-23",
+   257.8999938964844
+  ],
+  [
+   "2026-10-26",
+   260.5
+  ],
+  [
+   "2026-10-27",
+   260.0
+  ],
+  [
+   "2026-10-28",
+   259.5
+  ],
+  [
+   "2026-10-29",
+   265.0
+  ],
+  [
+   "2026-10-30",
+   265.6000061035156
+  ],
+  [
+   "2026-11-02",
+   266.3999938964844
+  ],
+  [
+   "2026-11-03",
+   273.8999938964844
+  ],
+  [
+   "2026-11-04",
+   280.0
+  ],
+  [
+   "2026-11-05",
+   278.8500061035156
+  ],
+  [
+   "2026-11-06",
+   283.1499938964844
+  ],
+  [
+   "2026-11-09",
+   278.79998779296875
+  ],
+  [
+   "2026-11-11",
+   285.0
+  ],
+  [
+   "2026-11-12",
+   284.04998779296875
+  ],
+  [
+   "2026-11-13",
+   285.0
+  ],
+  [
+   "2026-11-16",
+   295.1000061035156
+  ],
+  [
+   "2026-11-17",
+   293.29998779296875
+  ],
+  [
+   "2026-11-18",
+   296.6000061035156
+  ],
+  [
+   "2026-11-19",
+   301.0
+  ],
+  [
+   "2026-11-20",
+   299.1000061035156
+  ],
+  [
+   "2026-11-23",
+   301.0
+  ],
+  [
+   "2026-11-25",
+   309.25
+  ],
+  [
+   "2026-11-26",
+   307.0
+  ],
+  [
+   "2026-11-27",
+   304.70001220703125
+  ],
+  [
+   "2026-11-30",
+   310.54998779296875
+  ],
+  [
+   "2026-12-01",
+   308.25
+  ],
+  [
+   "2026-12-02",
+   303.5
+  ],
+  [
+   "2026-12-03",
+   299.0
+  ],
+  [
+   "2026-12-04",
+   302.1499938964844
+  ],
+  [
+   "2026-12-07",
+   304.5
+  ],
+  [
+   "2026-12-08",
+   301.79998779296875
+  ],
+  [
+   "2026-12-09",
+   300.5
+  ],
+  [
+   "2026-12-10",
+   302.1000061035156
+  ]
+ ],
+ "index_history": [
+  [
+   "2025-11-20",
+   26192.150390625
+  ],
+  [
+   "2025-11-21",
+   26068.150390625
+  ],
+  [
+   "2025-11-24",
+   25959.5
+  ],
+  [
+   "2025-11-25",
+   25884.80078125
+  ],
+  [
+   "2025-11-26",
+   26205.30078125
+  ],
+  [
+   "2025-11-27",
+   26215.55078125
+  ],
+  [
+   "2025-11-28",
+   26202.94921875
+  ],
+  [
+   "2025-12-01",
+   26175.75
+  ],
+  [
+   "2025-12-02",
+   26032.19921875
+  ],
+  [
+   "2025-12-03",
+   25986.0
+  ],
+  [
+   "2025-12-04",
+   26033.75
+  ],
+  [
+   "2025-12-05",
+   26186.44921875
+  ],
+  [
+   "2025-12-08",
+   25960.55078125
+  ],
+  [
+   "2025-12-09",
+   25839.650390625
+  ],
+  [
+   "2025-12-10",
+   25758.0
+  ],
+  [
+   "2025-12-11",
+   25898.55078125
+  ],
+  [
+   "2025-12-12",
+   26046.94921875
+  ],
+  [
+   "2025-12-15",
+   26027.30078125
+  ],
+  [
+   "2025-12-16",
+   25860.099609375
+  ],
+  [
+   "2025-12-17",
+   25818.55078125
+  ],
+  [
+   "2025-12-18",
+   25815.55078125
+  ],
+  [
+   "2025-12-19",
+   25966.400390625
+  ],
+  [
+   "2025-12-22",
+   26172.400390625
+  ],
+  [
+   "2025-12-23",
+   26177.150390625
+  ],
+  [
+   "2025-12-24",
+   26142.099609375
+  ],
+  [
+   "2025-12-26",
+   26042.30078125
+  ],
+  [
+   "2025-12-29",
+   25942.099609375
+  ],
+  [
+   "2025-12-30",
+   25938.849609375
+  ],
+  [
+   "2025-12-31",
+   26129.599609375
+  ],
+  [
+   "2026-01-01",
+   26146.55078125
+  ],
+  [
+   "2026-01-02",
+   26328.55078125
+  ],
+  [
+   "2026-01-05",
+   26250.30078125
+  ],
+  [
+   "2026-01-06",
+   26178.69921875
+  ],
+  [
+   "2026-01-07",
+   26140.75
+  ],
+  [
+   "2026-01-08",
+   25876.849609375
+  ],
+  [
+   "2026-01-09",
+   25683.30078125
+  ],
+  [
+   "2026-01-12",
+   25790.25
+  ],
+  [
+   "2026-01-13",
+   25732.30078125
+  ],
+  [
+   "2026-01-14",
+   25665.599609375
+  ],
+  [
+   "2026-01-16",
+   25694.349609375
+  ],
+  [
+   "2026-01-19",
+   25585.5
+  ],
+  [
+   "2026-01-20",
+   25232.5
+  ],
+  [
+   "2026-01-21",
+   25157.5
+  ],
+  [
+   "2026-01-22",
+   25289.900390625
+  ],
+  [
+   "2026-01-23",
+   25048.650390625
+  ],
+  [
+   "2026-01-27",
+   25175.400390625
+  ],
+  [
+   "2026-01-28",
+   25342.75
+  ],
+  [
+   "2026-01-29",
+   25418.900390625
+  ],
+  [
+   "2026-01-30",
+   25320.650390625
+  ],
+  [
+   "2026-02-02",
+   25088.400390625
+  ],
+  [
+   "2026-02-03",
+   25727.55078125
+  ],
+  [
+   "2026-02-04",
+   25776.0
+  ],
+  [
+   "2026-02-05",
+   25642.80078125
+  ],
+  [
+   "2026-02-06",
+   25693.69921875
+  ],
+  [
+   "2026-02-09",
+   25867.30078125
+  ],
+  [
+   "2026-02-10",
+   25935.150390625
+  ],
+  [
+   "2026-02-11",
+   25953.849609375
+  ],
+  [
+   "2026-02-12",
+   25807.19921875
+  ],
+  [
+   "2026-02-13",
+   25471.099609375
+  ],
+  [
+   "2026-02-16",
+   25682.75
+  ],
+  [
+   "2026-02-17",
+   25725.400390625
+  ],
+  [
+   "2026-02-18",
+   25819.349609375
+  ],
+  [
+   "2026-02-19",
+   25454.349609375
+  ],
+  [
+   "2026-02-20",
+   25571.25
+  ],
+  [
+   "2026-02-23",
+   25713.0
+  ],
+  [
+   "2026-02-24",
+   25424.650390625
+  ],
+  [
+   "2026-02-25",
+   25482.5
+  ],
+  [
+   "2026-02-26",
+   25496.55078125
+  ],
+  [
+   "2026-02-27",
+   25178.650390625
+  ],
+  [
+   "2026-03-02",
+   24865.69921875
+  ],
+  [
+   "2026-03-04",
+   24480.5
+  ],
+  [
+   "2026-03-05",
+   24765.900390625
+  ],
+  [
+   "2026-03-06",
+   24450.44921875
+  ],
+  [
+   "2026-03-09",
+   24028.05078125
+  ],
+  [
+   "2026-03-10",
+   24261.599609375
+  ],
+  [
+   "2026-03-11",
+   23866.849609375
+  ],
+  [
+   "2026-03-12",
+   23639.150390625
+  ],
+  [
+   "2026-03-13",
+   23151.099609375
+  ],
+  [
+   "2026-03-16",
+   23408.80078125
+  ],
+  [
+   "2026-03-17",
+   23581.150390625
+  ],
+  [
+   "2026-03-18",
+   23777.80078125
+  ],
+  [
+   "2026-03-19",
+   23002.150390625
+  ],
+  [
+   "2026-03-20",
+   23114.5
+  ],
+  [
+   "2026-03-23",
+   22512.650390625
+  ],
+  [
+   "2026-03-24",
+   22912.400390625
+  ],
+  [
+   "2026-03-25",
+   23306.44921875
+  ],
+  [
+   "2026-03-27",
+   22819.599609375
+  ],
+  [
+   "2026-03-30",
+   22331.400390625
+  ],
+  [
+   "2026-04-01",
+   22679.400390625
+  ],
+  [
+   "2026-04-02",
+   22713.099609375
+  ],
+  [
+   "2026-04-06",
+   22968.25
+  ],
+  [
+   "2026-04-07",
+   23123.650390625
+  ],
+  [
+   "2026-04-08",
+   23997.349609375
+  ],
+  [
+   "2026-04-09",
+   23775.099609375
+  ],
+  [
+   "2026-04-10",
+   24050.599609375
+  ],
+  [
+   "2026-04-13",
+   23842.650390625
+  ],
+  [
+   "2026-04-15",
+   24231.30078125
+  ],
+  [
+   "2026-04-16",
+   24196.75
+  ],
+  [
+   "2026-04-17",
+   24353.55078125
+  ],
+  [
+   "2026-04-20",
+   24364.849609375
+  ],
+  [
+   "2026-04-21",
+   24576.599609375
+  ],
+  [
+   "2026-04-22",
+   24378.099609375
+  ],
+  [
+   "2026-04-23",
+   24173.05078125
+  ],
+  [
+   "2026-04-24",
+   23897.94921875
+  ],
+  [
+   "2026-04-27",
+   24092.69921875
+  ],
+  [
+   "2026-04-28",
+   23995.69921875
+  ],
+  [
+   "2026-04-29",
+   24177.650390625
+  ],
+  [
+   "2026-04-30",
+   23997.55078125
+  ],
+  [
+   "2026-05-04",
+   24119.30078125
+  ],
+  [
+   "2026-05-05",
+   24032.80078125
+  ],
+  [
+   "2026-05-06",
+   24330.94921875
+  ],
+  [
+   "2026-05-07",
+   24326.650390625
+  ],
+  [
+   "2026-05-08",
+   24176.150390625
+  ],
+  [
+   "2026-05-11",
+   23815.849609375
+  ],
+  [
+   "2026-05-12",
+   23379.55078125
+  ],
+  [
+   "2026-05-13",
+   23412.599609375
+  ],
+  [
+   "2026-05-14",
+   23689.599609375
+  ],
+  [
+   "2026-05-15",
+   23643.5
+  ],
+  [
+   "2026-05-18",
+   23649.94921875
+  ],
+  [
+   "2026-05-19",
+   23618.0
+  ],
+  [
+   "2026-05-20",
+   23659.0
+  ],
+  [
+   "2026-05-21",
+   23654.69921875
+  ],
+  [
+   "2026-05-22",
+   23719.30078125
+  ],
+  [
+   "2026-05-25",
+   24031.69921875
+  ],
+  [
+   "2026-05-26",
+   23913.69921875
+  ],
+  [
+   "2026-05-27",
+   23907.150390625
+  ],
+  [
+   "2026-05-29",
+   23547.75
+  ],
+  [
+   "2026-06-01",
+   23382.599609375
+  ],
+  [
+   "2026-06-02",
+   23483.55078125
+  ],
+  [
+   "2026-06-03",
+   23405.599609375
+  ],
+  [
+   "2026-06-04",
+   23416.55078125
+  ],
+  [
+   "2026-06-05",
+   23366.69921875
+  ],
+  [
+   "2026-06-08",
+   23123.0
+  ],
+  [
+   "2026-06-09",
+   23242.099609375
+  ],
+  [
+   "2026-06-10",
+   23214.94921875
+  ],
+  [
+   "2026-06-11",
+   23161.599609375
+  ],
+  [
+   "2026-06-12",
+   23622.900390625
+  ],
+  [
+   "2026-06-15",
+   23853.900390625
+  ],
+  [
+   "2026-06-16",
+   23989.150390625
+  ],
+  [
+   "2026-06-17",
+   24085.69921875
+  ],
+  [
+   "2026-06-18",
+   24168.0
+  ],
+  [
+   "2026-06-19",
+   24013.099609375
+  ],
+  [
+   "2026-06-22",
+   24102.900390625
+  ],
+  [
+   "2026-06-23",
+   23824.099609375
+  ],
+  [
+   "2026-06-24",
+   24021.650390625
+  ],
+  [
+   "2026-06-25",
+   24056.0
+  ],
+  [
+   "2026-06-29",
+   23946.25
+  ],
+  [
+   "2026-06-30",
+   23865.75
+  ],
+  [
+   "2026-07-01",
+   24005.849609375
+  ],
+  [
+   "2026-07-02",
+   24175.69921875
+  ],
+  [
+   "2026-07-03",
+   24270.849609375
+  ],
+  [
+   "2026-07-06",
+   24430.349609375
+  ],
+  [
+   "2026-07-07",
+   24398.69921875
+  ],
+  [
+   "2026-07-08",
+   23882.05078125
+  ],
+  [
+   "2026-07-09",
+   23962.80078125
+  ],
+  [
+   "2026-07-10",
+   24206.900390625
+  ],
+  [
+   "2026-07-13",
+   24211.0
+  ],
+  [
+   "2026-07-14",
+   24052.05078125
+  ],
+  [
+   "2026-07-15",
+   24078.5
+  ],
+  [
+   "2026-07-16",
+   24072.75
+  ],
+  [
+   "2026-07-17",
+   24334.30078125
+  ],
+  [
+   "2026-07-20",
+   24238.5
+  ],
+  [
+   "2026-07-21",
+   24187.69921875
+  ],
+  [
+   "2026-07-22",
+   23996.25
+  ],
+  [
+   "2026-07-23",
+   23869.599609375
+  ],
+  [
+   "2026-07-24",
+   23767.44921875
+  ],
+  [
+   "2026-07-27",
+   23995.94921875
+  ],
+  [
+   "2026-07-28",
+   23985.349609375
+  ],
+  [
+   "2026-07-29",
+   24250.19921875
+  ],
+  [
+   "2026-07-30",
+   24317.150390625
+  ],
+  [
+   "2026-07-31",
+   24383.599609375
+  ],
+  [
+   "2026-08-03",
+   24774.30078125
+  ],
+  [
+   "2026-08-04",
+   24614.900390625
+  ],
+  [
+   "2026-08-05",
+   24624.650390625
+  ],
+  [
+   "2026-08-06",
+   24636.0
+  ],
+  [
+   "2026-08-07",
+   24570.650390625
+  ],
+  [
+   "2026-08-10",
+   24583.80078125
+  ],
+  [
+   "2026-08-11",
+   24471.69921875
+  ],
+  [
+   "2026-08-12",
+   24435.94921875
+  ],
+  [
+   "2026-08-13",
+   24395.849609375
+  ],
+  [
+   "2026-08-14",
+   24366.0
+  ],
+  [
+   "2026-08-17",
+   24287.650390625
+  ],
+  [
+   "2026-08-18",
+   24154.900390625
+  ],
+  [
+   "2026-08-19",
+   24078.30078125
+  ],
+  [
+   "2026-08-20",
+   24231.849609375
+  ],
+  [
+   "2026-08-21",
+   24252.0
+  ],
+  [
+   "2026-08-24",
+   24219.05078125
+  ],
+  [
+   "2026-08-25",
+   24334.55078125
+  ],
+  [
+   "2026-08-26",
+   24207.75
+  ],
+  [
+   "2026-08-27",
+   24090.849609375
+  ],
+  [
+   "2026-08-28",
+   24175.650390625
+  ],
+  [
+   "2026-08-31",
+   24080.400390625
+  ],
+  [
+   "2026-09-01",
+   24055.80078125
+  ],
+  [
+   "2026-09-02",
+   23914.44921875
+  ],
+  [
+   "2026-09-03",
+   23873.44921875
+  ],
+  [
+   "2026-09-04",
+   23897.69921875
+  ],
+  [
+   "2026-09-07",
+   23779.150390625
+  ],
+  [
+   "2026-09-08",
+   23635.099609375
+  ],
+  [
+   "2026-09-09",
+   23431.5
+  ],
+  [
+   "2026-09-10",
+   23477.80078125
+  ],
+  [
+   "2026-09-11",
+   23398.099609375
+  ],
+  [
+   "2026-09-15",
+   23118.599609375
+  ],
+  [
+   "2026-09-16",
+   23217.599609375
+  ],
+  [
+   "2026-09-17",
+   23270.599609375
+  ],
+  [
+   "2026-09-18",
+   23346.400390625
+  ],
+  [
+   "2026-09-21",
+   23414.30078125
+  ],
+  [
+   "2026-09-22",
+   23329.0
+  ],
+  [
+   "2026-09-23",
+   23446.80078125
+  ],
+  [
+   "2026-09-24",
+   23063.099609375
+  ],
+  [
+   "2026-09-25",
+   23140.5
+  ],
+  [
+   "2026-09-28",
+   22780.25
+  ],
+  [
+   "2026-09-29",
+   22716.19921875
+  ],
+  [
+   "2026-09-30",
+   22620.44921875
+  ],
+  [
+   "2026-10-01",
+   22421.94921875
+  ],
+  [
+   "2026-10-05",
+   22555.75
+  ],
+  [
+   "2026-10-06",
+   22776.099609375
+  ],
+  [
+   "2026-10-07",
+   22603.05078125
+  ],
+  [
+   "2026-10-08",
+   22231.80078125
+  ],
+  [
+   "2026-10-09",
+   22520.44921875
+  ],
+  [
+   "2026-10-12",
+   22363.349609375
+  ],
+  [
+   "2026-10-13",
+   22721.94921875
+  ],
+  [
+   "2026-10-14",
+   22622.69921875
+  ],
+  [
+   "2026-10-15",
+   22997.349609375
+  ],
+  [
+   "2026-10-16",
+   23146.150390625
+  ],
+  [
+   "2026-10-19",
+   22888.94921875
+  ],
+  [
+   "2026-10-21",
+   22811.349609375
+  ],
+  [
+   "2026-10-22",
+   22687.650390625
+  ],
+  [
+   "2026-10-23",
+   22600.0
+  ],
+  [
+   "2026-10-26",
+   22753.19921875
+  ],
+  [
+   "2026-10-27",
+   22749.75
+  ],
+  [
+   "2026-10-28",
+   22698.849609375
+  ],
+  [
+   "2026-10-29",
+   22936.75
+  ],
+  [
+   "2026-10-30",
+   23053.099609375
+  ],
+  [
+   "2026-11-02",
+   23440.80078125
+  ],
+  [
+   "2026-11-03",
+   23810.849609375
+  ],
+  [
+   "2026-11-04",
+   23960.599609375
+  ],
+  [
+   "2026-11-05",
+   24536.599609375
+  ],
+  [
+   "2026-11-06",
+   25030.349609375
+  ],
+  [
+   "2026-11-09",
+   25044.650390625
+  ],
+  [
+   "2026-11-11",
+   25255.05078125
+  ],
+  [
+   "2026-11-12",
+   25299.349609375
+  ],
+  [
+   "2026-11-13",
+   25144.30078125
+  ],
+  [
+   "2026-11-16",
+   25291.099609375
+  ],
+  [
+   "2026-11-17",
+   25387.400390625
+  ],
+  [
+   "2026-11-18",
+   25227.94921875
+  ],
+  [
+   "2026-11-19",
+   25514.30078125
+  ],
+  [
+   "2026-11-20",
+   25800.599609375
+  ],
+  [
+   "2026-11-23",
+   25349.650390625
+  ],
+  [
+   "2026-11-25",
+   25819.25
+  ],
+  [
+   "2026-11-26",
+   25884.5
+  ],
+  [
+   "2026-11-27",
+   25607.19921875
+  ],
+  [
+   "2026-11-30",
+   26150.55078125
+  ],
+  [
+   "2026-12-01",
+   25893.25
+  ],
+  [
+   "2026-12-02",
+   25670.0
+  ],
+  [
+   "2026-12-03",
+   25648.5
+  ],
+  [
+   "2026-12-04",
+   25698.900390625
+  ],
+  [
+   "2026-12-07",
+   25921.19921875
+  ],
+  [
+   "2026-12-08",
+   25935.349609375
+  ],
+  [
+   "2026-12-09",
+   25963.349609375
+  ],
+  [
+   "2026-12-10",
+   25892.44921875
+  ]
+ ],
+ "evidence": [
+  {
+   "id": "P1",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "ITC Limited (ITC.NS) closed at INR 302.10 on 2026-12-10.",
+   "url": "https://finance.yahoo.com/quote/ITC.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "P2",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "ITC Limited returned 1.04% over the last 1 week (5 trading days).",
+   "url": "https://finance.yahoo.com/quote/ITC.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "P3",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "Over the last 4 weeks (20 trading days) ITC Limited returned 6.00% versus 2.52% for the NIFTY 50, a difference of 3.48 percentage points.",
+   "url": "https://finance.yahoo.com/quote/ITC.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "P4",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "ITC Limited returned 16.51% over the last 12 weeks (60 trading days).",
+   "url": "https://finance.yahoo.com/quote/ITC.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "P5",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "Over the last 52 weeks ITC Limited traded between INR 255.00 and INR 388.41; the latest close is -22.22% from the 52-week high.",
+   "url": "https://finance.yahoo.com/quote/ITC.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "P6",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "The annualised volatility of ITC Limited over the last 60 trading days is 26.41%.",
+   "url": "https://finance.yahoo.com/quote/ITC.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "P7",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "ITC Limited trades at a trailing P/E ratio of 20.22.",
+   "url": "https://finance.yahoo.com/quote/ITC.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "P8",
+   "kind": "price",
+   "source_name": "yfinance",
+   "text": "ITC Limited is classified in the Consumer Defensive sector.",
+   "url": "https://finance.yahoo.com/quote/ITC.NS/history",
+   "published_at": "2026-12-10",
+   "title": ""
+  },
+  {
+   "id": "N1",
+   "kind": "news",
+   "source_name": "The Economic Times",
+   "text": "Eternal overtakes ITC, Bajaj Auto in market cap; nears Rs 4 lakh crore after 42% rally in 2026",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPX2xhc2pUZHE1N1liaXBWd2ItWHdzbzFTRGhMS2RiM0FSZy16UHlpd2lBZ25HZndRall1cV92VG9mdkpsazBHQVZkbGxmTi02S1F2UERudDByaTBpM0trT3dwc1ROWEI1N0pjdGttaXFZZ3NhWGQzc0g4bFhFMzZLNDMybzRrZ18tNm1QeEYxd1U3TWtYTjYwejlha1NDVERXSEFWQWFHNEltZEcycGV1MGZSSFFsZVlJX2xTSzlXNWFhUXBvZEdlb2J3SXNLOV9EeDY1UDdPdEdGaTRORHF1QkluOFRyZEdrTlA0djBzX1VFSF81M0J3TXE2QTR6QdIB_gFBVV95cUxPX2xhc2pUZHE1N1liaXBWd2ItWHdzbzFTRGhMS2RiM0FSZy16UHlpd2lBZ25HZndRall1cV92VG9mdkpsazBHQVZkbGxmTi02S1F2UERudDByaTBpM0trT3dwc1ROWEI1N0pjdGttaXFZZ3NhWGQzc0g4bFhFMzZLNDMybzRrZ18tNm1QeEYxd1U3TWtYTjYwejlha1NDVERXSEFWQWFHNEltZEcycGV1MGZSSFFsZVlJX2xTSzlXNWFhUXBvZEdlb2J3SXNLOV9EeDY1UDdPdEdGaTRORHF1QkluOFRyZEdrTlA0djBzX1VFSF81M0J3TXE2QTR6QQ?oc=5",
+   "published_at": "2026-12-09T13:11:00Z",
+   "title": "Eternal overtakes ITC, Bajaj Auto in market cap; nears Rs 4 lakh crore after 42% rally in 2026"
+  },
+  {
+   "id": "N2",
+   "kind": "news",
+   "source_name": "ET HealthWorld",
+   "text": "A pinch of salt against anaemia: ITC\u2019s Aashirvaad Iron Shakti Salt wins Maternal & Child Nutrition Product..",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPVEtBUmdzSTNRVUlIOWo5aHY5cHQ0UXJySlhQUTdiZmxSa3R6QWZEaW9TQUljam55TnFYN0tVVVk1OFZJdkYzbWU5cDcxRDgycVNFbVJfQ01xbnNUdl9vdWZCaTZBYU1PUV9iZGJSUW9xeVU5S2pYdURDQi1xOW04aGZidVRJYklnQkpYQUItSjZjcVRFRTNvZmhjbzg1aU5LYlNWNG44aU96NkVaYW9CLXd3YmlEallKa2RYVnk5M25fSTlPMUhMbnJzcnNEcmpkbGw4TTdORzF5OHdhUFA1R1c4Tm9OeEN4dmJmQmh0VzJNRmowdjZtNjhfenltWXVBbjNqYjRrNlF4Rnhic3MtYzVaUjnSAZQCQVVfeXFMT1RLQVJnc0kzUVVJSDlqOWh2OXB0NFFyckpYUFE3YmZsUmt0ekFmRGlvU0FJY2pueU5xWDdLVVVZNThWSXZGM21lOXA3MUQ4MnFTRW1SX0NNcW5zVHZfb3VmQmk2QWFNT1FfYmRiUlFvcXlVOUtqWHVEQ0ItcTltOGhmYnVUSWJJZ0JKWEFCLUo2Y3FURUUzb2ZoY284NWlOS2JTVjRuOGlPejZFWmFvQi13d2JpRGpZSmtkWFZ5OTNuX0k5TzFITG5yc3JzRHJqZGxsOE03TkcxeTh3YVBQNUdXOE5vTnhDeHZiZkJodFcyTUZqMHY2bTY4X3p5bVl1QW4zamI0azZReEZ4YnNzLWM1WlI5?oc=5",
+   "published_at": "2026-12-09T13:09:28Z",
+   "title": "A pinch of salt against anaemia: ITC\u2019s Aashirvaad Iron Shakti Salt wins Maternal & Child Nutrition Product.."
+  },
+  {
+   "id": "N3",
+   "kind": "news",
+   "source_name": "scanx.trade",
+   "text": "Vodafone Idea receives \u20b91.04 crore CGST penalty for FY21 ITC claim violation",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUko5QmlKTFJOS3FvQnhPQ2RoQ01Tc0xpLXdfaElyc0xxTW90Q1FfcDhnZnY1cGhuNXdnQ0paeTg3SlhBdXlkNjZ0UVdfSWo4anc5dTNmZTc1UHpMTDdMU2lkcmdYOGNoUWZJVFVEOVhmRXFlVFBrb2Yyc0R4b2xxOHJVNnlabnlvSHVmWVBKSG9LVU1DRWE2cHlIT0ZCNUdkMDhRMVVpQmFQNVlQU2hGWmVFQnBBUnlEbXc?oc=5",
+   "published_at": "2026-12-09T13:01:33Z",
+   "title": "Vodafone Idea receives \u20b91.04 crore CGST penalty for FY21 ITC claim violation"
+  },
+  {
+   "id": "N4",
+   "kind": "news",
+   "source_name": "Business Today",
+   "text": "Eternal pips ITC, adds Rs 24,000 crore in market cap; here's why",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNazU3U1lpVDMtZXIwWDRjWkF3Y2JJYXBBd21HTnd6YmI1UjlST2E1MExNZVlOSGtPSVo1ZlMxVkhHc3pKWjNqck1qZHROTXZ1bGh2Z1czZlNIQ3NsNVRlX0oxeldRZmJ5SjNJdG42RFFnSGFSOWpBcDlUNnhhR3o4TnpYcXpaLXdOWVR5WFZwMXVUSEVScm5MdXBPVUg2WF9KMXc3cHBxQWFnNXhuUnAtUk9ISVNWTkREa3pBem05aW1VejFkSXU5QmdKODHSAcwBQVVfeXFMTWs1N1NZaVQzLWVyMFg0Y1pBd2NiSWFwQXdtR053emJiNVI5Uk9hNTBMTWVZTkhrT0laNWZTMVZIR3N6SlozanJNamR0Tk12dWxodmdXM2ZTSENzbDVUZV9KMXpXUWZieUozSXRuNkRRZ0hhUjlqQXA5VDZ4YUd6OE56WHF6Wi13TllUeVhWcDF1VEhFUnJuTHVwT1VINlhfSjF3N3BwcUFhZzV4blJwLVJPSElTVk5ERGt6QXptOWltVXoxZEl1OUJnSjgx?oc=5",
+   "published_at": "2026-12-09T07:35:10Z",
+   "title": "Eternal pips ITC, adds Rs 24,000 crore in market cap; here's why"
+  },
+  {
+   "id": "N5",
+   "kind": "news",
+   "source_name": "https://safariindia.com/",
+   "text": "ITC Hotels Posts Q1 Gains, Advances Expansion Strategy",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Va2tpOXVFVUlralZYM19MdjJoVVVkU3RUcmlfY1hXLThQRlJiclluY2wtRTJqQzVlYjNNNnhzeXhlVDhvdUk0X2tsVjlFOTdxQ21FRHRaZzNiM1NvTFBLTjRmMm1hNUxHQmtTYVVyMFdNaVFSWVEtNg?oc=5",
+   "published_at": "2026-12-08T09:10:43Z",
+   "title": "ITC Hotels Posts Q1 Gains, Advances Expansion Strategy"
+  },
+  {
+   "id": "N6",
+   "kind": "news",
+   "source_name": "The Samikhsya",
+   "text": "CCI Approves ITC Infotech-Happiest Minds Merger",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUmJmRWc5T0l6VlY2X0Z2d19fZ3FwU3djZU9oV2JGMnNDTHUtNlNETVlVUDYzcTk5UnQwUjZsLTc2b3Y5b3RvQ3BVcWxERlc3cVNKM0YxTGY3V3lmTnhmWmswMzlXcFVWS1E5dXBZeEpLY2M0NW1hdE9vbmhsS2d2dThGZ3otakU0?oc=5",
+   "published_at": "2026-12-04T12:52:02Z",
+   "title": "CCI Approves ITC Infotech-Happiest Minds Merger"
+  },
+  {
+   "id": "N7",
+   "kind": "news",
+   "source_name": "StockInvest.us",
+   "text": "Itc Stock Price Forecast. Should You Buy ITC.NS?",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBDWGdaZ3dYUzdEWDJtb0Q0S1N2RHJKZHJGQk9UUnd2X29XbGJWc1ZLN1hSSTV4UWMzU3JLUXVUSHpPZW1IOFVnMVpfVQ?oc=5",
+   "published_at": "2026-12-04T12:48:31Z",
+   "title": "Itc Stock Price Forecast. Should You Buy ITC.NS?"
+  },
+  {
+   "id": "N8",
+   "kind": "news",
+   "source_name": "Equitypandit",
+   "text": "ITC Outlook for the Week",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA1MHNTYTB5ZzIyY0o3d3JTc2VjQzgwTHJ1LWdBUVRsV05naXFSMFNNQXlhU2tYTmUwT1RvVnhlZFNwdHB4NGlFYXFWVE41b3YtSXJhaXRvdFlxZWQ5czZMNDBlSFc?oc=5",
+   "published_at": "2026-12-04T08:00:00Z",
+   "title": "ITC Outlook for the Week"
+  },
+  {
+   "id": "N9",
+   "kind": "news",
+   "source_name": "Kotak Neo",
+   "text": "ITC Infotech-Happiest Minds Merger Gets CCI Nod Ahead of Proposed Stock Market Listing",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMlEtbElUeGVmUUkzY3g1V2VpQnJ0MDlIeG1WWGxOTUFNYUNJNFhVdnNCWkR6eWNJRVZFczQyYlp4d1Vqb0kzVVhXY0FNNTlPWHlybnJESkVFYldlRW1YVnhvdmpmZk9iQTJidFVJbkgyVms1S3N0ZjBKMWo4LUVVejNmQ2FraEc5WHpPUGFEdmFVS3lpV25rWkdrS0l1ZnNwd2lVaFRwOGJUZ0tDUnJ4SXpXR0Z2Z0VtSThjaC04VTIyUQ?oc=5",
+   "published_at": "2026-12-03T11:06:29Z",
+   "title": "ITC Infotech-Happiest Minds Merger Gets CCI Nod Ahead of Proposed Stock Market Listing"
+  },
+  {
+   "id": "N10",
+   "kind": "news",
+   "source_name": "Business Today",
+   "text": "ITC takes a breather, stock falls below Rs 300 mark after seven days",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTXRteFh3bnBHZjE0SnRSbVB1MEh2LUt0N2UzbDdRTjlKNDNNdGJhNTJwRThmNUQybjh0MG9QZDJQMlJJeXJrcG8xVlVVRmgwN1VaMDF5bnFfSkRVYXF2VGNCYi13MU5oRThnSDlqUGYwU0tNeEFEczZTbW5zell4QnNDc2JVR0QzUDlfNm1uem1oTUhNbURrbDJwLUFfWmJpUFlSMFVIdTVsaXdpM3JrWTVhV3hSMnlpMGYtNWZheHppZTZqS3B6UFNYWnplLWM00gHWAUFVX3lxTE1HUWRGQl9lYm5ZNUlSM3hKZDJvbXUxZ3BwMjlzT0RZZEFsVTQybG1pQlhPcmd2ZERnNTZ2X21oWlpiSTJESVBWNElpNG9jQW82a3BZdURtamktN0FMZW5tTFVwZndXWExDZVp2TXFkbnZpNGxSVGxuS1hIZlNzLWwwaUdBajlxRWpCbVI3U241Ui03cEc5UXRYOHJuUWtIczZZNjZuZXBQTk45NGpkM1REV3dRYmc3aGlWT3I3Y0V5d3FlUGt0eG91TDMxU3ZQenhEYmVZV0E?oc=5",
+   "published_at": "2026-12-03T10:32:02Z",
+   "title": "ITC takes a breather, stock falls below Rs 300 mark after seven days"
+  },
+  {
+   "id": "N11",
+   "kind": "news",
+   "source_name": "Securities.io",
+   "text": "ITC Infotech Merger With Happiest Minds Clears Indian Antitrust Review",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOelJjNGVFbjBpYzNlWTNWb0FmTG9RVDlwVWRGejF3REdkcTVhOC0yTjVRNVZ0cC1qSXlVaE9oWXVtY2FRZlJPdmZuN2NoaG94b3FkcFR3OHliY1AtanVQbUQyM3YxeGY1enFHYjBxTDk4VWUzbHlJa3E2czZHQ3hjUTRodmVkZ1ZDWEtRd0pqRUlqQ1A4d3cxQ2FDUFgtUQ?oc=5",
+   "published_at": "2026-12-03T08:09:26Z",
+   "title": "ITC Infotech Merger With Happiest Minds Clears Indian Antitrust Review"
+  },
+  {
+   "id": "N12",
+   "kind": "news",
+   "source_name": "Sahi",
+   "text": "Happiest Minds Secures CCI Approval For Merger With ITC Infotech",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYlFWbWQ1RHBFbDZIY2Y4NE93WEJOY3hyZmpORERPTjhMazRxOU5PeVZKalNlajlYcXV5SEhSQVZjR1V5ajItYmc0RDN5UDhqT25KU21zWnM5NWZFMTQ5LXh1ckZ0ejVmd0UzLXJzTFVYTlNMaWlSSlh4R2RlYWZxRzE4cW5XSWR6MVppd3Q3cHI0b2dr?oc=5",
+   "published_at": "2026-12-03T08:08:17Z",
+   "title": "Happiest Minds Secures CCI Approval For Merger With ITC Infotech"
+  },
+  {
+   "id": "N13",
+   "kind": "news",
+   "source_name": "TradingView",
+   "text": "Happiest Minds Receives CCI Approval for Proposed Combination with ITC Infotech",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOV0g2d2VIR0FDaWR2MlRfYUh0UEdxTjhYY2FsSzRERF9td0EtQ2xvdldmdmJpbWNMeEo5X3FGakZJSkx0aEFCS3VzRC1FREoxcHM3WkR4ekpiMDNoZ1FaUHdFZXVRX1ZLdXQzenRCaFFZcEpBNVlxQmFmeDE0eExvTjhuUkFKcDZrNHdfNk55YUZBVG1iQks0Z08zNTFvR1FPUjNfTWpqb2Uza2thQk8takNXOE1YNjlmQVB2VDVGbzdwYll2MXdrbnZBSmpzY1JYSjMtX3R0bw?oc=5",
+   "published_at": "2026-12-03T07:50:00Z",
+   "title": "Happiest Minds Receives CCI Approval for Proposed Combination with ITC Infotech"
+  },
+  {
+   "id": "N14",
+   "kind": "news",
+   "source_name": "NiftyTrader",
+   "text": "Happiest Minds Shares Jump Over 13% Intraday: \u20b91,330 Crore ITC Deal Opens Door to November 2027 Listing",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVXlIRkxKVWxvRzc1eVVOLVFIVzVlX0pDZEFjUEZIU3VDcG1Bbmxkb3BHeUdJYm1IOFpxazZtRjFDNU1fYjRZLUtKOVQ3cE96dDlyRzdQdXczOEFsRGVXM2g1R3pCbG9NQmZtNjJXLVNPZVVDN2RfQWllOTlvTHUzUFNR?oc=5",
+   "published_at": "2026-12-03T06:35:55Z",
+   "title": "Happiest Minds Shares Jump Over 13% Intraday: \u20b91,330 Crore ITC Deal Opens Door to November 2027 Listing"
+  },
+  {
+   "id": "N15",
+   "kind": "news",
+   "source_name": "Moneycontrol.com",
+   "text": "Happiest Minds shares surge nearly 12% after CCI approves ITC Infotech stake acquisition, merger",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZU04SXpSQ1pUdnR3dVQ0enMtd19HUFFpYnFaQkd3b0VwWkJxMENyckxvZE40TTM4a3hRSklqVGw4a3hyNU1VMXBmRGpNNlBpa0hiVXNmLXN4SUxuZUFiM01OQjlsc0paUWdQYVd3ODMxY2phQlRELUlCNDBONEk5Ni1Mc0U5UlZkVjJTMUQ0LUdTT2ptVXpEbzdPNDA2eHhVLXg0WTNlQmw5ay1Xc1RmQTRtWDJsYTdvU2trLVk2Sng0TkVfMm9yZUhMU2ZKSThNTklvMVdOY0VhU1oxTGRidjAwNWE5MkRWeVNMMjBwTjfSAfYBQVVfeXFMTW1FTFdoYy1BeVVrckRSX29HMnNDM3dHREViU3RuUk5heG55OGNCczJjWXd1REdzbFc1RlktZFBUQkEyUHpPMUVUNWF6VHZvUmpkcllfSGwzeE9SYmpuc0tRaGZoVGRXNUJFX2s5N0ZEa3djQ2VzaWViMzRWVWFDbWZpSXZFM0JaWUgzRmJMY21rNU1QeS1VRG9oVHRXTFNVSHlya0h1NkpQUXpmWWFiOFUzMkpPbXNfUHdScWM0R3U4Y0EtaVRTUV9kdkpYTWFXY2kwR1BsT292RFpzUHlZZXZIdWpCMHZXeUxzdkZSdlRmaVJOcWxB?oc=5",
+   "published_at": "2026-12-03T05:14:29Z",
+   "title": "Happiest Minds shares surge nearly 12% after CCI approves ITC Infotech stake acquisition, merger"
+  }
+ ],
+ "facts": [
+  {
+   "id": "P1",
+   "evidence_id": "P1",
+   "statement": "ITC Limited (ITC.NS) closed at INR 302.10 on 2026-12-10.",
+   "quote": "ITC Limited (ITC.NS) closed at INR 302.10 on 2026-12-10.",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "P2",
+   "evidence_id": "P2",
+   "statement": "ITC Limited returned 1.04% over the last 1 week (5 trading days).",
+   "quote": "ITC Limited returned 1.04% over the last 1 week (5 trading days).",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "P3",
+   "evidence_id": "P3",
+   "statement": "Over the last 4 weeks (20 trading days) ITC Limited returned 6.00% versus 2.52% for the NIFTY 50, a difference of 3.48 percentage points.",
+   "quote": "Over the last 4 weeks (20 trading days) ITC Limited returned 6.00% versus 2.52% for the NIFTY 50, a difference of 3.48 percentage points.",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "P4",
+   "evidence_id": "P4",
+   "statement": "ITC Limited returned 16.51% over the last 12 weeks (60 trading days).",
+   "quote": "ITC Limited returned 16.51% over the last 12 weeks (60 trading days).",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "P5",
+   "evidence_id": "P5",
+   "statement": "Over the last 52 weeks ITC Limited traded between INR 255.00 and INR 388.41; the latest close is -22.22% from the 52-week high.",
+   "quote": "Over the last 52 weeks ITC Limited traded between INR 255.00 and INR 388.41; the latest close is -22.22% from the 52-week high.",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "P6",
+   "evidence_id": "P6",
+   "statement": "The annualised volatility of ITC Limited over the last 60 trading days is 26.41%.",
+   "quote": "The annualised volatility of ITC Limited over the last 60 trading days is 26.41%.",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "P7",
+   "evidence_id": "P7",
+   "statement": "ITC Limited trades at a trailing P/E ratio of 20.22.",
+   "quote": "ITC Limited trades at a trailing P/E ratio of 20.22.",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "P8",
+   "evidence_id": "P8",
+   "statement": "ITC Limited is classified in the Consumer Defensive sector.",
+   "quote": "ITC Limited is classified in the Consumer Defensive sector.",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "F1",
+   "evidence_id": "N1",
+   "statement": "Eternal surpassed ITC in market capitalization.",
+   "quote": "Eternal overtakes ITC, Bajaj Auto in market cap; nears Rs 4 lakh crore after 42% rally in 2026",
+   "sentiment": "negative"
+  },
+  {
+   "id": "F2",
+   "evidence_id": "N2",
+   "statement": "ITC's Aashirvaad Iron Shakti Salt won the Maternal & Child Nutrition Product recognition.",
+   "quote": "ITC\u2019s Aashirvaad Iron Shakti Salt wins Maternal & Child Nutrition Product..",
+   "sentiment": "positive"
+  },
+  {
+   "id": "F3",
+   "evidence_id": "N5",
+   "statement": "ITC Hotels posted gains for the first quarter and is advancing its expansion plans.",
+   "quote": "ITC Hotels Posts Q1 Gains, Advances Expansion Strategy",
+   "sentiment": "positive"
+  },
+  {
+   "id": "F4",
+   "evidence_id": "N6",
+   "statement": "The Competition Commission of India granted approval for the merger between ITC Infotech and Happiest Minds.",
+   "quote": "CCI Approves ITC Infotech-Happiest Minds Merger",
+   "sentiment": "positive"
+  },
+  {
+   "id": "F5",
+   "evidence_id": "N9",
+   "statement": "The ITC Infotech and Happiest Minds merger received approval from the CCI ahead of a planned stock market listing.",
+   "quote": "ITC Infotech-Happiest Minds Merger Gets CCI Nod Ahead of Proposed Stock Market Listing",
+   "sentiment": "positive"
+  },
+  {
+   "id": "F6",
+   "evidence_id": "N10",
+   "statement": "ITC's share price dropped below Rs 300 after seven days.",
+   "quote": "ITC takes a breather, stock falls below Rs 300 mark after seven days",
+   "sentiment": "negative"
+  },
+  {
+   "id": "F7",
+   "evidence_id": "N11",
+   "statement": "The merger between ITC Infotech and Happiest Minds has cleared Indian antitrust review.",
+   "quote": "ITC Infotech Merger With Happiest Minds Clears Indian Antitrust Review",
+   "sentiment": "positive"
+  },
+  {
+   "id": "F8",
+   "evidence_id": "N14",
+   "statement": "A Rs 1,330 crore deal involving ITC and Happiest Minds opens the path toward a November 2027 listing.",
+   "quote": "\u20b91,330 Crore ITC Deal Opens Door to November 2027 Listing",
+   "sentiment": "positive"
+  },
+  {
+   "id": "F9",
+   "evidence_id": "N15",
+   "statement": "The CCI approved a stake acquisition and merger involving ITC Infotech.",
+   "quote": "CCI approves ITC Infotech stake acquisition, merger",
+   "sentiment": "positive"
+  }
+ ],
+ "claims": [
+  {
+   "text": "Over the last 4 weeks, ITC returned 6.00%, outperforming the NIFTY 50's 2.52% return by 3.48 percentage points.",
+   "fact_ids": [
+    "P3"
+   ],
+   "stance": "positive",
+   "rejection_reason": null
+  },
+  {
+   "text": "Despite recent gains, ITC closed at INR 302.10, which is 22.22% below its 52-week high of INR 388.41.",
+   "fact_ids": [
+    "P1",
+    "P5"
+   ],
+   "stance": "negative",
+   "rejection_reason": null
+  },
+  {
+   "text": "ITC operates in the Consumer Defensive sector and trades at a trailing price-to-earnings ratio of 20.22.",
+   "fact_ids": [
+    "P7",
+    "P8"
+   ],
+   "stance": "neutral",
+   "rejection_reason": null
+  },
+  {
+   "text": "ITC Hotels posted gains for the first quarter and is actively progressing with its expansion plans.",
+   "fact_ids": [
+    "F3"
+   ],
+   "stance": "positive",
+   "rejection_reason": null
+  },
+  {
+   "text": "The Competition Commission of India approved a Rs 1,330 crore merger involving ITC Infotech and Happiest Minds, targeting a November 2027 listing.",
+   "fact_ids": [
+    "F4",
+    "F8"
+   ],
+   "stance": "positive",
+   "rejection_reason": null
+  },
+  {
+   "text": "ITC faced competitive pressure as Eternal surpassed it in market capitalization, and its share price dropped below Rs 300 after seven days.",
+   "fact_ids": [
+    "F1",
+    "F6"
+   ],
+   "stance": "negative",
+   "rejection_reason": null
+  },
+  {
+   "text": "ITC's Aashirvaad Iron Shakti Salt was granted the Maternal & Child Nutrition Product recognition.",
+   "fact_ids": [
+    "F2"
+   ],
+   "stance": "positive",
+   "rejection_reason": null
+  }
+ ],
+ "rejected_claims": [],
+ "rejected_facts": [],
+ "suspicious_ids": [],
+ "warnings": [],
+ "generated_at": "2026-12-10 04:48 UTC",
+ "model": "gemini-3.7-flash",
+ "anchor": {
+  "p": 0.5,
+  "model": "naive",
+  "signals": {
+   "exc_20": 0.034761567412290306,
+   "exc_60": 0.06221170210506122,
+   "vol_20": 0.218496450938297,
+   "dist_high": -0.22220697067958584
+  },
+  "base_rate": 0.43333333333333335
+ },
+ "debate": {
+  "openings": {
+   "bull": [
+    {
+     "text": "Over the last 4 weeks, ITC Limited returned 6.00% compared to 2.52% for the NIFTY 50, outperforming the index by 3.48 percentage points.",
+     "fact_ids": [
+      "P3"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "Regulators approved a Rs 1,330 crore merger involving ITC Infotech and Happiest Minds, clearing antitrust review and opening the path toward a November 2027 stock market listing.",
+     "fact_ids": [
+      "F4",
+      "F5",
+      "F7",
+      "F8"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "Core operating segments show positive traction, as ITC Hotels posted gains for the first quarter while expanding, and Aashirvaad Iron Shakti Salt received product recognition.",
+     "fact_ids": [
+      "F2",
+      "F3"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    }
+   ],
+   "bear": [
+    {
+     "text": "The stock's latest close remains -22.22% below its 52-week high of INR 388.41, reflecting substantial distance from its peak trading levels over the past year.",
+     "fact_ids": [
+      "P5"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "ITC showed recent downside momentum when its share price dropped below Rs 300 after seven days, coupled with annualized volatility of 26.41% over 60 trading days.",
+     "fact_ids": [
+      "F6",
+      "P6"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "Eternal recently surpassed ITC in market capitalization, highlighting relative pressure on the company despite its trailing P/E ratio of 20.22.",
+     "fact_ids": [
+      "F1",
+      "P7"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    }
+   ],
+   "skeptic": [
+    {
+     "text": "Reports highlight a Rs 1,330 crore merger targeting a November 2027 listing. Long-term corporate milestones offer no concrete evidence for how the stock will perform over the next four weeks.",
+     "fact_ids": [
+      "F8"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "Headlines about Eternal surpassing ITC in market capitalization or a salt brand winning an award are public relations items that do not provide verifiable signals for short-term stock performance.",
+     "fact_ids": [
+      "F1",
+      "F2"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "Outperforming the NIFTY 50 by 3.48 percentage points over the last 4 weeks is past data, which cannot guarantee future returns given an annualised volatility of 26.41%.",
+     "fact_ids": [
+      "P3",
+      "P6"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    }
+   ]
+  },
+  "rebuttals": {
+   "bull": [
+    {
+     "text": "Bearish concerns about falling below Rs 300 are outdated; the stock closed at INR 302.10, gaining 1.04% over the past week and 16.51% over the last 12 weeks.",
+     "fact_ids": [
+      "F6",
+      "P1",
+      "P2",
+      "P4"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "Being -22.22% below its 52-week high of INR 388.41 leaves substantial upside room, supported by solid Consumer Defensive positioning and outperforming the NIFTY 50 by 3.48 percentage points recently.",
+     "fact_ids": [
+      "P3",
+      "P5",
+      "P8"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    }
+   ],
+   "bear": [
+    {
+     "text": "Recent outperformance could reverse quickly given high annualised volatility of 26.41%, especially with another firm recently surpassing ITC in market capitalization.",
+     "fact_ids": [
+      "F1",
+      "P3",
+      "P6"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    },
+    {
+     "text": "The IT merger does not help short-term results because its planned market listing is set for November 2027, leaving the stock still -22.22% below its 52-week high.",
+     "fact_ids": [
+      "F8",
+      "P5"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    }
+   ],
+   "skeptic": [
+    {
+     "text": "A brief drop below Rs 300 and a 1.04% 1-week gain are routine daily market noise, telling investors nothing about beating the index over four weeks.",
+     "fact_ids": [
+      "F6",
+      "P2"
+     ],
+     "stance": "neutral",
+     "rejection_reason": null
+    }
+   ]
+  },
+  "judges": [
+   {
+    "key_points": [
+     {
+      "text": "ITC beat the index recently with a 6.00% 4-week return versus 2.52% for NIFTY 50, outperforming by 3.48 percentage points.",
+      "fact_ids": [
+       "P3"
+      ],
+      "stance": "neutral",
+      "rejection_reason": null
+     },
+     {
+      "text": "Regulators approved a merger involving ITC Infotech, but its planned listing in November 2027 provides no immediate impact for the next four weeks.",
+      "fact_ids": [
+       "F4",
+       "F8"
+      ],
+      "stance": "neutral",
+      "rejection_reason": null
+     },
+     {
+      "text": "The stock remains -22.22% below its 52-week high of INR 388.41 with annualised volatility at 26.41%, making short-term momentum uncertain.",
+      "fact_ids": [
+       "P5",
+       "P6"
+      ],
+      "stance": "neutral",
+      "rejection_reason": null
+     }
+    ],
+    "adjustment_pp": 0.0,
+    "verdict": "While recent relative outperformance shows positive momentum, long-term corporate timelines and stock volatility leave short-term performance unpredictable.",
+    "what_would_change": [
+     "Sustained shifts in consumer defensive sector performance relative to the broader market.",
+     "Accelerated timeline or immediate financial impact from recent corporate restructuring."
+    ]
+   },
+   {
+    "key_points": [
+     {
+      "text": "ITC outperformed the index over the past four weeks, returning 6.00% compared to 2.52% for the NIFTY 50, an advantage of 3.48 percentage points.",
+      "fact_ids": [
+       "P3"
+      ],
+      "stance": "neutral",
+      "rejection_reason": null
+     },
+     {
+      "text": "Antitrust approval for a Rs 1,330 crore merger targets a November 2027 market listing, providing limited tangible catalyst for the upcoming four weeks.",
+      "fact_ids": [
+       "F4",
+       "F8"
+      ],
+      "stance": "neutral",
+      "rejection_reason": null
+     },
+     {
+      "text": "The stock trades -22.22% below its 52-week high of INR 388.41 alongside an annualised volatility of 26.41%, showing wide price variations.",
+      "fact_ids": [
+       "P5",
+       "P6"
+      ],
+      "stance": "neutral",
+      "rejection_reason": null
+     }
+    ],
+    "adjustment_pp": 0.0,
+    "verdict": "ITC shows positive short-term momentum, but distant corporate milestones and elevated price volatility leave its near-term relative performance evenly balanced.",
+    "what_would_change": [
+     "A sharp rotation in market leadership away from consumer defensive companies into cyclical sectors.",
+     "New quarterly financial reports showing an unexpected earnings acceleration in core operations.",
+     "Regulatory delays or altered terms regarding the planned technology business listing."
+    ]
+   }
+  ],
+  "rejected": [
+   {
+    "text": "Both sides rely on irrelevant timelines: a product award and an IT listing set for November 2027 cannot reliably forecast stock movements across the next 20 trading days.",
+    "fact_ids": [
+     "F2",
+     "F8"
+    ],
+    "stance": "neutral",
+    "rejection_reason": "number_not_in_source"
+   }
+  ],
+  "warnings": []
+ },
+ "forecast": {
+  "anchor": 0.5,
+  "median_judge_pp": 0.0,
+  "adjustment_pp": 0.0,
+  "final": 0.5,
+  "spread_pp": 0.0,
+  "judge_adjustments_pp": [
+   0.0,
+   0.0
+  ]
+ }
+}

@@ -111,5 +111,6 @@ def price_evidence_for(stock: Stock) -> tuple[list[Evidence], dict, list[str]]:
     m = compute_metrics(close, index)
     m["as_of"] = str(close.index[-1].date())
     m["history"] = close
+    m["index_history"] = index
     ev = build_price_evidence(stock, m, as_of=m["as_of"], fundamentals=fetch_fundamentals(stock.ticker))
     return ev, m, warnings

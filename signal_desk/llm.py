@@ -1,13 +1,18 @@
-"""Thin Gemini wrapper: structured JSON output validated against a Pydantic schema, with retries."""
+"""Thin Gemini wrapper: structured JSON output validated against a Pydantic schema, with retries.
+
+Free-tier quotas are small and per model (20 requests/day was hit during development), so calls fall back
+through a chain of models: when one returns 429 RESOURCE_EXHAUSTED it is skipped for the rest of the process.
+"""
 
 from __future__ import annotations
 
+import threading
 import time
 from typing import TypeVar
 
 from pydantic import BaseModel
 
-from signal_desk.config import gemini_api_key, gemini_model
+from signal_desk.config import gemini_api_key, gemini_models
 
 T = TypeVar("T", bound=BaseModel)
 
@@ -17,6 +22,9 @@ class LLMError(RuntimeError):
 
 
 _client = None
+_exhausted: set[str] = set()
+_lock = threading.Lock()
+last_model_used: str | None = None
 
 
 def _get_client():
@@ -31,7 +39,13 @@ def _get_client():
     return _client
 
 
-def generate_json(prompt: str, schema: type[T], system: str, temperature: float = 0.2, retries: int = 3) -> T:
+def _is_quota_error(exc: Exception) -> bool:
+    text = str(exc)
+    return "RESOURCE_EXHAUSTED" in text or " 429" in text or text.startswith("429")
+
+
+def generate_json(prompt: str, schema: type[T], system: str, temperature: float = 0.2, retries: int = 2) -> T:
+    global last_model_used
     from google.genai import types
 
     config = types.GenerateContentConfig(
@@ -40,16 +54,25 @@ def generate_json(prompt: str, schema: type[T], system: str, temperature: float 
         response_schema=schema,
         temperature=temperature,
     )
-    last_exc: Exception | None = None
-    for attempt in range(retries):
-        try:
-            resp = _get_client().models.generate_content(model=gemini_model(), contents=prompt, config=config)
-            if isinstance(resp.parsed, schema):
-                return resp.parsed
-            return schema.model_validate_json(resp.text or "")
-        except LLMError:
-            raise
-        except Exception as exc:  # transient API or parsing error
-            last_exc = exc
-            time.sleep(1.5 * (attempt + 1))
-    raise LLMError(f"Gemini call failed after {retries} attempts: {last_exc}")
+    errors: list[str] = []
+    for model in gemini_models():
+        with _lock:
+            if model in _exhausted:
+                continue
+        for attempt in range(retries):
+            try:
+                resp = _get_client().models.generate_content(model=model, contents=prompt, config=config)
+                parsed = resp.parsed if isinstance(resp.parsed, schema) else schema.model_validate_json(resp.text or "")
+                last_model_used = model
+                return parsed
+            except LLMError:
+                raise
+            except Exception as exc:
+                if _is_quota_error(exc):
+                    with _lock:
+                        _exhausted.add(model)
+                    errors.append(f"{model}: quota exhausted")
+                    break  # next model
+                errors.append(f"{model}: {str(exc)[:120]}")
+                time.sleep(1.5 * (attempt + 1))
+    raise LLMError("All Gemini models failed — " + "; ".join(errors[-4:]))

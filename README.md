@@ -28,8 +28,8 @@ Judges can **add an item to the feed and re-run the analysis live**.
 | Milestone | Status |
 |---|---|
 | 1. Cited research | ✅ Done |
-| 2. Debate & probabilistic forecast | 🚧 Next |
-| 3. Manipulation shield & live feed | ⏳ |
+| 2. Debate & probabilistic forecast | ✅ Done |
+| 3. Manipulation shield & live feed | 🚧 Next |
 | 4. Risk-managed paper portfolio | ⏳ |
 | 5. Plain-language explainer & delivery | ⏳ |
 
@@ -56,6 +56,8 @@ Yahoo news ──────┴► relevance filter + dedupe ──► news evi
 ```
 
 - **Citations are enforced by code, not by trust.** A claim is shown only if it cites existing facts and every number in it appears in the cited passage. Everything else is rejected and counted in the UI.
+- **Forecasts are anchored, not guessed.** The question is always *"will the stock beat the NIFTY 50 over the next 20 trading days?"*. A 10-year walk-forward backtest ([`docs/backtest.md`](docs/backtest.md), 776 out-of-sample forecasts) compared a 50% coin flip, each stock's historical base rate and a logistic model on price signals — **none beat the coin flip**, so the anchor is 50% and we say so. Independent AI judges may move it only from verified facts: median of the judges, capped at ±10 points, then halved.
+- **Debate without groupthink.** Bull, bear and skeptic write their openings independently and in parallel, answer each other once, and every argument must pass the same citation check. Two judges rule independently; their disagreement is shown as uncertainty.
 - **Dual-LLM separation** (inspired by the CaMeL / Dual LLM pattern): only the isolated reader ever sees raw news text; external text is fenced and the task is restated after it (spotlighting + sandwich).
 
 ## Getting started

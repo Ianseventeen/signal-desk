@@ -1,0 +1,217 @@
+{
+  "generated_at": "2026-12-10T04:34:05+00:00",
+  "question": "Will the stock beat the NIFTY 50 over the next 20 trading days?",
+  "data": {
+    "source": "yfinance",
+    "period": "10y",
+    "tickers": [
+      "RELIANCE.NS",
+      "TCS.NS",
+      "HDFCBANK.NS",
+      "INFY.NS",
+      "ITC.NS",
+      "ICICIBANK.NS",
+      "BHARTIARTL.NS",
+      "SBIN.NS"
+    ],
+    "index": "^NSEI",
+    "first_test_year": 2019
+  },
+  "winner": "naive",
+  "models": {
+    "naive": {
+      "brier": 0.25,
+      "brier_skill_vs_naive": 0.0,
+      "log_loss": 0.6931471805599452,
+      "calibration": [
+        {
+          "bin": "0.50-0.55",
+          "n": 776,
+          "predicted": 0.5,
+          "observed": 0.5064432989690721
+        }
+      ]
+    },
+    "base_rate": {
+      "brier": 0.25339866981639414,
+      "brier_skill_vs_naive": -0.01359467926557656,
+      "log_loss": 0.7002259474481092,
+      "calibration": [
+        {
+          "bin": "0.40-0.45",
+          "n": 36,
+          "predicted": 0.4205502788467662,
+          "observed": 0.4722222222222222
+        },
+        {
+          "bin": "0.45-0.50",
+          "n": 196,
+          "predicted": 0.47247261445222455,
+          "observed": 0.5102040816326531
+        },
+        {
+          "bin": "0.50-0.55",
+          "n": 374,
+          "predicted": 0.5239119568710071,
+          "observed": 0.5080213903743316
+        },
+        {
+          "bin": "0.55-0.60",
+          "n": 121,
+          "predicted": 0.5687641619097724,
+          "observed": 0.512396694214876
+        },
+        {
+          "bin": "0.60-1.00",
+          "n": 49,
+          "predicted": 0.6629473923956936,
+          "observed": 0.4897959183673469
+        }
+      ]
+    },
+    "logistic": {
+      "brier": 0.2523834653761001,
+      "brier_skill_vs_naive": -0.009533861504400498,
+      "log_loss": 0.6980116462995023,
+      "calibration": [
+        {
+          "bin": "0.00-0.40",
+          "n": 6,
+          "predicted": 0.3613305068881751,
+          "observed": 0.3333333333333333
+        },
+        {
+          "bin": "0.40-0.45",
+          "n": 30,
+          "predicted": 0.43177721487621173,
+          "observed": 0.6333333333333333
+        },
+        {
+          "bin": "0.45-0.50",
+          "n": 157,
+          "predicted": 0.48207276865289084,
+          "observed": 0.5414012738853503
+        },
+        {
+          "bin": "0.50-0.55",
+          "n": 418,
+          "predicted": 0.5261639865940042,
+          "observed": 0.47607655502392343
+        },
+        {
+          "bin": "0.55-0.60",
+          "n": 145,
+          "predicted": 0.5659018457776284,
+          "observed": 0.5655172413793104
+        },
+        {
+          "bin": "0.60-1.00",
+          "n": 20,
+          "predicted": 0.629070970519707,
+          "observed": 0.3
+        }
+      ]
+    }
+  },
+  "folds": [
+    {
+      "year": 2019,
+      "train_end": "2018-12-03",
+      "test_start": "2019-01-01",
+      "n_train": 176,
+      "n_test": 96
+    },
+    {
+      "year": 2020,
+      "train_end": "2019-12-03",
+      "test_start": "2020-01-01",
+      "n_train": 272,
+      "n_test": 96
+    },
+    {
+      "year": 2021,
+      "train_end": "2020-12-03",
+      "test_start": "2021-01-01",
+      "n_train": 368,
+      "n_test": 104
+    },
+    {
+      "year": 2022,
+      "train_end": "2021-12-03",
+      "test_start": "2022-01-01",
+      "n_train": 472,
+      "n_test": 96
+    },
+    {
+      "year": 2023,
+      "train_end": "2022-12-02",
+      "test_start": "2023-01-01",
+      "n_train": 568,
+      "n_test": 96
+    },
+    {
+      "year": 2024,
+      "train_end": "2023-12-01",
+      "test_start": "2024-01-01",
+      "n_train": 672,
+      "n_test": 104
+    },
+    {
+      "year": 2025,
+      "train_end": "2024-12-03",
+      "test_start": "2025-01-01",
+      "n_train": 768,
+      "n_test": 96
+    },
+    {
+      "year": 2026,
+      "train_end": "2025-12-03",
+      "test_start": "2026-01-01",
+      "n_train": 864,
+      "n_test": 88
+    }
+  ],
+  "n_test": 776,
+  "observed_rate": 0.5064432989690721,
+  "final_model": {
+    "logistic": {
+      "features": [
+        "exc_20",
+        "exc_60",
+        "vol_20",
+        "dist_high"
+      ],
+      "mean": [
+        0.004256491079275109,
+        0.011568783160773588,
+        0.24511860163941562,
+        -0.10437279391594931
+      ],
+      "scale": [
+        0.06050963468242324,
+        0.10051776465070196,
+        0.11706694132366222,
+        0.09849466413214106
+      ],
+      "coef": [
+        -0.15054398646987016,
+        -0.004064209354810513,
+        -0.016831938974460725,
+        0.019041232310963732
+      ],
+      "intercept": 0.05032538641268132
+    },
+    "base_rates": {
+      "BHARTIARTL.NS": 0.5333333333333333,
+      "HDFCBANK.NS": 0.55,
+      "ICICIBANK.NS": 0.5416666666666666,
+      "INFY.NS": 0.5416666666666666,
+      "ITC.NS": 0.43333333333333335,
+      "RELIANCE.NS": 0.4666666666666667,
+      "SBIN.NS": 0.5333333333333333,
+      "TCS.NS": 0.5
+    },
+    "pooled_base_rate": 0.5125,
+    "n_samples": 960
+  }
+}

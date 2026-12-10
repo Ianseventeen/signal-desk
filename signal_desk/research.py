@@ -7,11 +7,15 @@ from datetime import UTC, datetime
 
 from pydantic import BaseModel, Field
 
+from signal_desk import llm
 from signal_desk.citations import price_facts, validate_claims, validate_facts
 from signal_desk.config import gemini_model
 from signal_desk.data.news import news_evidence_for
 from signal_desk.data.prices import price_evidence_for
+from signal_desk.debate import DebateResult, run_debate
 from signal_desk.evidence import Claim, Evidence, Fact
+from signal_desk.forecast.anchor import anchor_probability
+from signal_desk.forecast.combine import combine_forecast
 from signal_desk.llm import LLMError, generate_json
 from signal_desk.reader import read_news
 from signal_desk.universe import Stock
@@ -53,6 +57,9 @@ class ResearchResult:
     warnings: list[str] = field(default_factory=list)
     generated_at: str = ""
     model: str = ""
+    anchor: dict = field(default_factory=dict)
+    debate: DebateResult | None = None
+    forecast: dict = field(default_factory=dict)
 
     @property
     def evidence_by_id(self) -> dict[str, Evidence]:
@@ -105,7 +112,22 @@ def run_research(stock: Stock) -> ResearchResult:
         except LLMError as exc:
             warnings.append(f"Researcher unavailable: {exc}")
 
+    anchor: dict = {}
+    debate: DebateResult | None = None
+    forecast: dict = {}
+    if metrics.get("history") is not None:
+        anchor = anchor_probability(stock.ticker, metrics["history"], metrics["index_history"])
+        if facts:
+            debate = run_debate(stock, facts, by_id, anchor)
+            warnings += debate.warnings
+        adjustments = [j["adjustment_pp"] for j in debate.judges] if debate else []
+        forecast = combine_forecast(anchor["p"], adjustments)
+        forecast["judge_adjustments_pp"] = adjustments
+
     return ResearchResult(
+        anchor=anchor,
+        debate=debate,
+        forecast=forecast,
         stock=stock,
         metrics=metrics,
         evidence=evidence,
@@ -116,5 +138,5 @@ def run_research(stock: Stock) -> ResearchResult:
         suspicious_ids=suspicious,
         warnings=warnings,
         generated_at=datetime.now(UTC).strftime("%Y-%m-%d %H:%M UTC"),
-        model=gemini_model(),
+        model=llm.last_model_used or gemini_model(),
     )

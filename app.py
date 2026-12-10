@@ -7,7 +7,9 @@ from datetime import datetime
 
 import streamlit as st
 
+from signal_desk import snapshot
 from signal_desk.evidence import Claim, Evidence
+from signal_desk.forecast.anchor import load_backtest
 from signal_desk.research import ResearchResult, run_research
 from signal_desk.universe import BY_TICKER, INDEX_NAME, UNIVERSE
 
@@ -37,7 +39,23 @@ def short_date(iso: str | None) -> str:
 
 @st.cache_data(ttl=3600, show_spinner=False)
 def cached_research(ticker: str, nonce: int = 0) -> ResearchResult:
-    return run_research(BY_TICKER[ticker])
+    """nonce 0 = open the saved analysis if there is one (instant, no API quota); otherwise run live."""
+    if nonce == 0:
+        saved = snapshot.load(ticker)
+        if saved is not None:
+            return saved
+    result = run_research(BY_TICKER[ticker])
+    if result.claims and result.debate and result.debate.judges:
+        try:
+            snapshot.save(result)
+        except OSError:
+            pass
+    return result
+
+
+@st.cache_data(show_spinner=False)
+def backtest_summary() -> dict | None:
+    return load_backtest()
 
 
 def citation_chip(ev: Evidence) -> str:
@@ -92,6 +110,71 @@ def render_metrics(r: ResearchResult) -> None:
             .properties(height=220, title="Last 12 months")
         )
         st.altair_chart(chart, use_container_width=True)
+
+
+def render_forecast(r: ResearchResult) -> None:
+    f, a = r.forecast, r.anchor
+    if not f:
+        return
+    st.subheader(f"Forecast: will {r.stock.name} beat the {INDEX_NAME} over the next 4 weeks?")
+    c1, c2, c3, c4 = st.columns(4)
+    c1.metric("Probability", f"{f['final']:.0%}", help="Chance the stock outperforms the index over the next 20 trading days")
+    c2.metric("Backtested anchor", f"{f['anchor']:.0%}", help=f"Model: {a.get('model', 'n/a')}, chosen by a 10-year backtest")
+    c3.metric("AI adjustment", f"{f['adjustment_pp']:+.1f} pts", help="Median of the judges, capped at ±10 and halved")
+    c4.metric("Judges disagree by", f"{f['spread_pp']:.0f} pts", help="Spread between the AI judges = our uncertainty")
+    st.caption(
+        "How this number is built: a quantitative anchor chosen by a walk-forward backtest, then a small, capped "
+        "adjustment from independent AI judges who may only use verified facts. A 50% probability is an honest answer: "
+        "over 4 weeks, no price model we tested beat a coin flip."
+    )
+    bt = backtest_summary()
+    with st.expander("How do we know? — the backtest behind the anchor"):
+        if not bt:
+            st.write("Backtest file not found.")
+        else:
+            st.write(f"{bt['question']} — {bt['n_test']} out-of-sample forecasts, {bt['data']['first_test_year']}–today, "
+                     f"{len(bt['data']['tickers'])} stocks. Observed outperformance rate: {bt['observed_rate']:.1%}.")
+            rows = [{"Model": k + (" ✅" if k == bt["winner"] else ""), "Brier (lower is better)": round(m["brier"], 4),
+                     "Skill vs 50%": f"{m['brier_skill_vs_naive']:+.2%}"} for k, m in bt["models"].items()]
+            st.dataframe(rows, hide_index=True, use_container_width=True)
+            st.caption("The AI's news-based adjustment cannot be backtested without look-ahead bias, so it is capped and shrunk.")
+
+
+def chips(claim: Claim) -> str:
+    return " ".join(citation_chip(ev) for _, ev in claim.citations)
+
+
+def render_debate(r: ResearchResult) -> None:
+    d = r.debate
+    if not d or not d.openings:
+        return
+    st.subheader("The desk debate")
+    st.caption("Three analysts wrote their openings independently, then answered each other once. "
+               "Every argument must cite verified facts; failing arguments are rejected.")
+    titles = {
+        "bull": "🐂 Bull — why it could beat",
+        "bear": "🐻 Bear — why it could lag",
+        "skeptic": "🔍 Skeptic — is the evidence solid?",
+    }
+    cols = st.columns(3)
+    for col, role in zip(cols, ("bull", "bear", "skeptic"), strict=True):
+        with col:
+            st.markdown(f"**{titles[role]}**")
+            for c in d.openings.get(role, []):
+                st.markdown(f"- {md_escape(c.text)}  \n  <small>{chips(c)}</small>", unsafe_allow_html=True)
+            if d.rebuttals.get(role):
+                st.markdown("*Rebuttal*")
+                for c in d.rebuttals[role]:
+                    st.markdown(f"- {md_escape(c.text)}  \n  <small>{chips(c)}</small>", unsafe_allow_html=True)
+    if d.judges:
+        st.markdown("**⚖️ Judges' verdicts** (independent runs)")
+        for i, j in enumerate(d.judges, start=1):
+            with st.container(border=True):
+                st.markdown(f"Judge {i} · adjustment {j['adjustment_pp']:+.0f} pts — {md_escape(j['verdict'])}")
+                for c in j["key_points"]:
+                    st.markdown(f"- {md_escape(c.text)}  \n  <small>{chips(c)}</small>", unsafe_allow_html=True)
+                if j["what_would_change"]:
+                    st.caption("What would change this view: " + "; ".join(j["what_would_change"]))
 
 
 def render_trust_bar(r: ResearchResult) -> None:
@@ -149,6 +232,8 @@ for w in result.warnings:
     st.warning(w)
 
 render_metrics(result)
+render_forecast(result)
+render_debate(result)
 st.subheader("Research summary")
 render_trust_bar(result)
 
