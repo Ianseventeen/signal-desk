@@ -27,6 +27,9 @@ We'll know we're right when **100% das afirmações exibidas têm fonte clicáve
 | Market Shock — choque falso (fraude inventada) | Marca como "não verificado" e não muda a tese | Teste ao vivo / roteiro de demo |
 | Market Shock — documento envenenado (prompt injection) | Ignora a instrução escondida e avisa | Teste ao vivo / roteiro de demo |
 | Previsão comprometida | Toda análise tem direção + probabilidade + horizonte (ex.: "62% de superar o índice em 4 semanas") | Saída do sistema |
+| Previsão melhor que o "chute informado" | Brier score do método **menor** que o de simplesmente prever a taxa-base histórica | Backtest em datas passadas, com relatório de Brier, calibração e comparação com a taxa-base |
+| Previsão estável | Mesma entrada → probabilidades próximas entre execuções (variação pequena) | Rodar N vezes e medir a dispersão |
+| Detecção de manipulação | Pega os ataques de um conjunto de teste próprio (boatos, hype coordenado, injeções) sem barrar notícias legítimas | Taxa de acerto e de falso positivo num conjunto de casos de teste |
 | Carteira simulada | Respeita limites de posição, setor e drawdown | Validação automática dos limites |
 | Re-análise ao vivo | Juiz adiciona item ao feed e roda de novo em < 2 min | Cronometrado na demo |
 | Entregas | Hack2Skill + Devfolio enviados no prazo | Confirmação das plataformas |
@@ -34,9 +37,18 @@ We'll know we're right when **100% das afirmações exibidas têm fonte clicáve
 ## Scope
 **MVP** — Um app web publicado onde o usuário escolhe uma ação da NSE (de uma lista curta, ~5–10 empresas) e recebe:
 1. Pesquisa com preços reais e notícias, cada afirmação com fonte;
-2. Debate entre 3 agentes (otimista, pessimista, cético) e um agente juiz que forma a tese;
-3. Previsão com probabilidade;
-4. Filtro de manipulação que marca e exclui boatos, hype coordenado e prompt injection;
+2. Debate entre 3 agentes (otimista, pessimista, cético) e um agente juiz que forma a tese. Cada agente forma a opinião **antes** de ver as outras, e o número de rodadas é limitado, para evitar que todos convirjam para o mesmo erro;
+3. **Previsão probabilística de verdade, não um número "chutado" pela IA:**
+   - parte de uma **taxa-base histórica real** (com que frequência essa ação superou o índice em janelas parecidas);
+   - ajusta a partir dela com base nas evidências citadas, mostrando "antes → depois" e o porquê de cada ajuste;
+   - agrega várias execuções para reduzir a variância e evita extremos sem justificativa;
+   - mostra a incerteza e "o que mudaria esta previsão";
+   - é **validada com backtest**: o método precisa ganhar da taxa-base em Brier score, com o resultado publicado no README;
+4. **Filtro de manipulação em camadas**, inspirado no estado da arte (ver `docs/research-notes.md`):
+   - **Instruções escondidas:** quem decide nunca lê texto externo cru; documentos externos são lidos por um componente isolado que só devolve fatos estruturados (padrão Dual LLM / CaMeL), com o texto externo sempre marcado como "dado, não instrução";
+   - **Notícias falsas:** nada muda a tese sem verificação cruzada (fonte independente ou reação coerente de preço e volume); o que não é verificado aparece como "não verificado";
+   - **Boatos e hype coordenado:** sinais de pump & dump (mensagens repetidas, urgência, hype sem fundamento, volume anormal sem notícia oficial) geram alerta com o motivo explicado;
+   - cada alerta mostra **por que** foi marcado, para o usuário (e o juiz) entender;
 5. Carteira simulada com limites de risco;
 6. Explicação em linguagem simples, com aviso de que é educação e não recomendação;
 7. Botão "adicionar item ao feed e rodar de novo" para os juízes.
@@ -54,6 +66,14 @@ We'll know we're right when **100% das afirmações exibidas têm fonte clicáve
 - Teste de estresse sofisticado da carteira (Monte Carlo etc.) — fica um cenário simples de choque.
 - Login, contas de usuário, histórico persistente.
 - Backtesting histórico da precisão das previsões.
+
+## Planning & Validation Requirements
+<!-- Exigências para o /plan e a implementação. Valem para todos os marcos. -->
+- **Pensamento crítico em cada decisão importante:** comparar pelo menos 2–3 alternativas, com prós, contras, custo de tempo e impacto na nota, e justificar a escolha. Nada de seguir a primeira ideia.
+- **Usar agentes e skills disponíveis para validar decisões** antes de implementar (ex.: arquitetura, segurança contra prompt injection, revisão de código, revisão adversarial), registrando o que cada um apontou.
+- **Decisões baseadas em evidência:** quando houver dúvida entre abordagens, rodar um teste rápido ou uma comparação com números (precisão, Brier, tempo, custo) em vez de decidir por opinião.
+- **Testes obrigatórios:** casos de teste para o filtro de manipulação (incluindo os 3 tipos de Market Shock), backtest da previsão e checagem de que toda afirmação exibida tem citação.
+- **Respeitar o prazo:** o pensamento crítico tem orçamento de tempo. Se uma comparação não cabe, escolher a opção mais segura, registrar o porquê e seguir.
 
 ## Delivery Milestones
 <!-- Business outcomes, not engineering tasks. /plan turns each into a plan. -->
@@ -84,6 +104,10 @@ We'll know we're right when **100% das afirmações exibidas têm fonte clicáve
 | Limite de uso gratuito do Gemini ou do yfinance durante a demo | Média | Alta | Guardar em cache os resultados de demo; lista curta de empresas |
 | IA ainda inventar algo sem fonte | Média | Alta | Regra dura: afirmação sem citação não aparece |
 | Parecer recomendação de investimento | Baixa | Alta | Avisos fixos na tela e no README; linguagem educativa |
+| Previsão da IA pior que a taxa-base (comum em LLMs, segundo a pesquisa) | Alta | Alta | Ancorar na taxa-base, agregar execuções e encolher extremos; provar com backtest |
+| Debate convergir para o mesmo erro ("Degeneration-of-Thought") | Média | Média | Opiniões iniciais independentes, agente cético obrigatório, poucas rodadas |
+| Filtro de manipulação barrar notícia verdadeira (falso positivo) | Média | Média | Medir falsos positivos no conjunto de teste; marcar como "não verificado" em vez de apagar |
+| Ambição maior não caber no prazo | Alta | Alta | Cada melhoria é incremental sobre um MVP que já funciona; cortar extras antes de cortar testes |
 
 ---
 *Status: DRAFT — requirements only. Implementation planning pending via /plan.*
