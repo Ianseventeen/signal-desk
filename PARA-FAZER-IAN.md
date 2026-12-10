@@ -1,10 +1,14 @@
 # PARA FAZER — Ian
 
 > Prazos (horário de Brasília, 10/12/2026):
-> - **Devfolio (final): ~11h30** — cronograma do site diz 20h IST. Entregar até ~10h30 por segurança.
+> - **Devfolio (final): 13h30** (22h IST, confirmado por e-mail e WhatsApp às 06h49 de 10/12). Meta: entregar até ~12h30.
 > - **Hack2Skill (Round 1): 15h29** — só 2 tentativas de envio.
 
-## 🔴 Agora
+## 🔴 Agora (manhã de 10/12)
+- [ ] **Gravar o vídeo** seguindo `ROTEIRO-VIDEO.md` (~3 min; pode ser narração por IA) → subir no YouTube como "Não listado" → mandar o link para o Claude
+- [x] Screenshots prontos em `screenshots\` (7 imagens)
+- [x] Hack2Skill tentativa 1 = 95,34/100 (#47/330). Tentativa 2 será feita pelo Claude após a revisão final
+- [ ] Aprovar as ferramentas da tarefa agendada (barra lateral → Scheduled → "Run now"): ela parou às 02h30
 - [x] Inscrição na Hack2Skill (confirmado: "Team Dashboard" aparece)
 - [x] Inscrição na Devfolio (participando solo)
 - [x] Entrar no grupo do WhatsApp
