@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from signal_desk.forecast.combine import Forecast
 from signal_desk.i18n import t
 
 CALM_BELOW, WILD_ABOVE = 22.0, 32.0  # annualised volatility (%) bands for large Indian stocks
@@ -11,7 +12,7 @@ def _fmt(x: float) -> str:
     return f"{abs(x):.1f}"
 
 
-def plain_summary(name: str, metrics: dict, forecast: dict, lang: str = "en") -> list[str]:
+def plain_summary(name: str, metrics: dict, forecast: Forecast, lang: str = "en") -> list[str]:
     """Build the beginner summary sentences from verified numbers in the chosen language."""
     out: list[str] = []
     r4, i4 = metrics.get("ret_4w"), metrics.get("index_ret_4w")

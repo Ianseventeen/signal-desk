@@ -15,7 +15,7 @@ from pydantic import BaseModel, Field
 from signal_desk.citations import validate_claims, validate_facts
 from signal_desk.debate import COMMON_RULES, Argument
 from signal_desk.evidence import Claim, Evidence, Fact
-from signal_desk.forecast.combine import CEIL, FLOOR, MAX_ADJUST_PP, combine_forecast
+from signal_desk.forecast.combine import CEIL, FLOOR, MAX_ADJUST_PP, Forecast, combine_forecast
 from signal_desk.llm import LLMError, generate_json
 from signal_desk.reader import read_news
 from signal_desk.research import ResearchResult
@@ -49,8 +49,8 @@ class LiveUpdate:
     rejected: list[Claim] = field(default_factory=list)
     explanation: str = ""
     change_pp: float = 0.0
-    before: dict = field(default_factory=dict)
-    after: dict = field(default_factory=dict)
+    before: Forecast = field(default_factory=lambda: Forecast())
+    after: Forecast = field(default_factory=lambda: Forecast())
     llm_calls: int = 0
     macro_pp: float = 0.0
     macro_reason: str = ""
@@ -104,8 +104,8 @@ def apply_feed(base: ResearchResult, items: list[FeedItem], start_id: int = 1) -
               for e in passed]
     sanitised = {e.id: e for e in passed}
     new_ev = [sanitised.get(e.id, e) for e in new_ev]
-    before = dict(base.forecast)
-    up = LiveUpdate(items=new_ev, reports=reports, before=before, after=dict(before))
+    before = Forecast(**base.forecast)
+    up = LiveUpdate(items=new_ev, reports=reports, before=before, after=Forecast(**before))
 
     if not passed:
         held = "; ".join(f"{r['id']}: {r['status']} — {r['reasons'][0]}" for r in reports if r["reasons"])

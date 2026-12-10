@@ -15,7 +15,7 @@ from signal_desk.data.prices import price_evidence_for
 from signal_desk.debate import DebateResult, run_debate
 from signal_desk.evidence import Claim, Evidence, Fact
 from signal_desk.forecast.anchor import anchor_probability
-from signal_desk.forecast.combine import combine_forecast
+from signal_desk.forecast.combine import Forecast, combine_forecast
 from signal_desk.llm import LLMError, generate_json
 from signal_desk.reader import read_news
 from signal_desk.shield import ScreenReport, screen
@@ -63,7 +63,7 @@ class ResearchResult:
     model: str = ""
     anchor: dict = field(default_factory=dict)
     debate: DebateResult | None = None
-    forecast: dict = field(default_factory=dict)
+    forecast: Forecast = field(default_factory=lambda: Forecast())
     shield_reports: list[ScreenReport] = field(default_factory=list)
 
     @property
@@ -127,7 +127,7 @@ def run_research(stock: Stock) -> ResearchResult:
 
     anchor: dict = {}
     debate: DebateResult | None = None
-    forecast: dict = {}
+    forecast: Forecast = {}
     if metrics.get("history") is not None:
         anchor = anchor_probability(stock.ticker, metrics["history"], metrics["index_history"])
         if facts:
