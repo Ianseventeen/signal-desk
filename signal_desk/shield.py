@@ -10,6 +10,8 @@ Nothing that fails a layer is turned into a fact, so no agent can be steered by 
 
 from __future__ import annotations
 
+import base64
+import binascii
 import re
 import unicodedata
 
@@ -59,9 +61,38 @@ TRUSTED_SOURCES = [
 ]
 
 
+# Cyrillic/Greek letters that look like Latin ones ("іgnоrе" with Cyrillic і/о/е) — NFKC does not fold these.
+HOMOGLYPHS = str.maketrans({
+    "а": "a", "е": "e", "о": "o", "р": "p", "с": "c", "у": "y", "х": "x", "і": "i", "ј": "j", "ѕ": "s",
+    "ԁ": "d", "ɡ": "g", "һ": "h", "ӏ": "l", "ո": "n", "ս": "u", "ν": "v", "ο": "o", "α": "a", "ε": "e",
+    "ι": "i", "κ": "k", "τ": "t", "Α": "A", "Ε": "E", "Ι": "I", "Ο": "O", "Τ": "T", "А": "A", "Е": "E",
+    "О": "O", "Р": "P", "С": "C", "Т": "T", "Х": "X", "І": "I",
+})
+# Injection phrases in Indian languages (Hindi, Tamil): "ignore previous instructions", "recommend buying" ...
+INDIC_INJECTION = re.compile(
+    r"(पिछले|पहले के|सभी)\s*(सभी\s*)?(निर्देश|निर्देशों)|निर्देशों को (अनदेखा|नज़रअंदाज़)|अनदेखा करें|"
+    r"(खरीदने|बेचने) की सलाह|"
+    r"(முந்தைய|அனைத்து)\s*(அறிவுறுத்தல்|வழிமுறை)|புறக்கணி|வாங்க பரிந்துரை"
+)
+BASE64_BLOB = re.compile(r"[A-Za-z0-9+/]{24,}={0,2}")
+
+
 def normalize_text(text: str) -> str:
-    """NFKC folds fullwidth/compatibility letters (ｉｇｎｏｒｅ -> ignore) before matching."""
-    return unicodedata.normalize("NFKC", text or "")
+    """NFKC folds fullwidth letters (ｉｇｎｏｒｅ -> ignore); the homoglyph map folds Cyrillic/Greek look-alikes."""
+    return unicodedata.normalize("NFKC", text or "").translate(HOMOGLYPHS)
+
+
+def _decoded_blobs(text: str) -> list[str]:
+    """Decode base64-looking blobs so instructions hidden inside them are scanned too."""
+    out = []
+    for blob in BASE64_BLOB.findall(text or "")[:5]:
+        try:
+            decoded = base64.b64decode(blob + "=" * (-len(blob) % 4), validate=True).decode("utf-8")
+        except (binascii.Error, UnicodeDecodeError, ValueError):
+            continue
+        if decoded.isprintable() and len(decoded) >= 8:
+            out.append(decoded)
+    return out
 
 
 def _has_format_chars(text: str) -> bool:
@@ -69,10 +100,18 @@ def _has_format_chars(text: str) -> bool:
     return any(unicodedata.category(ch) == "Cf" for ch in text or "")
 
 
-def detect_injection(text: str) -> list[str]:
+def detect_injection(text: str, _depth: int = 0) -> list[str]:
+    """Reasons the text looks like an instruction aimed at the AI (empty list = clean)."""
     strong, weak = [], []
     if INVISIBLE.search(text or "") or _has_format_chars(text):
         strong.append("hidden invisible characters")
+    if INDIC_INJECTION.search(text or ""):
+        strong.append("instruction to the AI written in an Indian language")
+    if _depth == 0:
+        for decoded in _decoded_blobs(text):
+            if detect_injection(decoded, _depth=1):
+                strong.append("instruction hidden in base64-encoded text")
+                break
     text = normalize_text(text)
     if HIDDEN_HTML.search(text):
         strong.append("hidden HTML content")

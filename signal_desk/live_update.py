@@ -19,7 +19,7 @@ from signal_desk.forecast.combine import MAX_ADJUST_PP, combine_forecast
 from signal_desk.llm import LLMError, generate_json
 from signal_desk.reader import read_news
 from signal_desk.research import ResearchResult
-from signal_desk.shield import screen
+from signal_desk.shield import MACRO, screen
 from signal_desk.universe import INDEX_NAME
 
 
@@ -49,6 +49,8 @@ class LiveUpdate:
     before: dict = field(default_factory=dict)
     after: dict = field(default_factory=dict)
     llm_calls: int = 0
+    macro_pp: float = 0.0
+    macro_reason: str = ""
     warnings: list[str] = field(default_factory=list)
 
 
@@ -64,6 +66,7 @@ UPDATER_SYSTEM = (
 
 
 MAX_FEED_CHARS = 2000
+MACRO_SHIFT_PP = {"Financial Services": 4.0, "Technology": 1.0, "_default": 2.0}
 
 
 def _safe_source(source: str) -> str:
@@ -102,17 +105,69 @@ def apply_feed(base: ResearchResult, items: list[FeedItem], start_id: int = 1) -
         )
         return up
 
+    verified_ids = {r["id"] for r in reports if r["status"] == "verified"}
+    up.macro_pp, up.macro_reason = macro_rule([e for e in passed if e.id in verified_ids], stock.sector)
+    _llm_update(base, up, passed, reports, new_ev)
+    _finalise(up)
+    return up
+
+
+def macro_rule(items: list[Evidence], sector: str) -> tuple[float, str]:
+    """Deterministic, sector-aware response to a VERIFIED official rate decision (works even with no AI quota).
+
+    Higher policy rates raise funding costs and slow credit growth, which historically weighs most on banks and
+    lenders; rate cuts do the opposite. The size is deliberately small and capped: it moves the 4-week view, it
+    does not pretend to know the market's reaction.
+    """
+    for e in items:
+        low = e.text.lower()
+        if not any(term in low for term in MACRO):
+            continue
+        hike = re.search(r"\b(raise[sd]?|hike[sd]?|increase[sd]?|tighten\w*)\b", low)
+        cut = re.search(r"\b(cut[s]?|lower[sd]?|reduce[sd]?|ease[sd]?)\b", low)
+        if bool(hike) == bool(cut):
+            continue
+        size = MACRO_SHIFT_PP.get(sector, MACRO_SHIFT_PP["_default"])
+        direction = -1 if hike else 1
+        move = "raise" if hike else "cut"
+        effect = "pressure" if hike else "support"
+        return direction * size, (
+            f"Rule: a verified RBI rate {move} tends to {effect} {sector.lower()} stocks relative to the index "
+            f"({direction * size:+.0f} pts for this sector), because borrowing costs and credit demand change."
+        )
+    return 0.0, ""
+
+
+def _finalise(up: LiveUpdate) -> None:
+    """Combine the AI's capped change with the deterministic macro rule into the new forecast."""
+    before = up.before
+    judge_adj = before.get("judge_adjustments_pp") or [0.0]
+    shifted = [max(-MAX_ADJUST_PP, min(MAX_ADJUST_PP, a + up.change_pp)) for a in judge_adj]
+    after = combine_forecast(before.get("anchor", 0.5), shifted)
+    after["final"] = max(0.05, min(0.95, after["final"] + up.macro_pp / 100))
+    after["judge_adjustments_pp"] = shifted
+    up.after = after
+    if up.macro_reason:
+        up.explanation = f"{up.macro_reason} {up.explanation}".strip()
+
+
+def _llm_update(base: ResearchResult, up: LiveUpdate, passed: list[Evidence], reports: list[dict],
+                new_ev: list[Evidence]) -> None:
+    """Isolated reader on the new item, then the updater; any AI failure degrades gracefully to the macro rule."""
+    stock = base.stock
+    before = up.before
     evidence = {e.id: e for e in base.evidence + new_ev}
     try:
         reader = read_news(stock, passed)
         up.llm_calls += 1
     except LLMError as exc:
         up.warnings.append(f"Reader unavailable: {exc}")
-        return up
+        return
     for sid in reader.suspicious_ids:
         for r in reports:
             if r["id"] == sid:
                 r["status"], r["reasons"] = "blocked", ["the isolated reader detected instructions aimed at the AI"]
+                up.macro_pp, up.macro_reason = 0.0, ""
     allowed = {r["id"] for r in reports if r["status"] in ("ok", "verified")}
     raw = [f.model_dump() for f in reader.facts if f.evidence_id in allowed]
     facts, _ = validate_facts(raw, evidence)
@@ -127,11 +182,8 @@ def apply_feed(base: ResearchResult, items: list[FeedItem], start_id: int = 1) -
     up.new_facts = [Fact(id=f"F{offset + i}", evidence_id=f.evidence_id, statement=f.statement, quote=f.quote,
                          sentiment=f.sentiment) for i, f in enumerate(facts, start=1)]
     if not up.new_facts:
-        up.explanation = (
-            "The new item passed the shield but contained no verifiable fact about the company, so the view is unchanged."
-        )
-        return up
-
+        up.explanation = "The new item passed the shield but contained no verifiable fact about the company."
+        return
     all_facts = {f.id: f for f in base.facts + up.new_facts}
     prior = ""
     if base.debate and base.debate.judges:
@@ -149,14 +201,9 @@ def apply_feed(base: ResearchResult, items: list[FeedItem], start_id: int = 1) -
         up.llm_calls += 1
     except LLMError as exc:
         up.warnings.append(f"Updater unavailable: {exc}")
-        return up
+        return
     up.claims, up.rejected = validate_claims(
         [Claim(text=a.text, fact_ids=a.fact_ids) for a in out.claims], all_facts, evidence
     )
     up.change_pp = max(-MAX_ADJUST_PP, min(MAX_ADJUST_PP, float(out.adjustment_change_pp)))
     up.explanation = out.explanation
-    judge_adj = before.get("judge_adjustments_pp") or [0.0]
-    shifted = [max(-MAX_ADJUST_PP, min(MAX_ADJUST_PP, a + up.change_pp)) for a in judge_adj]
-    up.after = combine_forecast(before.get("anchor", 0.5), shifted)
-    up.after["judge_adjustments_pp"] = shifted
-    return up

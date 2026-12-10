@@ -1,4 +1,5 @@
 """Market Shock paths that must never reach the LLM (no network or API key needed)."""
+import pytest
 
 from signal_desk.live_update import FeedItem, apply_feed
 from signal_desk.research import ResearchResult
@@ -36,3 +37,31 @@ def test_pump_post_is_excluded():
     item = FeedItem(title="ITC to the moon 🚀", text="Guaranteed multibagger, buy now!", source="@tips_king", kind="social")
     up = apply_feed(_base(), [item])
     assert up.reports[0]["status"] == "excluded" and up.llm_calls == 0
+
+
+def test_verified_rbi_hike_moves_a_bank_forecast_even_without_ai(monkeypatch):
+    import signal_desk.live_update as lu
+
+    def no_ai(*_a, **_k):
+        raise lu.LLMError("quota exhausted")
+
+    monkeypatch.setattr(lu, "read_news", no_ai)
+    base = _base()
+    base.stock = BY_TICKER["HDFCBANK.NS"]
+    item = FeedItem(title="RBI raises repo rate by 50 basis points", text="To curb inflation.",
+                    source="Reserve Bank of India", kind="official")
+    up = apply_feed(base, [item])
+    assert up.reports[0]["status"] == "verified"
+    assert up.after["final"] == pytest.approx(0.46)  # 50% − 4 pts for a bank
+    assert "rate raise" in up.explanation and up.warnings
+
+
+def test_rate_cut_helps_and_tech_moves_less():
+    from signal_desk.evidence import Evidence
+    from signal_desk.live_update import macro_rule
+
+    cut = [Evidence(id="U1", kind="news", source_name="RBI", text="RBI cuts repo rate by 25 basis points")]
+    hike = [Evidence(id="U1", kind="news", source_name="RBI", text="RBI raises repo rate")]
+    assert macro_rule(cut, "Financial Services")[0] == 4.0
+    assert macro_rule(hike, "Technology")[0] == -1.0
+    assert macro_rule([Evidence(id="U1", kind="news", source_name="RBI", text="ITC posts profit")], "Energy") == (0.0, "")

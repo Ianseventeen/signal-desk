@@ -6,6 +6,8 @@ import streamlit as st
 
 st.set_page_config(page_title="Signal Desk", page_icon="📡", layout="wide")
 
+from signal_desk.ui.selftest_view import render_selftest  # noqa: E402
+
 from signal_desk.i18n import LANGS, t  # noqa: E402
 from signal_desk.ui.accessibility import L, set_page_lang  # noqa: E402
 from signal_desk.ui.portfolio_view import render_portfolio  # noqa: E402
@@ -32,8 +34,10 @@ if refresh:
     st.session_state.nonce += 1
 if run or refresh:
     st.session_state.ticker = ticker
-tab_research, tab_portfolio = st.tabs([t("tab_research", L()), t("tab_portfolio", L())])
+tab_research, tab_portfolio, tab_selftest = st.tabs([t("tab_research", L()), t("tab_portfolio", L()), t("tab_selftest", L())])
 with tab_portfolio:
     render_portfolio()
 with tab_research:
     render_research_page()
+with tab_selftest:
+    render_selftest()

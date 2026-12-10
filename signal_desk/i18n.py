@@ -37,6 +37,7 @@ T: dict[str, dict[str, str]] = {
               "pt": "Toda afirmação precisa citar um trecho da fonte; as que falham são rejeitadas e contadas."},
     "tab_research": {"en": "🔎 Stock research", "hi": "🔎 शेयर शोध", "pt": "🔎 Pesquisa da ação"},
     "tab_portfolio": {"en": "📒 Paper portfolio", "hi": "📒 पेपर पोर्टफ़ोलियो", "pt": "📒 Carteira simulada"},
+    "tab_selftest": {"en": "🛡️ Attack self-test", "hi": "🛡️ हमला परीक्षण", "pt": "🛡️ Autoteste de ataques"},
     "landing_title": {"en": "An AI research desk that is right, sourced and hard to fool",
                       "hi": "एक AI रिसर्च डेस्क जो सही हो, स्रोत बताए और जिसे बहकाना मुश्किल हो",
                       "pt": "Uma mesa de pesquisa com IA que acerta, cita fontes e é difícil de enganar"},
